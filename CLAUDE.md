@@ -1,5 +1,9 @@
 # L5R Setting Generation Project
 
+<!-- container-ports: 8080:8080 8091:8090 -->
+<!-- container-mounts: ..:/host-l7r-repo -->
+<!-- container-setup: container-scripts/setup-dev-env.sh -->
+
 This project is a Legend of the Five Rings tabletop RPG worldbuilding environment. The GM uses Claude Code to generate setting details (NPCs, locations, items, etc.) guided by their extensive setting notes and evolving preferences.
 
 **This file is the always-on core; detail lives in the topic docs indexed below.** It is loaded into every session and every general-purpose subagent, so keep it to rules needed in every session plus pointers (trimmed from 66KB on 2026-10-17; see [`docs/subagent-caching.md`](docs/subagent-caching.md) for the measured cost). A new rule gets ONE line here only if a session would go wrong without it before it knew to open a doc; its full text, incident and reasoning go in the topic doc.
