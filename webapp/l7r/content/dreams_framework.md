@@ -64,3 +64,38 @@ A dream may be rerolled, and a reroll **replaces** the dream - you dream again, 
 - spending **void points scaled by your Honor**: **(6 minus your Honor)** points, declared after you see your roll and before you wake, and payable with the void a night's rest restores - so the honorable reroll cheaply, and the dishonorable dearly. Honor runs in half-steps, so a character at 3.5 Honor owes a cost that falls between 2 and 3 points, settled by a 50/50 roll that rounds it up or down. Spending void points may only produce one additional dream roll, regardless of whether a character has enough void points to continue rerolling.
 
 The Merchant fifth-dan reroll does not reach dream rolls. And a reroll is never blind: should it land on no dream or a meaningless one, you are told as much - so a reroll can never quietly confound a true sending with a convincing lie.
+
+Void spent on a reroll from the point a night's rest would restore is spent on credit. Should the night then fail to refresh (see Dreaming wounded, below), the dreamer falls into **void debt**: the next void point a night's rest would restore is not regained.
+
+## Seeking guidance alone
+
+A group reads the god's will in the aggregate of many dreams on one night. One person alone has only one dream a night, and one dream means little; so a sleeper who seeks personal guidance sleeps several nights running, and reads the aggregate across the nights instead. Several people may do this at once in the same temple, each on a matter of their own.
+
+The number of nights is never arbitrary, for each night answers to one part of a whole:
+
+- **Two nights** divide the matter into complementary halves, as yin and yang.
+- **Three nights** are **desire, fear, and regret** - the first three of the forces that Kitsu Okura names as moving us to act.
+- **Seven nights** answer to one of the great sevens: the Seven Fortunes, the seven virtues of Bushido, the seven holy symbols of Shinseism, the seven Great Clans. These four are the most significant and the most often used, but they are not the only sevens a sitting may follow.
+- **Four nights** are never sought, for four is the number of death.
+
+Each night, the sleeper is asked one question about their own heart on the matter - what they truly desire, what they truly fear, what they truly regret - and it is the honest answer, not the one they would prefer to give, that shapes what the night can show them. The question is asked anew before each night, because a night's dream may change what the sleeper's heart answers on the next.
+
+A sleeper who seeks guidance alone may still be granted a lucid dream, and a lucid dream reaches toward the dreams of others. It reaches toward the others sleeping in the same temple; and a sleeper who truly slept alone may find that someone else, somewhere, was seeking a dream that same night - perhaps on a matter close to their own, perhaps not - and that the lucid dream finds them.
+
+## Dreaming wounded
+
+A wound loosens the anchoring of the soul to the body. That makes a wounded sleeper more open to a sending - and more open to anything else that would enter. A wounded sleeper who seeks personal guidance therefore risks the **nightly refresh**: the healing, the void a night's rest restores, and whatever daily gifts their training renews with each morning, such as a school's Conviction.
+
+The refresh is at risk only on two kinds of night: a night with **no dream**, and a night whose true sending is an **ill omen**. On such a night the GM rolls a die in secret:
+
+| Roll | Result |
+|------|--------|
+| 1-5 | The night refreshes as usual. |
+| 6-9 | No refresh: no healing, no void restored, no daily gifts renewed. |
+| 10 | No refresh, and worse: a void point lost, an additional serious wound as the old wounds open, and any daily gifts already held lost. Should the die come up 10 again, worse still. |
+
+A meaningless dream never costs the refresh, however dark it seemed, and neither does a sending that bodes no ill: the harm never misleads. That is why a lost night's rest after an evil omen is a hard blessing - it marks the omen as truly sent, where a dark dream that left the night's rest untouched might have been only the sleeper's own fears.
+
+Group divination is ordinarily spared this; only when the matter itself touches on life and death does a group's sleep run the same risk.
+
+Many samurai spar so hard in the days before seeking guidance that they are sure to come to the temple wounded. Some temples quietly go further, and deliberately use the wounds of those who sleep beneath their roofs to deepen what is sent. They are not wrong that it works. But to invoke one's own blood and wounds in order to divine the will of the heavens is uncomfortably close to maho, and the practice borders on heresy; the temples that keep it keep it quietly.

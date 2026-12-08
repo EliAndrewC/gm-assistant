@@ -146,13 +146,17 @@ Whatever is purchased, deliver it **inside the lucid-dream fiction**, never as a
 
 - A **Player Character Point** - reroll any roll, and this may be spent again and again, one reroll for each point ([PC Points rules](https://github.com/EliAndrewC/l7r/blob/master/rules/10-player_character_points.md)).
 - **Lucky** - re-roll any roll once per adventure.
-- **Togashi Ise Zumi, 4th Dan** - dream rolls count as **contested** for this ability, so the Ise Zumi may reroll a dream roll once after seeing it, **but must keep the new roll even if it is worse**. With rerolls to spare, an Ise Zumi can go 10-hunting, at the risk of dreaming down.
+- **Togashi Ise Zumi, 4th Dan** - dream rolls count as **contested** for this ability, so the Ise Zumi may reroll a dream roll once after seeing it. (Every reroll replaces the dream, so the old "must keep the new roll even if it is worse" clause says nothing a dream reroll does not already do; the GM had it removed from the public page as confusing in context, 2026-12-08. Don't re-add it.)
 - The **Merchant 5th Dan does NOT apply** to dream rolls - that ability cannot reroll dice on all types of rolls.
 - **Void points, scaled by Honor.** After seeing your first dream roll and before you wake, you may spend **(6 minus your Honor)** void points to reroll it. Honor runs 1.0 to 5.0 in half-steps, so this costs 1 to 5 points; when your Honor ends in .5 the cost lands between two whole numbers and you round it up or down on a 50/50 roll. You may pay with the one void point a character regains from a night's sleep, so a high-Honor sleeper often rerolls at little or no real cost. Spending void points may only buy **one** additional dream roll, however much void a character has left to spend - other sources are needed to keep rerolling.
 
 **A reroll is never blind, and so never a trap.** On a first roll no one is told which band they hit - telling a true sending from noise from a blank is the whole interpretation game. A *reroll* is the exception: if it lands on an invalid result (no dream or noise), the dreamer is told so, and told which - they get the fragment *and* the knowledge that it is a no-dream or a random-dream result. So a reroll can never quietly confound a true sending with a convincing lie the dreamer would take as real; the worst it can do is hand back a result they already know to disregard. This holds for every reroll source above (the Honor/void reroll, Lucky, the Togashi Ise Zumi 4th Dan, a Player Character Point), and never for an original roll.
 
 Because a warning or damning fragment can land on a 10 and the dreamer then spends points to confirm the group's shape, a 10 makes hard truths certain and hands the dreamer the leverage of knowing what others cannot vouch for. That is intended.
+
+## Personal guidance, wounds and void debt
+
+A sleeper seeking guidance alone sleeps several nights (two, three = desire/fear/regret, or seven; never four), answering one heart-question per night in place of the leaning split; a wounded sleeper risks the nightly refresh on no-dream and [ill omen] nights; a void reroll can end in void debt. All of it, with sizing for several PCs at once and the lucid dream for a lone sleeper: [`personal-guidance.md`](personal-guidance.md).
 
 ## Writing the meaningful fragments (the core craft)
 
