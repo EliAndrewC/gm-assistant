@@ -69,6 +69,13 @@ its owner's name and charged soldiers for arms lost outside battle.
 Adjusted 2026-10-19: arrows priced at about half to one laborer-day each, with feathers as a main input, because
 calibration showed weapons guesses running 1.56x low (n=3, diagram 0263).
 
+**Q. A nice bow; a nice bowstring** (GM 2026-12-07). An ordinary war bow (laminated bamboo and wood): **3-8 bu**; a
+fine bow from a named bowyer: **1-2.5 koku**, 80-200 laborer-days, so a samurai pays it in gold and it marks them as
+someone who spends on their archery. An ordinary hemp bowstring: **4-10 sen**; a fine one: **15-40 sen**, about a fine
+arrow. Estimated (E0242-E0245, `requests/0025-bows-and-bowstrings.md`): a bowyer's skilled days plus seasoned bamboo,
+glue, binding and lacquer; the string is the consumable, the bow lasts years.
+**Rules**: fine >= ordinary, for both; a bow >= its string.
+
 ## Posters
 
 **Q3. Wanted posters.** A large sheet of ordinary paper: **1-3 sen**; a poster with ink and paste, written by the PCs:

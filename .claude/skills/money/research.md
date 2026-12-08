@@ -82,6 +82,7 @@ what is still open.
 | [EliAndrewC/diagram#23](https://github.com/EliAndrewC/diagram/issues/23) | empty charcoal bales (tawara) bought on their own: price, who made them, labor, share of a full bale (`requests/0022-empty-charcoal-bales.md`; E0219) | open |
 | [EliAndrewC/diagram#24](https://github.com/EliAndrewC/diagram/issues/24) | what distance did to price: producer-to-market price ratios (tea, sugar, raw silk, iron), coastal sea freight, wholesalers' and shipowner-traders' margins, coastal ships' size, crew and cost (`requests/0023-producer-to-market-price-spread.md`; E0220-E0238) | open |
 | [EliAndrewC/diagram#25](https://github.com/EliAndrewC/diagram/issues/25) | teapots at three grades: plain earthenware, moderately good stoneware, fine (`requests/0024-teapots.md`; E0239-E0241) | open |
+| [EliAndrewC/diagram#26](https://github.com/EliAndrewC/diagram/issues/26) | bows and bowstrings, ordinary and fine (`requests/0025-bows-and-bowstrings.md`; E0242-E0245) | open |
 
 ## Next candidates (not yet asked)
 
