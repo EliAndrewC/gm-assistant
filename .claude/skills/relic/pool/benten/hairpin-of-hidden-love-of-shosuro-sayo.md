@@ -1,0 +1,25 @@
+---
+name: The Hairpin of Hidden Love of Shosuro Sayo
+japanese_romaji: Shinobu-Koi-no-Kanzashi
+japanese_kanji: 忍ぶ恋の簪
+fortune: benten
+clan: scorpion
+temple: a temple of Benten in Scorpion lands
+named_entity: Shosuro Sayo (Scorpion noblewoman of the sixth century who gave up the man she loved to marry as her family arranged, and was blessed by Benten in the marriage she accepted)
+relic_type: ornament (silver hairpin)
+summary: "A plain silver hairpin with a single plum blossom at its head, a courting gift its owner never wore in the open; those who must choose between love and duty, or who have already given up a love, keep a night's vigil with it set in their hair, and a pin still in place at dawn is taken as Benten accepting the sacrifice."
+---
+
+A hairpin of silver, a little longer than a hand, with two plain tines and a single five-petaled plum blossom worked at its head. A short chain of three silver leaves hangs from the blossom and swings when the pin is moved. The silver has darkened with age everywhere except at the tines, which are kept bright by use. The pin rests on a folded square of pale green silk in a shallow box of paulownia wood, in an alcove of the temple's main hall to the left of the altar, where it can be seen by anyone who comes to pray but is not set where the eye falls first.
+
+Shosuro Sayo was the daughter of a Shosuro magistrate in the sixth century. In her seventeenth year she came to love a young courtier of another clan, whom the temple does not name, and he her; he gave her this hairpin as a courting gift. Her family had already arranged her marriage to a Bayushi vassal of good standing and indifferent temper, and the families had exchanged gifts. Sayo did not wear the pin. She did not ask to be released from the betrothal. She married as her family had arranged, and kept the hairpin hidden among her winter robes for thirty-four years.
+
+The marriage was not a happy one at its start, and Sayo does not pretend in her own letters that it ever became the marriage she would have chosen. But it prospered. Her husband rose to high office in the Bayushi household; they raised six children, of whom five lived and married well; and in the household records of that lineage her name is set beside the founding of its fortunes. Sayo wrote that she had never stopped loving the man who gave her the pin, and that she kept him in her thoughts every day of her marriage, and that she believed this was what Benten had wanted of her - that a heart which has given up its love and does not stop loving is a heart Benten can make use of. In her fifty-first year, after her husband's death, she brought the hairpin to the temple of Benten, wearing it in her hair for the first and only time on the walk from her house to the temple gate.
+
+The temple keeps the pin for those whose love has run against their duty. A samurai whose family has arranged a marriage they do not want; one who loves someone they cannot marry; a widow or widower who has been asked to remarry for the family's sake; one who has already given up a love and wishes to know whether the giving was in vain: any of these may petition the Custodian of Sacred Relics for a night's vigil with the pin. The Custodian sets the hairpin in the pilgrim's hair with their own hands - in a woman's dressed hair, or through the knot of a man's topknot - and the pilgrim keeps the night in the alcove beside the altar, praying or sleeping as they are able. At dawn the Custodian comes to take the pin back.
+
+Some pilgrims are graced with finding the hairpin still in place at dawn, after a night of sleep and turning on a temple floor. This is Benten accepting what the pilgrim has offered, or is about to offer, and it is taken as a sign that the road of duty will be blessed if they keep to it as Sayo did. Some find the pin fallen and lying beside them on the mat, and the Custodian counsels them that Benten is not yet asking this of them - that the matter is not settled, and that they should not yet give up what they love. Some are graced with hearing, in the night, the small sound of the silver leaves moving at the blossom when they have not moved their head; this is Sayo sitting with them, and those who hear it are asked to keep it to themselves. Most keep the vigil and feel only the weight of the pin, and this is no failure. Benten has seen what they carry.
+
+The pin is never given to a pilgrim to take away, and it is never worn outside the alcove. It is never set in the hair of anyone who has come to ask Benten's help in breaking a betrothal or leaving a marriage; the Custodian asks each petitioner, before the vigil, whether this is what they seek, and sends away any who say that it is. It is not a relic for those who would choose their love over their duty. It is a relic for those who are trying to bear the choice they have made, or must make.
+
+The temple workshop sells small silver plum-blossom pins, unadorned, to those who have kept the vigil. Many Scorpion households keep one somewhere they need not look at it often. They are not courting gifts, and it is considered unlucky to give one as such.
