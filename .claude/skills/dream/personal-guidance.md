@@ -13,7 +13,10 @@ several nights. The count is meaningful, and each night answers to one part of a
 
 - **Two nights:** the matter divided into complementary halves, yin and yang.
 - **Three nights:** **desire, fear, regret** - the first triad in doctrine 2 of Kitsu Okura ("Fear, desire, regret").
-  Default order at the table: desire, fear, regret.
+  **The order is not fixed.** For Benten in matters of the heart it is desire, then fear, then regret, one per night,
+  and the sleeper knows which night is which. Another temple, or another kind of matter, may order them differently -
+  or leave them unordered: the sleeper answers all three heart-questions in advance and must then guess which night's
+  sending answered to which of the three. Record the order (or its absence) in the scene's shared file.
 - **Seven nights:** one of the sevens. The Seven Fortunes, the seven virtues of Bushido, the seven holy symbols of
   Shinseism and the seven Great Clans are the most significant and most commonly used, but the list is open: other
   sevens exist and a sitting may follow one.
