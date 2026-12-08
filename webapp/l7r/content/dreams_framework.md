@@ -60,7 +60,7 @@ A dream may be rerolled, and a reroll **replaces** the dream - you dream again, 
 
 - spending a **Player Character Point** - which may be done again and again, one reroll for each point spent;
 - the advantage **Lucky**, once per adventure;
-- a **Togashi Ise Zumi**'s fourth-dan gift, for which dream rolls count as contested - though the monk must keep the rerolled dream even if it is worse;
+- a **Togashi Ise Zumi**'s fourth-dan gift, for which dream rolls count as contested;
 - spending **void points scaled by your Honor**: **(6 minus your Honor)** points, declared after you see your roll and before you wake, and payable with the void a night's rest restores - so the honorable reroll cheaply, and the dishonorable dearly. Honor runs in half-steps, so a character at 3.5 Honor owes a cost that falls between 2 and 3 points, settled by a 50/50 roll that rounds it up or down. Spending void points may only produce one additional dream roll, regardless of whether a character has enough void points to continue rerolling.
 
 The Merchant fifth-dan reroll does not reach dream rolls. And a reroll is never blind: should it land on no dream or a meaningless one, you are told as much - so a reroll can never quietly confound a true sending with a convincing lie.
