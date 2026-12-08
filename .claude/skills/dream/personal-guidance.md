@@ -11,7 +11,11 @@ Group guidance reads the god's will in the aggregate of 3-5 sleepers on one nigh
 gets one dream a night, which is too small a sample to mean anything, so personal guidance spreads the aggregate over
 several nights. The count is meaningful, and each night answers to one part of a whole:
 
-- **Two nights:** the matter divided into complementary halves, yin and yang.
+- **Two nights:** the matter divided into complementary halves, yin and yang. All things divide into two complementary
+  parts, so there is no standard pair the way there are standard sevens: the pair is chosen to fit the guidance sought.
+  Examples (illustrative, not a list): joy and sorrow; night and day; profit and loss; what is known and what is secret;
+  the wrathful aspect of a fortune and its benevolent aspect (a common choice, though which aspects a fortune has still
+  depends on the fortune and the matter). No two-night sitting has been run yet.
 - **Three nights:** **desire, fear, regret** - the first triad in doctrine 2 of Kitsu Okura ("Fear, desire, regret").
   **The order is not fixed.** For Benten in matters of the heart it is desire, then fear, then regret, one per night,
   and the sleeper knows which night is which. Another temple, or another kind of matter, may order them differently -

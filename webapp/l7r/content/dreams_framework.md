@@ -73,7 +73,7 @@ A group reads the god's will in the aggregate of many dreams on one night. One p
 
 The number of nights is never arbitrary, for each night answers to one part of a whole:
 
-- **Two nights** divide the matter into complementary halves, as yin and yang.
+- **Two nights** divide the matter into complementary halves, as yin and yang. Every aspect of existence divides so, and the halves are chosen to fit the guidance sought: joy and sorrow, night and day, profit and loss, what is known and what is secret, or the wrathful and the benevolent aspects of the Fortune beseeched. There are as many such pairs as there are matters to ask about.
 - **Three nights** are **desire, fear, and regret** - the first three of the forces that Kitsu Okura names as moving us to act. Where they come in order - as in seeking Benten's guidance on a matter of the heart, desire on the first night, fear on the second, regret on the third - the sleeper knows which night answers to which. Other temples, or other matters, may order them otherwise, or not at all, and then the sleeper must work out which night's sending answered to which.
 - **Seven nights** answer to one of the great sevens: the Seven Fortunes, the seven virtues of Bushido, the seven holy symbols of Shinseism, the seven Great Clans. These four are the most significant and the most often used, but they are not the only sevens a sitting may follow.
 - **Four nights** are never sought, for four is the number of death.
