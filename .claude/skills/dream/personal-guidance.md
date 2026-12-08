@@ -40,8 +40,15 @@ Pre-generating tables means the answers must be a fixed binary the GM puts to th
 afraid of?". Ask each night's question **just before that night**, privately: a night's dream may shift the next
 answer, and that is the dreams working.
 
-Split 2 (the scene factor - usually which relic) is chosen once and held for every night of the sitting; drawing on two
-relics mixes aspects of the god, which is dangerous.
+**Relics: one per night, always; across nights, it depends** (GM 2026-12-08). On any single night a sleeper uses exactly
+one relic - not necessarily because more would be dangerous, but because it confuses the sending: communing with a
+fortune is reaching toward something far vaster than yourself, so the sleeper must hold to one narrow aspect at a time.
+Whether a sleeper may turn to a different relic on a later night varies case by case - by the relics, the temple, the
+matter and the fortune or other sender. Holy relics are never in opposition, but tension is not opposition: some relics
+carry so much tension between them that they cannot safely be kept in the same temple, or even the same city; some may
+share a temple but not a shrine; some may share a shrine but should not be used at the same time. Say in the shared file
+whether this sitting's relics may be mixed across nights. Pre-generating every relic x answer x night table supports a
+per-night choice either way. (The three Benten relics at Shiro Daika may be mixed across nights.)
 
 ## The divine direction can be fate rather than preference
 

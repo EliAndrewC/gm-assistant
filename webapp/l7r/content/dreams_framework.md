@@ -80,6 +80,8 @@ The number of nights is never arbitrary, for each night answers to one part of a
 
 Each night, the sleeper is asked one question about their own heart on the matter - what they truly desire, what they truly fear, what they truly regret - and it is the honest answer, not the one they would prefer to give, that shapes what the night can show them. The question is asked anew before each night, because a night's dream may change what the sleeper's heart answers on the next.
 
+A sleeper who takes up a holy relic in guided prayer takes up only one on any given night. Two at once is not necessarily dangerous, but it muddies what is sent: to commune with a Fortune is to reach toward something far vaster than oneself, and the sleeper must hold to one narrow aspect of it at a time. Whether they may turn to a different relic on a later night depends on the relics, the temple, the matter and the power beseeched. No two holy relics are ever in opposition, but tension is not opposition: some relics carry so much tension between them that they cannot safely be kept in the same temple, or even the same city; some may share a temple but not a shrine; some may share a shrine but should never be used at the same time. The temple's monks know which of their relics may follow one another, and say so.
+
 A sleeper who seeks guidance alone may still be granted a lucid dream, and a lucid dream reaches toward the dreams of others. It reaches toward the others sleeping in the same temple; and a sleeper who truly slept alone may find that someone else, somewhere, was seeking a dream that same night - perhaps on a matter close to their own, perhaps not - and that the lucid dream finds them.
 
 ## Dreaming wounded
