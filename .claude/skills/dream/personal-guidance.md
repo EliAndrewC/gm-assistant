@@ -58,7 +58,12 @@ relics, two answers, three nights = 18 per PC; three PCs = 54). Pre-generate all
 - Scramble the die faces separately for each night (`randomize_bands.py` once per night); the maps may be shared by all
   sleepers on the same night.
 - **Files:** one shared apparatus file (relics, roll maps, refresh, shared pools, the 10's menu) plus one file per PC
-  (question, divine direction, heart-questions, tables, design notes). **One OP page per PC**, the public body listing
+  (a **Background** section first, then question, divine direction, heart-questions, tables, design notes).
+- **The Background section is the GM's whole account, not a summary** (GM 2026-12-08): who the PC is, their history,
+  what they are asking and why, the reasoning behind each heart-question, and everything locked in as fated - including
+  the names and places the dreams themselves must never show (Medin al Salaat, for Moriko). It goes in the GM-only
+  section of the OP page, so later sessions, and an eventual public example page once the campaign is past it, have the
+  complete context. **One OP page per PC**, the public body listing
   the relics and the nights, the GM-only section holding the PC's file plus the shared apparatus.
 
 ## The lucid dream when someone dreams alone
