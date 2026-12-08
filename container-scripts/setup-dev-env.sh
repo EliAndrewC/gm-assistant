@@ -95,11 +95,21 @@ echo "==> playwright browser + its OS libraries"
 # "libglib-2.0.so.0: cannot open shared object file" because the OS libraries it links against are
 # not in this image. --with-deps apt-installs those too (it shells out to sudo, which is why this
 # script belongs inside the container). ~180MB download, skipped when already unpacked.
+# debconf: with no tty, apt's debconf walks Dialog -> Readline -> Teletype on stderr before falling back
+# to Noninteractive ("unable to initialize frontend" lines on every fresh container). Setting
+# DEBIAN_FRONTEND here would not reach it: sudo's env_reset drops it. Pin the frontend in debconf's
+# own database instead, which sudo apt-get reads.
+echo 'debconf debconf/frontend select Noninteractive' | sudo debconf-set-selections
 python3 -m playwright install --with-deps chromium >/dev/null
 
 # flyctl lands in ~/.fly/bin, which webapp/Makefile already puts on PATH (feature 229: it used to be
 # installed by hand, from a memory note, whenever a clone first deployed).
-[ -x "$HOME/.fly/bin/flyctl" ] || command -v flyctl >/dev/null || curl -fsSL https://fly.io/install.sh | sh >/dev/null
+# The installer writes a progress bar and "set update channel" to stderr: hide its output on success,
+# show it on failure (pipefail, set above, makes a curl failure fail the pipe).
+FLY_LOG="$(mktemp)"
+[ -x "$HOME/.fly/bin/flyctl" ] || command -v flyctl >/dev/null || \
+    { curl -fsSL https://fly.io/install.sh | sh >"$FLY_LOG" 2>&1 || { cat "$FLY_LOG"; rm -f "$FLY_LOG"; exit 1; }; }
+rm -f "$FLY_LOG"
 
 # ---- the claude() wrapper ----------------------------------------------------------------------
 # WHY a system-prompt append and not a CLAUDE.md line: CLAUDE.md sits BELOW the system prompt in the
