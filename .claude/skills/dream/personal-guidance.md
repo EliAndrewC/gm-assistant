@@ -3,7 +3,8 @@
 **Load this file when:** a sleeper seeks guidance alone (or several PCs each bring their own question to the same
 temple), when any sleeper is wounded, or when a void reroll might end in void debt. Rulings are the GM's, 2026-12-08,
 made while building the Benten sitting at Shiro Daika (`pool-local/benten-dreams-shiro-daika-*.md`, the worked
-example, with one OP page per PC: `benten-dreams-kitsune-moriko` first).
+example, with one OP page per PC: `benten-dreams-kitsune-moriko`, `benten-dreams-tsuruchi-toshihiro`,
+`benten-dreams-tsuruchi-sadakichi`).
 
 ## Why several nights
 
@@ -32,8 +33,10 @@ In group guidance split 1 is the sleeper's leaning on a decision. In personal gu
 per night**, with two answers, about how the sleeper *feels* - not what they have decided or think best:
 
 - **Desire:** what do they want in their heart of hearts?
-- **Fear:** which answer do they dread? Use the **same pair of answers as desire**, so that a sleeper can fear exactly
-  what they desire (people often do) and the two nights rhyme.
+- **Fear:** which answer do they dread? It **often uses the same pair of answers as desire**, so that a sleeper can
+  fear exactly what they desire (people often do) and the two nights rhyme (Moriko). But it may have its own axis
+  where the dread lies elsewhere: Sadakichi's desire asks whether he wants a partner who could see him whole, while his
+  fear asks whether he dreads being caught or finds the risk part of the thrill.
 - **Regret:** its own pair of answers, about the past.
 
 Pre-generating tables means the answers must be a fixed binary the GM puts to the player, not an open "what are you
