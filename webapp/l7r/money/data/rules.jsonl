@@ -62,3 +62,4 @@
 {"rule": "a fine bowstring costs at least half a skilled day", "row": "bowstring-fine", "at_least": [["wage-skilled-day", 0.5]], "why": "a specialist's careful laying and resining"}
 {"rule": "a fine bow costs at least a fine bowstring", "row": "bow-fine", "at_least": [["bowstring-fine", 1]], "why": "the string is the cheap, replaceable part"}
 {"rule": "a straw mat costs at least a fifth of a laborer-day", "row": "straw-mat", "at_least": [["wage-unskilled-day", 0.2]], "why": "a quarter to a half of a day's pay in Edo and Mino (diagram 0337)"}
+{"rule": "freight by pack horse costs at least freight by river", "row": "freight-land", "at_least": [["freight-river", 1]], "why": "overland rice cost several times water freight (diagram 0355, 0356)"}

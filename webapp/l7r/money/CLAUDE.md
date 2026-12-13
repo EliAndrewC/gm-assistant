@@ -29,7 +29,7 @@ toolkit's Money section is `/money` (landing), `/money/koku` (the playground) an
 | `data/eras/<id>.json` | Coins, goods and a day's wage in grams of pure silver at one place and time; `kyoto-1745` is the reference (its rice anchors Rokugan's coin), at the Genbun monme. A price with `borrowed` (another era's ratio, or set equal to a good) is left out of the cross-era mean unless nothing else prices the good. A price with `excluded` (the GM's ruling that it is not pre-modern: Tokyo 1882's linen and kerosene) is left out always. WRITTEN by `specs/222-money-basket-and-section/measure/eras.py` from diagram#13's figures: edit the script, run it, then `export`. |
 | `data/conversions.json` | Generated; regenerate with `export` after any change to the above. |
 | `data/wages.json` | Dated US unskilled wages for the wage-dollar reading; newest is the default. |
-| `data/ledger.jsonl` | The price ledger, one row per line, figures in sen. Rows with an `id` are synthesis rows; `shrine/...` rows price the shrine builder (feature 216). |
+| `data/ledger.jsonl` | The price ledger, one row per line, figures in sen unless the row's `unit` says otherwise (feature 233: `place`, `unit`, `kg`). Rows with an `id` are synthesis rows; `shrine/...` rows price the shrine builder (feature 216). |
 | `data/rules.jsonl` | Consistency rules. |
 | `data/swings.jsonl` | One note per class of good: steady, swung or sticky across periods, and why (diagram#15). `price` prints the first class sharing a row's tag, so a specific class precedes `food`. |
 | `data/estimates.jsonl` | Logged guesses. **Append only**: a test fails if a committed line changes. |
