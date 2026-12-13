@@ -29,6 +29,15 @@ One JSON object per line of `data/ledger.jsonl`:
   (`rules.py`) that names it. A row without an `id` is a SOURCE row: what one source says, as
   found; source rows may disagree with each other (place, period, debased coin, unit) and no rule
   binds them. An answer never comes straight from a source row (spec 219 FR-011).
+- `place` (optional, feature 233): where the price belongs - a producing region, a consuming city,
+  a Rokugani or a historical place - named in `data/places.json`; `check` refuses any other name.
+  Two rows for one good at two places are the two ends of a route, not a disagreement.
+- `unit` (optional, feature 233): what `low`/`high` count, `sen` when absent. A row in another unit
+  (a ratio, a percent, a count, days, years: a researched spread between two places, a merchant's
+  margin, a ship's crew) may hold decimals, gets no coins or dollar readings, and stays off the
+  price sheets.
+- `kg` (optional, feature 233): the weight of what `per` buys, so freight priced per 100 kg per
+  100 km scales to the row (`carry`).
 
 SWINGS (`data/swings.jsonl`, GM 2026-10-24, from diagram#15): one line a class of good, saying
 whether its real-world price was steady, swung or (a wage) sticky across days, years, places and
@@ -50,8 +59,14 @@ __all__ = [
     'LEDGER',
     'SWINGS',
     'Row',
+    'MODES',
+    'PLACES',
+    'UNITS',
+    'Place',
+    'Route',
     'Swing',
     'load',
+    'load_places',
     'load_swings',
     'problems',
     'search',
@@ -66,20 +81,39 @@ SWINGS = DATA / 'swings.jsonl'
 VERDICTS = ('steady', 'swung', 'sticky')
 DIAGRAM = 'https://github.com/EliAndrewC/diagram/'
 _SOURCE_PREFIXES = ('https://', 'canon:', 'lead:', 'derived:')
-_FIELDS = {'id', 'item', 'low', 'high', 'per', 'label', 'source', 'notes', 'tags'}
+PLACES = DATA / 'places.json'
+MODES = ('land', 'river', 'sea')
+UNITS = ('sen', 'ratio', 'percent', 'count', 'days', 'years')
+_FIELDS = {
+    'id',
+    'item',
+    'low',
+    'high',
+    'per',
+    'label',
+    'source',
+    'notes',
+    'tags',
+    'place',
+    'unit',
+    'kg',
+}
 
 
 @dataclass(frozen=True, slots=True)
 class Row:
     item: str
-    low: int
-    high: int
+    low: float
+    high: float
     per: str
     label: str
     source: str
     notes: str = ''
     tags: tuple[str, ...] = field(default=())
     id: str = ''
+    place: str = ''
+    unit: str = 'sen'
+    kg: float | None = None
 
     @property
     def verified(self) -> bool:
@@ -91,8 +125,8 @@ class Row:
         return self.source.startswith(DIAGRAM)
 
 
-def problems(raw: dict[str, object]) -> list[str]:
-    """Why a ledger line is not acceptable (empty when it is)."""
+def problems(raw: dict[str, object], places: frozenset[str] | None = None) -> list[str]:
+    """Why a ledger line is not acceptable (empty when it is); `places` are the known names."""
     out = []
     missing = {'item', 'low', 'high', 'per', 'label', 'source'} - raw.keys()
     if missing:
@@ -100,8 +134,31 @@ def problems(raw: dict[str, object]) -> list[str]:
     if extra := raw.keys() - _FIELDS:
         out.append(f'unknown {", ".join(sorted(extra))}')
     low, high = raw.get('low'), raw.get('high')
-    if not (isinstance(low, int) and isinstance(high, int) and 0 <= low <= high):
-        out.append('low/high must be whole sen with 0 <= low <= high')
+    unit = raw.get('unit', 'sen')
+    if unit not in UNITS:
+        out.append(f'unit must be one of {", ".join(UNITS)}')
+    number = int if unit == 'sen' else (int, float)
+    if not (
+        isinstance(low, number)
+        and isinstance(high, number)
+        and not isinstance(low, bool)
+        and not isinstance(high, bool)
+        and 0 <= low <= high
+    ):
+        out.append(
+            'low/high must be whole sen with 0 <= low <= high'
+            if unit == 'sen'
+            else f'low/high must be numbers of {unit} with 0 <= low <= high'
+        )
+    kg = raw.get('kg')
+    if 'kg' in raw and not (isinstance(kg, (int, float)) and not isinstance(kg, bool) and kg > 0):
+        out.append('kg must be a positive weight, the kilograms of what `per` buys')
+    place = raw.get('place')
+    if 'place' in raw and places is not None and place not in places:
+        out.append(
+            f'place {place!r} is not in data/places.json: use one of {", ".join(sorted(places))}, '
+            'or add the place there with its canon or research source'
+        )
     if raw.get('label') not in LABELS:
         out.append(f'label must be one of {", ".join(LABELS)}')
     source = raw.get('source')
@@ -120,13 +177,65 @@ def problems(raw: dict[str, object]) -> list[str]:
     return out
 
 
-def load(path: Path = LEDGER) -> list[Row]:
+@dataclass(frozen=True, slots=True)
+class Place:
+    """A place a price belongs to: Rokugani (a canon source) or historical (a research source)."""
+
+    name: str
+    kind: str
+    source: str
+    aliases: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True, slots=True)
+class Route:
+    """A recorded distance between two places, either way round."""
+
+    a: str
+    b: str
+    mode: str
+    km: float
+    source: str
+
+
+def load_places(path: Path = PLACES) -> tuple[list[Place], list[Route]]:
+    data = json.loads(path.read_text())
+    places: list[Place] = []
+    for raw in data['places']:
+        if raw.keys() - {'name', 'kind', 'source', 'aliases'} or not {'name', 'kind', 'source'} <= (
+            raw.keys()
+        ):
+            raise ValueError(f'{path.name}: a place needs name, kind, source (aliases optional)')
+        if raw['kind'] not in ('rokugan', 'history'):
+            raise ValueError(f'{path.name}: {raw["name"]}: kind must be rokugan or history')
+        if not raw['source'].startswith(('canon:', 'https://', 'derived:')):
+            raise ValueError(
+                f'{path.name}: {raw["name"]}: source must be canon:, https:// or derived:'
+            )
+        places.append(Place(raw['name'], raw['kind'], raw['source'], tuple(raw.get('aliases', ()))))
+    names = {p.name for p in places}
+    routes: list[Route] = []
+    for raw in data['routes']:
+        if raw.keys() - {'from', 'to', 'mode', 'km', 'source', 'note'} or raw['mode'] not in MODES:
+            raise ValueError(
+                f'{path.name}: a route needs from, to, mode ({", ".join(MODES)}), km, source'
+            )
+        if not {raw['from'], raw['to']} <= names:
+            raise ValueError(
+                f'{path.name}: route {raw["from"]} - {raw["to"]} names an unknown place'
+            )
+        routes.append(Route(raw['from'], raw['to'], raw['mode'], raw['km'], raw['source']))
+    return places, routes
+
+
+def load(path: Path = LEDGER, places_path: Path = PLACES) -> list[Row]:
+    names = frozenset(p.name for p in load_places(places_path)[0])
     rows: list[Row] = []
     for number, line in enumerate(path.read_text().splitlines(), 1):
         if not line.strip():
             continue
         raw = json.loads(line)
-        if found := problems(raw):
+        if found := problems(raw, names):
             raise ValueError(f'{path.name} line {number}: {"; ".join(found)}')
         row = Row(**{**raw, 'tags': tuple(raw.get('tags', ()))})
         if row.id and any(r.id == row.id for r in rows):

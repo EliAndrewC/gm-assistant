@@ -154,6 +154,7 @@ def eligible(row: Row) -> bool:
     return (
         bool(row.id)
         and row.label != 'comparative'
+        and row.unit == 'sen'
         and not {'construction', 'shrine'} <= set(row.tags)
     )
 
@@ -314,11 +315,13 @@ def sheets(
         items = tuple(
             Item(
                 r,
-                price(r.low, r.high),
-                _span(_days(r.low), _days(r.high)) if r.low else f'up to {_days(r.high)}',
-                _span(_dollars(r.low, per), _dollars(r.high, per))
+                price(int(r.low), int(r.high)),
+                _span(_days(int(r.low)), _days(int(r.high)))
                 if r.low
-                else f'up to {_dollars(r.high, per)}',
+                else f'up to {_days(int(r.high))}',
+                _span(_dollars(int(r.low), per), _dollars(int(r.high), per))
+                if r.low
+                else f'up to {_dollars(int(r.high), per)}',
                 SOLIDITY[r.label],
                 r.label == 'historical' and r.source.startswith('lead:'),
             )

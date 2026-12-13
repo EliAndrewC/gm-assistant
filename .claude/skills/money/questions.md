@@ -290,6 +290,37 @@ Adjusted 2026-11-23: the Ryoko Owari tier from 1.1-3.2 bu to 1-2.1 bu a bale (ba
 charged a 15% tariff at every border crossed (two to four) where canon charges one, at the city of sale (GM: "charcoal is
 no exception to the general rule").
 
+## Trade
+
+**Q16. What a good costs far from where it is made** (GM 2026-11-23, the Many-Colored Yasuki's cargoes; estimates
+E0220-E0238; diagram#24, answered by 0339-0345 and 0352-0358, feature 454). Use `carry` (`trade.md`).
+
+The model is the charcoal recipe's: the price where the good is made + freight (`freight-land` 25-50, `freight-river`
+5-7, `freight-sea` 5-20 sen per 100 kg per 100 km) + a merchant's margin (`margin-long-haul`, 1.3-1.5x, estimated)
++ ONE tariff, a share of the sale at the city of sale (typical 15%; 20% with no arrangement; 10% when the local
+daimyo waives; 5% when the Family and Clan above the gate have negotiated their layers to zero; nothing in transit).
+
+What history measured, city over producer: Japan **1.0-1.4x** with freight inside (raw silk Kyoto over Maebashi and
+Fukushima 1.01-1.43, iron Osaka over a Harima works 1.14-1.15, rice Osaka over Fukui 1.1-1.25, safflower 0.92-1.33);
+China's export tea **1.7-2.75x** (mostly carriage, duty and interest); sugar 1.44-1.77 (Nagasaki 1692, Takow to
+Yokohama 1871). Japanese wholesalers took 1-3% commission; the Mitsui buying store netted ~2.8% of sales; one Iwami
+ship netted ~2% a round voyage. Freight by sea was about as cheap as by river, a fifth or less of a pack horse.
+
+**The model runs dearer than Japan's history**: one 15% tariff and a 1.3-1.5x margin alone make ~1.5-1.75x before
+freight, against Japan's 1.0-1.4x in all. It sits nearer China's tea. Which Rokugan is like is open for the GM
+(`margin-long-haul`'s note); nothing in canon or the charcoal rows was retuned.
+
+**Ships** (0357): a coastal trader carried 250-1,800 koku of burthen (a weight, ~150 kg, not the canon's koku of
+rice), 1,000 typical by 1800; 5 hands on 330 koku, 16 on 1,000; a hand 0.36-0.77 koku of rice a month, food apart;
+built for ~1,000 ryo (600-760 koku in Rokugan's coin) for 1,000 koku; 20-30 years with repairs; Osaka-Edo 12-32 days.
+Hired by freight, not by the month (charter SILENT).
+
+**Producing places in the ledger**: tea in Sparrow lands (`tea-sparrow`, 1-3 zeni a kg, carried over from the Wuyi
+hills); Fox white charcoal at the kilns. Others need the GM's word on where a good is grown before a row goes in.
+Adjusted 2026-12-13, because calibration showed food guesses for tea and sugar 2-10x high (E0221 tea at the producer
+20-60 sen a kg against 9-28; E0223 brown sugar 15-40 against 2-4) and raw silk about 2x low (E0225, 300-700 against
+850-990): price a processed cash crop at the producer from research, not as "a few times rice".
+
 ## Household work (time, not money)
 
 **Q15. How much unpaid work a household did, by task** (GM 2026-10-26; estimates E0194-E0218 in hours, days, percent

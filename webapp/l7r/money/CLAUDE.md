@@ -17,9 +17,11 @@ toolkit's Money section is `/money` (landing), `/money/koku` (the playground) an
 | `household.py` | The household-work page (`/money/household`, feature 231): loads `data/household.json` (every figure with the research's verdict and question file; one without either fails to load) and sets homemade goods beside the ledger's market price and the day wages. |
 | `../templates/_money_terms.html` | The section's explainers (goods dollars, wage dollars, the means, the baskets): native popovers opened by `term()` / `why()`; imported `with context` so they can quote the page's live figures. A new control or term that a reader could ask "what is this?" about gets one here. |
 | `ledger.py` | Load, validate and search the price ledger; the row rules are in its docstring. |
+| `carry.py` | A good carried from one place and sold at another (feature 233): freight by mode, the canon's tariff layers, the merchant's margin, researched spreads beside the derived ratio. The model is in its docstring. |
+| `data/places.json` | Places a ledger row may name (`place`), with canon or research sources, and the few recorded routes. |
 | `rules.py` | Consistency rules between synthesis rows (`data/rules.jsonl`): a kimono costs at least its cloth. |
 | `calibration.py` | The estimate log, request links and findings (feature 220), and the calibration measures. |
-| `__main__.py` | The command line the skill runs (`convert`, `dollars`, `price`, `history`, `baskets`, `era`, `reprice`, `crosscheck`, `export`, `check`, and the estimate log's commands). |
+| `__main__.py` | The command line the skill runs (`convert`, `dollars`, `price`, `carry`, `history`, `baskets`, `era`, `reprice`, `crosscheck`, `export`, `check`, and the estimate log's commands). |
 | `data/goods.json` | Every good a basket may hold: name, unit, why. |
 | `data/baskets/<id>.json` | What a basket holds, per adult per year. `standard` is the default; `complete: true` marks a whole household year, the only kind the whole-basket reading uses. Since feature 224 its soybeans are split into miso (39 kg), soy sauce (13.8 L) and whole beans (34.4 kg), the basis in `goods.json` and the basket's description. |
 | `data/era-weights.json` | Each era's weight in Rokugan's prices; an era not named weighs 1 (provisional until the GM weighs them). |
@@ -36,7 +38,7 @@ toolkit's Money section is `/money` (landing), `/money/koku` (the playground) an
 ## Testing
 
 ```
-( cd webapp && python3 -m pytest -n auto tests/test_money.py tests/test_money_basket.py tests/test_money_calibration.py tests/test_money_routes.py tests/test_money_js.py )
+( cd webapp && python3 -m pytest -n auto tests/test_money.py tests/test_money_carry.py tests/test_money_basket.py tests/test_money_calibration.py tests/test_money_routes.py tests/test_money_js.py )
 ( cd webapp && python3 -m l7r.money check && python3 -m l7r.money calibration && python3 -m l7r.money estimates --open )
 ```
 
@@ -51,6 +53,10 @@ off: the averaged figure moves and the whole-basket figure does not. Pick Calros
 arithmetic mean with every good on: the two figures match. Click "goods dollars", "Which should I pick?" and "What are these?": each opens a write-up, Esc closes it. A source or research link opens in a new tab. Open "Which periods set Rokugan's prices": the periods that price only rice have no weight row and are named under the table. Set Kyoto
 1745-54's weight to 0: fish's detail now rests on Beijing 1615, Beijing 1820, Canton and Tokyo only. The address bar carries each change and
 reloading it reproduces the figures. Open `/money`: the Rokugani saying sits under the masthead, captioned as a Rokugani saying (no source for it as a real proverb was found, so it is setting flavor), and "What the records leave out" follows the tool cards. Open `/money/household`: every figure carries a badge that opens its research page, untimed tasks read "not recorded", and the cloth row's market price matches the price sheets' cotton-cloth row. Screenshots: the `money*` entries in `tests/screenshot.py`.
+
+`carry` by hand: `python3 -m l7r.money carry fox white bale --from Fox --to "Ryoko Owari"` lands inside
+`charcoal-white-far-bale`'s 1-2.1 bu; `carry raw silk --from Maebashi --to Kyoto --margin 1.0 --tariff transit` prints
+Kyoto's recorded price and the 1.01-1.43x spread beside the derived 1.00x.
 
 `test_every_ledger_row_carries_label_and_source` loads the real ledger, so a row without a label or source fails the
 gate.

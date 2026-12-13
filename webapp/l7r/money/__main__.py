@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Protocol
 
 from l7r.money import basket as bk
-from l7r.money import bls, coins, conversions, ledger
+from l7r.money import bls, carry, coins, conversions, ledger
 from l7r.money import calibration as cal
 from l7r.money.readings import (
     LABORER_KOKU_YEAR,
@@ -116,7 +116,7 @@ def _pick[T: _Dated](items: Sequence[T], date: str | None, what: str) -> T:
 
 def _span(low: float, high: float, unit: str = 'sen') -> str:
     if unit != 'sen':
-        word = '' if unit == 'count' else f' {unit}'
+        word = {'count': '', 'ratio': ' times'}.get(unit, f' {unit}')
         return f'{low:g}{word}' if low == high else f'{low:g} to {high:g}{word}'
     if low == high:
         return coins.everyday(int(low))
@@ -168,8 +168,11 @@ def _price(args: argparse.Namespace, basis: _Basis) -> None:
             flag += ': a yardstick from another society, not a Rokugani price'
         elif not row.id:
             flag += '; source row: synthesize before answering'
-        _say(f'{row.item}: {_span(row.low, row.high)} per {row.per}  [{row.label}{flag}]')
-        _say(f'  {basis.dollars(row.low, row.high)}')
+        where = f' (at {row.place})' if row.place else ''
+        span = _span(row.low, row.high, row.unit)
+        _say(f'{row.item}{where}: {span} per {row.per}  [{row.label}{flag}]')
+        if row.unit == 'sen':
+            _say(f'  {basis.dollars(int(row.low), int(row.high))}')
         _say(f'  source: {row.source}')
         if row.notes:
             _say(f'  notes: {row.notes}')
@@ -178,6 +181,29 @@ def _price(args: argparse.Namespace, basis: _Basis) -> None:
         _say(f'across periods ({swing.cls}: {swing.verdict}): {swing.note}')
         _say(f'  source: {swing.source}')
     _say('\n'.join(basis.lines()))
+
+
+def _carry(args: argparse.Namespace, basis: _Basis) -> None:
+    places, routes = ledger.load_places()
+    km = args.km if args.ri is None else args.ri * carry.KM_PER_RI
+    try:
+        duty = carry.tariff(args.tariff, args.family, args.clan, args.local)
+        margin = None if args.margin is None else carry.parse_margin(args.margin)
+        answer = carry.carry(
+            ledger.load(),
+            places,
+            routes,
+            args.words,
+            args.origin,
+            args.to,
+            km=km,
+            mode=args.mode,
+            duty=duty,
+            margin=margin,
+        )
+    except carry.CarryError as e:
+        raise SystemExit(str(e)) from None
+    _say('\n'.join(carry.lines(answer)))
 
 
 def _history(args: argparse.Namespace, basis: _Basis) -> None:
@@ -447,6 +473,26 @@ def main(argv: Sequence[str] | None = None) -> int:
     p = sub.add_parser('price', help='ledger rows matching every word')
     p.add_argument('words', nargs='+')
     p.set_defaults(run=_price)
+    p = sub.add_parser(
+        'carry', help='a good carried from one place and sold at another (feature 233)'
+    )
+    p.add_argument('words', nargs='+', help='words naming the good, as for `price`')
+    p.add_argument('--from', dest='origin', required=True, help='where the good is bought')
+    p.add_argument('--to', required=True, help='where it is sold')
+    p.add_argument('--km', type=float, help='distance, when no route is recorded')
+    p.add_argument('--ri', type=float, help='distance in ri (3.927 km)')
+    p.add_argument('--mode', choices=ledger.MODES, help='land, river or sea (default: the route)')
+    p.add_argument(
+        '--tariff',
+        choices=tuple(carry.TARIFFS),
+        default='typical',
+        help='the arrangement at the gate of sale (default typical, ~15%%)',
+    )
+    p.add_argument('--family', type=float, help='Family layer in percent, 0-2 (negotiated)')
+    p.add_argument('--clan', type=float, help='Clan layer in percent, 0-3 (negotiated)')
+    p.add_argument('--local', type=float, help="local daimyo's portion in percent, 0-10")
+    p.add_argument('--margin', help="merchant's margin, e.g. 1.3 or 1.3-1.5")
+    p.set_defaults(run=_carry)
     sub.add_parser('history', help='dollars per koku for every snapshot').set_defaults(run=_history)
     sub.add_parser('baskets', help='dollars per koku for every basket').set_defaults(run=_baskets)
     p = sub.add_parser('reprice', help='start the next dated price snapshot')

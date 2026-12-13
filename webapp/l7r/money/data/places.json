@@ -1,0 +1,284 @@
+{
+ "_doc": "Places a ledger price can belong to (feature 233). Rokugani places cite the canon; historical ones the diagram question that names them. routes: the distances the skill has; any other distance the asker supplies, and `carry` prints that it was supplied.",
+ "places": [
+  {
+   "name": "Otosan Uchi",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Ryoko Owari",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Toshi Ranbo",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "The Yasuki Estates",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\"",
+   "aliases": [
+    "Yasuki Estates"
+   ]
+  },
+  {
+   "name": "Kyuden Daidoji",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Shiro Otaku",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kyuden Shinjo",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kyuden Matsu",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kyuden Doji",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kyuden Mirumoto",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kyuden Ikoma",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kyuden Akodo",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kyuden Hida",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kyuden Shiba",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Shiro Shosuro",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kyuden Bayushi",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kyuden Tsume",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Shinden Isawa",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kaimetsu Toshi",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Shinden Togashi",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Large Cities\""
+  },
+  {
+   "name": "Kyuden Kakita",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Non-criminal bounties targeting political adversaries\""
+  },
+  {
+   "name": "Shiro Etsuko",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"Example bounties\""
+  },
+  {
+   "name": "Sparrow lands",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"The Sparrow Clan\"",
+   "aliases": [
+    "Sparrow"
+   ]
+  },
+  {
+   "name": "Fox lands",
+   "kind": "rokugan",
+   "source": "canon:setting/l7r.md \"The Fox Clan's economy\"",
+   "aliases": [
+    "Fox kilns",
+    "Fox"
+   ]
+  },
+  {
+   "name": "Kyoto",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0339-what-did-raw-silk-and-iron-cost-where-they-were-made-against-the-city-that-used-them.html"
+  },
+  {
+   "name": "Maebashi",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0339-what-did-raw-silk-and-iron-cost-where-they-were-made-against-the-city-that-used-them.html"
+  },
+  {
+   "name": "Fukushima district",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0339-what-did-raw-silk-and-iron-cost-where-they-were-made-against-the-city-that-used-them.html"
+  },
+  {
+   "name": "Harima ironworks",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0339-what-did-raw-silk-and-iron-cost-where-they-were-made-against-the-city-that-used-them.html"
+  },
+  {
+   "name": "Osaka",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0339-what-did-raw-silk-and-iron-cost-where-they-were-made-against-the-city-that-used-them.html"
+  },
+  {
+   "name": "Edo",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0355-what-did-carrying-goods-by-sea-cost-along-japans-coasts-and-how-long-did-a-voyage-take.html"
+  },
+  {
+   "name": "Amami islands",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0340-what-did-sugar-and-tea-cost-where-they-were-made-against-osaka-and-edo.html"
+  },
+  {
+   "name": "Nagasaki",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0342-what-did-imported-sugar-spices-and-medicines-cost-at-nagasaki-against-kyoto-and-osaka.html"
+  },
+  {
+   "name": "Yamagata",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0341-what-did-safflower-and-rice-cost-where-they-were-grown-against-kyoto-and-osaka.html"
+  },
+  {
+   "name": "Fukui",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0341-what-did-safflower-and-rice-cost-where-they-were-grown-against-kyoto-and-osaka.html"
+  },
+  {
+   "name": "Wuyi hills",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0344-what-did-tea-raw-silk-and-sugar-cost-in-china-where-they-were-made-against-the-city-that-bought-them.html"
+  },
+  {
+   "name": "Canton",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0344-what-did-tea-raw-silk-and-sugar-cost-in-china-where-they-were-made-against-the-city-that-bought-them.html"
+  },
+  {
+   "name": "Shanghai",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0344-what-did-tea-raw-silk-and-sugar-cost-in-china-where-they-were-made-against-the-city-that-bought-them.html"
+  },
+  {
+   "name": "Taiwan",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0345-what-did-sugar-cost-in-taiwan-and-chinas-cities-and-incense-woods-and-medicinal-roots-beside-it.html"
+  },
+  {
+   "name": "Yokohama",
+   "kind": "history",
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0345-what-did-sugar-cost-in-taiwan-and-chinas-cities-and-incense-woods-and-medicinal-roots-beside-it.html"
+  }
+ ],
+ "routes": [
+  {
+   "from": "Fox lands",
+   "to": "Ryoko Owari",
+   "mode": "land",
+   "km": 805,
+   "source": "derived:.claude/skills/money/questions.md#fuel",
+   "note": "~205 ri overland, the charcoal recipe's figure"
+  },
+  {
+   "from": "Maebashi",
+   "to": "Kyoto",
+   "mode": "land",
+   "km": 335,
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0339-what-did-raw-silk-and-iron-cost-where-they-were-made-against-the-city-that-used-them.html",
+   "note": "straight line between the modern cities; the road was longer"
+  },
+  {
+   "from": "Fukushima district",
+   "to": "Kyoto",
+   "mode": "land",
+   "km": 520,
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0339-what-did-raw-silk-and-iron-cost-where-they-were-made-against-the-city-that-used-them.html",
+   "note": "straight line"
+  },
+  {
+   "from": "Harima ironworks",
+   "to": "Osaka",
+   "mode": "land",
+   "km": 114,
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0339-what-did-raw-silk-and-iron-cost-where-they-were-made-against-the-city-that-used-them.html",
+   "note": "straight line from Chikusa"
+  },
+  {
+   "from": "Wuyi hills",
+   "to": "Canton",
+   "mode": "land",
+   "km": 700,
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0344-what-did-tea-raw-silk-and-sugar-cost-in-china-where-they-were-made-against-the-city-that-bought-them.html",
+   "note": "river and porters"
+  },
+  {
+   "from": "Wuyi hills",
+   "to": "Shanghai",
+   "mode": "land",
+   "km": 645,
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0344-what-did-tea-raw-silk-and-sugar-cost-in-china-where-they-were-made-against-the-city-that-bought-them.html",
+   "note": "28 days"
+  },
+  {
+   "from": "Amami islands",
+   "to": "Osaka",
+   "mode": "sea",
+   "km": 905,
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0340-what-did-sugar-and-tea-cost-where-they-were-made-against-osaka-and-edo.html",
+   "note": "straight line"
+  },
+  {
+   "from": "Taiwan",
+   "to": "Yokohama",
+   "mode": "sea",
+   "km": 2350,
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0345-what-did-sugar-cost-in-taiwan-and-chinas-cities-and-incense-woods-and-medicinal-roots-beside-it.html",
+   "note": "Takow to Yokohama"
+  },
+  {
+   "from": "Osaka",
+   "to": "Edo",
+   "mode": "sea",
+   "km": 675,
+   "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0355-what-did-carrying-goods-by-sea-cost-along-japans-coasts-and-how-long-did-a-voyage-take.html",
+   "note": "about 650-700 km"
+  }
+ ]
+}

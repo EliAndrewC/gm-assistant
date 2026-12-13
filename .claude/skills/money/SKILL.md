@@ -24,6 +24,7 @@ cd /gm-assistant/webapp && python3 -m l7r.money era 20 mon --era kyoto-1745  # h
 cd /gm-assistant/webapp && python3 -m l7r.money baskets              # both readings, every basket
 cd /gm-assistant/webapp && python3 -m l7r.money history              # dollars per koku, every price snapshot
 cd /gm-assistant/webapp && python3 -m l7r.money check                # validate the ledger, baskets, snapshots, eras
+cd /gm-assistant/webapp && python3 -m l7r.money carry tea --from Sparrow --to "Kyuden Kakita" --ri 60  # a good carried and sold (trade.md)
 ```
 
 Knobs on any command: `--basket standard|standard-no-housing|bassino-ma-a`, `--snapshot YYYY-MM`,
@@ -63,7 +64,7 @@ firewood need a note.
   and place, and the Ministry of Retainers' mix of rice and coin is soft power.
 - Canon money rules to apply, not re-derive: stipend = rank squared; gifts by highest rank involved (token = that many
   zeni, consideration = bu, compensatory = koku); tariffs typically ~15% of declared sales value; interest (GM 2013)
-  15-20% a year in cities, ~25% in the countryside including fees.
+  15-20% a year in cities, ~25% in the countryside including fees. Tariffs are charged once, at the city of sale (`carry`).
 
 ## Two dollar readings of a koku - always give both, never mix them
 
@@ -133,6 +134,7 @@ cross-check on a derivation that rests on Japanese or Chinese evidence; never as
 |---|---|
 | [`questions.md`](questions.md) | A price question comes up at the table: the campaign's questions, first answers, and the category recipes (wages, lodging, transport, weapons, paper, food, offerings, rentals, clothing, drink, entertainment, construction, tools, fuel). |
 | [`calibration.md`](calibration.md) | Logging an estimate, taking in a finding for one, reading the calibration report, or adjusting a recipe. |
+| [`trade.md`](trade.md) | A good's price far from where it is made, a cargo's price at the end of a voyage, or a gate's tariff by origin (`carry`). |
 | [`research.md`](research.md) | Asking the diagram repository a question, or taking in its answer. |
 | [`updating.md`](updating.md) | Re-pricing the basket, re-taking the wage, or settling one of the open knobs. |
 | [`sources.md`](sources.md) | Pricing a household, servants or a gentleman's budget; primary sources read directly (The Complete Servant). |

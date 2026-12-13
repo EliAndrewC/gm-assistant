@@ -4,7 +4,7 @@
 
 **Created**: 2026-11-23
 
-**Status**: Draft - specified only. The GM asked for the spec and NOT the implementation; plan, tasks and implement wait for the GM.
+**Status**: Implemented 2026-12-13 (the GM, 2026-12-13: "yes option 2 please", to take in diagram#24 and work this feature). Specified 2026-11-23.
 
 **Input**: the GM's request, verbatim (dictated, 2026-11-23):
 
@@ -27,7 +27,7 @@ The "associated tooling changes", as proposed to the GM in the same conversation
 
 ## Why (the gap, as measured on 2026-11-23)
 
-- The ledger (`webapp/l7r/money/data/ledger.jsonl`, 276 rows) has one low-high range per item and no place field. A
+- The ledger (`webapp/l7r/money/data/ledger.jsonl`, 276 rows on 2026-11-23) has one low-high range per item and no place field. A
   range mixes source uncertainty, grade, and disagreement between sources; a place appears only in free-text notes.
 - No long-distance trade good is priced (tea, sugar, raw silk, spices, incense have no row; iron by weight only as a
   sickle's input). A session answering "a boatload of Yasuki sugar landed at Shiro Etsuko" had to derive every figure.
@@ -213,8 +213,8 @@ picks them up for a sea route with no code change.
 - **Distances between Rokugani places are not in canon** for most pairs; the command takes a distance from the asker
   when no recorded one exists, and prints that it was supplied.
 - **The negotiated-layer rule** (the Family and Clan above a gate may negotiate their own layers down, to zero; the
-  Imperial 5% never is) is the GM's ruling of 2026-11-23 in conversation; it is not yet written into `setting/l7r.md`. Implementation applies it; writing
-  it into the canon is the GM's call, separate from this feature.
+  Imperial 5% never is) is the GM's ruling of 2026-11-23; since then it is written into `setting/l7r.md`, "The Ministry
+  of Revenue" (read 2026-12-13).
 - **Research first, where it is cheap**: implementing before diagram#24 answers is fine (the command works on
   estimates and labels them); the GM will decide when to work the feature.
 - **The rows diagram#24 returns** enter through the existing take-in path in `research.md`; this feature adds no new
