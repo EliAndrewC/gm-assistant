@@ -264,9 +264,14 @@ everywhere; only a temple's few bales travel that far (GM 2026-10-22; E0167-E016
 A household brazier burns about a small bag a day or two; a bale lasts it two to four weeks of winter.
 A cartload of white charcoal is paid in gold by a merchant or a great shrine (the Fox Road footpads took one).
 **The bale itself** (GM 2026-11-17; E0219): charcoal is sold in its woven straw or grass bale, so every bale and
-cartload price above already includes it. Bought empty, to repack or to bale loose charcoal: **2-4 sen a bale**
-(estimated: 0.1-0.2 laborer-days of winter straw-work, the straw, a margin); a cartload takes ~33, ~0.7-1.3 bu.
-**Rules**: an empty bale >= a tenth of a laborer-day; a full black bale >= its empty bale.
+cartload price above already includes it. Bought empty, to repack or to bale loose charcoal: **1-2 sen a bale**
+(extrapolated, diagram 0335-0337: no Edo price for an empty charcoal bale survives; Edo's empty bales of unstated kind
+ran a twentieth to a thirteenth of a laborer's pay, and baling 3-10% of a full bale's price in 1914). The burners' own
+women wove them of kaya grass (Nippara, 1814). A cartload takes ~33, ~3-7 zeni. A **straw mat** is 3-6 sen (0337).
+**Rules**: an empty bale >= a twentieth of a laborer-day; a full black bale >= its empty bale; a straw mat >= a fifth
+of a laborer-day.
+Adjusted 2026-12-13: the empty bale from 2-4 to 1-2 sen, because diagram 0335 found the nearest Edo empty bales at
+0.6-1 sen (E0219 itself SILENT).
 **Canon**: shrine-grade white charcoal is a Fox Clan specialty from sacred oak under the Fox Ministry of Rites (ordinary
 charcoal under Revenue), odorless and nearly smokeless, at a premium throughout the Empire and worth counterfeiting
 (l7r.md, "The Fox Clan's economy"; the Kitsune Denhei bounty). Near Fox kilns, less; far away, add carriage.

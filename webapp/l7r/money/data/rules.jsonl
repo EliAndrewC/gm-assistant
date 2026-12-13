@@ -47,7 +47,7 @@
 {"rule": "a smith's gross takings are at least his net income", "row": "smith-village-gross", "at_least": [["smith-village-net", 1]], "why": "costs only subtract"}
 {"rule": "a hand-copied leaf costs at least a sheet of paper", "row": "book-copy-leaf", "at_least": [["paper-large-sheet", 0.5]], "why": "half a large sheet makes a leaf; the writing adds"}
 {"rule": "a county troupe's year is at least 50 market days at the low end", "row": "troupe-county-year", "at_least": [["troupe-market-day", 25]], "why": "market days are half its year at least"}
-{"rule": "an empty charcoal bale costs at least a tenth of a laborer-day", "row": "charcoal-bale-empty", "at_least": [["wage-unskilled-day", 0.1]], "why": "weaving the mat, caps and ropes"}
+{"rule": "an empty charcoal bale costs at least a twentieth of a laborer-day", "row": "charcoal-bale-empty", "at_least": [["wage-unskilled-day", 0.05]], "why": "weaving the mat, caps and ropes; Edo empty bales ran a twentieth to a thirteenth of a laborer's pay (diagram 0335)"}
 {"rule": "a full bale of black charcoal costs at least its empty bale", "row": "charcoal-bale", "at_least": [["charcoal-bale-empty", 1]], "why": "charcoal is sold in its bale"}
 {"rule": "a plain teapot costs at least a twentieth of a skilled day", "row": "teapot-plain", "at_least": [["wage-skilled-day", 0.05]], "why": "a potter throws at most about twenty small lidded pieces a day"}
 {"rule": "a moderately good teapot costs at least a plain one", "row": "teapot-moderate", "at_least": [["teapot-plain", 1]], "why": "better clay, a hotter firing, carriage and a shop"}
@@ -61,3 +61,4 @@
 {"rule": "a fine bowstring costs at least an ordinary one", "row": "bowstring-fine", "at_least": [["bowstring-ordinary", 1]], "why": "selected fiber and a specialist's work"}
 {"rule": "a fine bowstring costs at least half a skilled day", "row": "bowstring-fine", "at_least": [["wage-skilled-day", 0.5]], "why": "a specialist's careful laying and resining"}
 {"rule": "a fine bow costs at least a fine bowstring", "row": "bow-fine", "at_least": [["bowstring-fine", 1]], "why": "the string is the cheap, replaceable part"}
+{"rule": "a straw mat costs at least a fifth of a laborer-day", "row": "straw-mat", "at_least": [["wage-unskilled-day", 0.2]], "why": "a quarter to a half of a day's pay in Edo and Mino (diagram 0337)"}
