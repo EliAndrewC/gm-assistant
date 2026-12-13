@@ -280,6 +280,13 @@ weight) + a day's carriage to town (3-7 sen a bale) + a dealer's 1.2-1.5x. **Whi
 earth kiln's bales a firing (0279), sold at 2-3x. A cartload is 33 bales at the kiln price plus cart hire, no shop
 margin. **Rules**: white >= 2x black by the bale; 10 lb >= a quarter bale; a cartload >= 20 bales; a bale >= 0.6
 laborer-days.
+**`carry` against these rows** (feature 233, FR-012, 2026-12-13; typical tariff, `margin-long-haul` 1.3-1.5 to Ryoko
+Owari, 1.3 to the neighbors at 20-60 ri): the bale reproduces both tiers (Ryoko Owari 100-210 sen exactly; neighbors
+58-120 against the row's 60-110, within a tenth). The small sizes come out lower than their rows - Ryoko Owari bag 6-16
+sen against 10-20, 10 lb 31-67 against 40-80; neighbors' bag 3-9 against 5-10, 10 lb 18-39 against 20-40 - because
+the rows add a shop's small-sale margin on top of the carriage model, and the neighbors' cartload (1.4-2.9 koku at
+margin 1.0 against 2-3.5) because the cart rows are anchored on Kumano's 4-6x local black, a brand premium the cost
+model does not hold. The rows stand; the differences are recorded here.
 Adjusted 2026-10-22: the white premium cut from 3-4x to 2-3x black, and black's dealer margin read as the low end, because
 calibration showed "other: n=8, guesses run 1.57x high" (all eight are the charcoal estimates; white ran 2.2-2.6x high,
 black 1.3-1.6x high except the cartload, 0.76x).
