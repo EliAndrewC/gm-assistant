@@ -267,7 +267,7 @@ A cartload of white charcoal is paid in gold by a merchant or a great shrine (th
 cartload price above already includes it. Bought empty, to repack or to bale loose charcoal: **1-2 sen a bale**
 (extrapolated, diagram 0335-0337: no Edo price for an empty charcoal bale survives; Edo's empty bales of unstated kind
 ran a twentieth to a thirteenth of a laborer's pay, and baling 3-10% of a full bale's price in 1914). The burners' own
-women wove them of kaya grass (Nippara, 1814). A cartload takes ~33, ~3-7 zeni. A **straw mat** is 3-6 sen (0337).
+women wove them of kaya grass (Nippara, 1814). A cartload takes ~33, ~3-7 zeni. A **straw mat** is 4-6 sen (0337).
 **Rules**: an empty bale >= a twentieth of a laborer-day; a full black bale >= its empty bale; a straw mat >= a fifth
 of a laborer-day.
 Adjusted 2026-12-13: the empty bale from 2-4 to 1-2 sen, because diagram 0335 found the nearest Edo empty bales at
