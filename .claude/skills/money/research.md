@@ -85,11 +85,11 @@ what is still open.
 | [EliAndrewC/diagram#26](https://github.com/EliAndrewC/diagram/issues/26) | bows and bowstrings, ordinary and fine (`requests/0025-bows-and-bowstrings.md`; E0242-E0245) | open |
 | [EliAndrewC/diagram#27](https://github.com/EliAndrewC/diagram/issues/27) | the ranks of household service: menservants (komono, chugen, groom, wakato), women from kitchen maid to the inner quarters, the steward and head clerk who spoke for the house, perquisites and raises (`requests/0026-ranks-of-household-service.md`; E0246-E0256) | open |
 | [EliAndrewC/diagram#28](https://github.com/EliAndrewC/diagram/issues/28) | the trades by grade: carpenters apprentice to master builder, grooms and cartwrights for hire, terakoya teachers and household tutors, embroiderers and fletchers (`requests/0027-trades-by-grade.md`; E0257-E0268) | open |
+| [EliAndrewC/diagram#29](https://github.com/EliAndrewC/diagram/issues/29) | horses: farm horse and packhorse, warhorse, a horse's keep and working life (`requests/0028-horses.md`; E0269-E0273) | open |
+| [EliAndrewC/diagram#30](https://github.com/EliAndrewC/diagram/issues/30) | swords plain and fine, the work in a sword, armor munitions to fine, second-hand and pawned arms (`requests/0029-swords-and-armor.md`; E0274-E0280) | open |
+| [EliAndrewC/diagram#31](https://github.com/EliAndrewC/diagram/issues/31) | street food from stalls, the stall keeper's trade, fruit from carts, peddlers and greengrocers (`requests/0030-street-food-and-fruit.md`; E0281-E0286) | open |
 
 ## Next candidates (not yet asked)
 
-- **Horses**: a farm horse, a packhorse, a warhorse - the medieval (0.33-2 koku) and Regency (14.5 koku) comparative rows
-  disagree by an order of magnitude, and neither may set the Rokugani price.
-- **Swords and armor**: a common and a fine sword in Tokugawa Japan and Ming/Qing China, against smith and polisher
-  labor and the steel; the 2017 working figure is 1.5 koku for a samurai wakizashi, katana open.
-- **Prepared street food**: noodles, rice balls, grilled fish from a stall.
+- The flagged recipes first (weapons, food, entertainment, household, other: `calibration`), then whatever the table
+  asks for.
