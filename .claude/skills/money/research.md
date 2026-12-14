@@ -83,6 +83,8 @@ what is still open.
 | [EliAndrewC/diagram#24](https://github.com/EliAndrewC/diagram/issues/24) | what distance did to price: producer-to-market price ratios (tea, sugar, raw silk, iron), coastal sea freight, wholesalers' and shipowner-traders' margins, coastal ships' size, crew and cost (`requests/0023-producer-to-market-price-spread.md`; E0220-E0238) | answered 2026-12-08 by 0339-0345, 0352-0358: 17 graded, 2 SILENT (E0230, E0238); freight, margin, spread, both-end and ship rows in the ledger; `carry` (feature 233); `questions.md` Trade; closed |
 | [EliAndrewC/diagram#25](https://github.com/EliAndrewC/diagram/issues/25) | teapots at three grades: plain earthenware, moderately good stoneware, fine (`requests/0024-teapots.md`; E0239-E0241) | open |
 | [EliAndrewC/diagram#26](https://github.com/EliAndrewC/diagram/issues/26) | bows and bowstrings, ordinary and fine (`requests/0025-bows-and-bowstrings.md`; E0242-E0245) | open |
+| [EliAndrewC/diagram#27](https://github.com/EliAndrewC/diagram/issues/27) | the ranks of household service: menservants (komono, chugen, groom, wakato), women from kitchen maid to the inner quarters, the steward and head clerk who spoke for the house, perquisites and raises (`requests/0026-ranks-of-household-service.md`; E0246-E0256) | open |
+| [EliAndrewC/diagram#28](https://github.com/EliAndrewC/diagram/issues/28) | the trades by grade: carpenters apprentice to master builder, grooms and cartwrights for hire, terakoya teachers and household tutors, embroiderers and fletchers (`requests/0027-trades-by-grade.md`; E0257-E0268) | open |
 
 ## Next candidates (not yet asked)
 
