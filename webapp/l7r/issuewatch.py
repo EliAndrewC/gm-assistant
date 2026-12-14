@@ -97,6 +97,10 @@ WAIT_SECONDS = 60
 #: A prompt or turn end re-checks only if the last look is older than this.
 FRESH_SECONDS = 20
 HTTP_TIMEOUT = 6.0
+#: A GitHub outage (5xx, 429, a dropped connection) is reported only once it has lasted this long,
+#: then again each time it lasts this much longer. Reporting every failed look woke an idle session
+#: once a minute through a GitHub outage on 2026-12-14, each wake saying nothing had changed.
+OUTAGE_SECONDS = 900
 #: How often the busy-session notice may look at GitHub (feature 221, FR-015).
 NOTICE_SECONDS = 60
 #: What one delivery shows: the newest items, each trimmed. The issue link carries the rest.
@@ -130,7 +134,12 @@ Opener = Callable[..., Any]
 
 
 class Refused(Exception):
-    """A command cannot run; the message says how to fix it."""
+    """A command cannot run; the message says how to fix it. `transient` marks a failure that a
+    later look may not repeat (GitHub's 5xx and 429), which a watch reports only once it lasts."""
+
+    def __init__(self, message: str, *, transient: bool = False) -> None:
+        super().__init__(message)
+        self.transient = transient
 
 
 def state_dir() -> Path:
@@ -278,7 +287,10 @@ class Github:
             if exc.code == 304:
                 return Response(304, etag=etag)
             detail = exc.read().decode(errors='replace')[:300]
-            raise Refused(f'GitHub said {exc.code} to {method} {path}: {detail}') from None
+            raise Refused(
+                f'GitHub said {exc.code} to {method} {path}: {detail}',
+                transient=exc.code >= 500 or exc.code == 429,
+            ) from None
 
 
 # ---------------------------------------------------------------------------
@@ -321,6 +333,8 @@ class Watch:
     repos: dict[str, Inbox] = field(default_factory=dict)
     #: How many of `pending` the busy-session notice has already announced (feature 221, FR-014).
     noticed: int = 0
+    #: Issue or repository -> when its current run of transient failures began.
+    failing: dict[str, float] = field(default_factory=dict)
 
     @property
     def active(self) -> bool:
@@ -358,6 +372,7 @@ def locked(sid: str) -> Iterator[Watch | None]:
             checked=raw.get('checked', 0.0),
             repos={k: Inbox(**v) for k, v in raw.get('repos', {}).items()},
             noticed=raw.get('noticed', 0),
+            failing=raw.get('failing', {}),
         )
         yield watch
         if watch.active:
@@ -377,6 +392,7 @@ def _dump(watch: Watch) -> dict[str, Any]:
         'checked': watch.checked,
         'repos': {k: vars(v) for k, v in watch.repos.items()},
         'noticed': watch.noticed,
+        'failing': watch.failing,
     }
 
 
@@ -544,8 +560,9 @@ def check(watch: Watch, gh: Github, now: float, *, force: bool = False) -> None:
         try:
             filed = look_inbox(gh, repo, inbox, watch.agent)
         except (Refused, OSError, ValueError, KeyError, TypeError) as exc:
-            watch.pending.append(_item(repo, 'could not be checked', 'issue watch', '', str(exc)))
+            _failed(watch, repo, exc, now)
             continue
+        watch.failing.pop(repo, None)
         for key, stamp, item in filed:
             # Watched from its filing, so comments made before this look are delivered next.
             watch.issues.setdefault(key, Watched(since=stamp))
@@ -554,13 +571,32 @@ def check(watch: Watch, gh: Github, now: float, *, force: bool = False) -> None:
         try:
             watch.pending.extend(look(gh, key, seen, watch.agent))
         except (Refused, OSError, ValueError, KeyError, TypeError) as exc:
-            watch.pending.append(_item(key, 'could not be checked', 'issue watch', '', str(exc)))
+            _failed(watch, key, exc, now)
+        else:
+            watch.failing.pop(key, None)
     # Working an issue means watching it until it is DONE, and done is closed (GM 2026-10-04).
     for key in [k for k, seen in watch.issues.items() if seen.state == 'closed']:
         del watch.issues[key]
         watch.pending.append(
             _item(key, 'is closed, so the watch on it has ended', 'issue watch', '', '')
         )
+
+
+def _failed(watch: Watch, key: str, exc: Exception, now: float) -> None:
+    """Queue a failed look - at once if it is not an outage, else only once the outage has lasted
+    `OUTAGE_SECONDS` (and again each `OUTAGE_SECONDS` after). Nothing is missed meanwhile: the next
+    good look reads everything since the last one."""
+    transient = isinstance(exc, OSError) or (isinstance(exc, Refused) and exc.transient)
+    if transient:
+        began = watch.failing.setdefault(key, now)
+        if now - began < OUTAGE_SECONDS:
+            return
+        watch.failing[key] = now
+        detail = f'GitHub has been failing for {round((now - began) / 60)} minutes; last: {exc}'
+    else:
+        watch.failing.pop(key, None)
+        detail = str(exc)
+    watch.pending.append(_item(key, 'could not be checked', 'issue watch', '', detail))
 
 
 def render(pending: list[dict[str, str]]) -> str:

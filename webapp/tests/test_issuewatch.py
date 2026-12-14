@@ -374,8 +374,34 @@ class TestActivity:
         assert len(gh.calls) == before
 
     def test_a_failure_is_reported_not_raised(self, gh: FakeGithub) -> None:
-        gh.fail = 500
+        gh.fail = 404
         assert 'could not be checked' in hook('deliver', gh)[1]
+
+    def test_an_outage_is_quiet_until_it_lasts(self, gh: FakeGithub) -> None:
+        gh.fail = 503
+        assert hook('deliver', gh) == (0, '', '')
+        assert hook('deliver', gh, clock=lambda: NOW + 100 + iw.OUTAGE_SECONDS - 30) == (0, '', '')
+        text = hook('deliver', gh, clock=lambda: NOW + 100 + iw.OUTAGE_SECONDS)[1]
+        assert 'could not be checked' in text
+        assert 'failing for 15 minutes' in text
+        quiet = NOW + 100 + iw.OUTAGE_SECONDS + 60
+        assert hook('deliver', gh, clock=lambda: quiet) == (0, '', '')
+
+    def test_a_good_look_ends_the_outage(self, gh: FakeGithub) -> None:
+        gh.fail = 429
+        hook('deliver', gh)
+        gh.fail = 0
+        hook('deliver', gh, clock=lambda: NOW + 200)
+        gh.fail = 502
+        later = NOW + 300 + iw.OUTAGE_SECONDS - 1
+        assert hook('deliver', gh, clock=lambda: NOW + 300) == (0, '', '')
+        assert hook('deliver', gh, clock=lambda: later) == (0, '', '')
+
+    def test_a_dropped_connection_is_an_outage(self) -> None:
+        watch = iw.Watch(sid='s', root='/r', agent='a')
+        iw._failed(watch, 'o/r#1', ConnectionResetError('closed'), NOW)
+        assert watch.pending == []
+        assert watch.failing == {'o/r#1': NOW}
 
     def test_a_lost_opt_in_file_is_reported(self, repo: Path, gh: FakeGithub) -> None:
         (repo / '.claude' / 'issue-watch.json').unlink()
@@ -770,7 +796,7 @@ class TestInbox:
         assert '<!--' not in text
 
     def test_a_failure_is_reported_not_raised(self, gh: FakeGithub) -> None:
-        gh.fail = 500
+        gh.fail = 403
         text = context(hook('deliver', gh)[1])
         assert f'[{DIAGRAM}] could not be checked' in text
 
@@ -927,7 +953,7 @@ class TestBusyNotice:
         assert 'comment by character-sheet' in self._notice(gh, NOW + 400)
 
     def test_failures_are_silent_here(self, repo: Path, gh: FakeGithub) -> None:
-        gh.fail = 500
+        gh.fail = 401
         assert self._notice(gh, NOW + 100) == ''
         (repo / 'secrets.ini').write_text('[github]\n')
         assert self._notice(gh, NOW + 300) == ''
