@@ -108,7 +108,8 @@ def test_tea_sentence_names_every_basis() -> None:
     assert text.splitlines()[-1].startswith('In short: tea at Sparrow lands')
     assert 'about about' not in text
     label, weakest = a.weakest
-    assert (label, weakest) == ('estimated', ["the merchant's margin"])
+    assert label == 'extrapolated'
+    assert "the merchant's margin" in weakest
 
 
 def test_given_margin_and_no_spread() -> None:

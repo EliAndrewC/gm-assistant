@@ -21,8 +21,9 @@ cd /gm-assistant/webapp && python3 -m l7r.money carry sugar --from Taiwan --to Y
   `floor` (10%: the local daimyo waives their portion), `imperial` (5%: the Family and Clan above the gate negotiated
   their layers to zero and no local portion), `transit` (nothing). `--family 0-2 --clan 0-3 --local 0-10` set layers
   by hand; the Imperial 5% never moves.
-- **Margin**: `--margin 1.3` or `1.3-1.5`; else `margin-long-haul` (1.3-1.5x, estimated, the charcoal recipe's).
-  History kept much less (`questions.md`, Trade): quote that beside any answer where the margin decides it.
+- **Margin**: `--margin 1.3` or `1.3-1.5`; else `margin-long-haul` (1.3-1.5x). The GM ruled (2026-12-13) that
+  Rokugan's long-haul trade keeps China's larger margins, not Japan's 1-3% commissions: don't trim it toward Japan.
+  A short local haul or a commission sale can take a smaller `--margin`.
 - **Reading the answer**: every part names its row, label and source; the answer's label is its weakest input's. A
   researched spread for the same good (`spread` rows, unit `ratio`) prints beside the derived ratio, and a recorded
   price at the destination beside the derived price: when they disagree, give both.

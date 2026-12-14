@@ -313,9 +313,9 @@ China's export tea **1.7-2.75x** (mostly carriage, duty and interest); sugar 1.4
 Yokohama 1871). Japanese wholesalers took 1-3% commission; the Mitsui buying store netted ~2.8% of sales; one Iwami
 ship netted ~2% a round voyage. Freight by sea was about as cheap as by river, a fifth or less of a pack horse.
 
-**The model runs dearer than Japan's history**: one 15% tariff and a 1.3-1.5x margin alone make ~1.5-1.75x before
-freight, against Japan's 1.0-1.4x in all. It sits nearer China's tea. Which Rokugan is like is open for the GM
-(`margin-long-haul`'s note); nothing in canon or the charcoal rows was retuned.
+**Rokugan follows China's margins, not Japan's** (GM 2026-12-13: Rokugan is closer to China in size): one 15% tariff
+and the 1.3-1.5x margin make ~1.5-1.75x before freight, in line with China's export tea (1.7-2.75x) and above Japan's
+1.0-1.4x. `margin-long-haul` is extrapolated from China on that ruling.
 
 **Ships** (0357): a coastal trader carried 250-1,800 koku of burthen (a weight, ~150 kg, not the canon's koku of
 rice), 1,000 typical by 1800; 5 hands on 330 koku, 16 on 1,000; a hand 0.36-0.77 koku of rice a month, food apart;
