@@ -133,7 +133,7 @@ Edo, rate SILENT).
   page; the GM notes give 2 bu per tenant for really poor housing).
 - A small standalone house: **1-2 bu a month** (an Edo carpenter's household paid 10 monme a month, ~1.2-1.4 bu).
 - A modest city estate, walled, several rooms and a garden: **4-17 bu a month** (5-20 koku a year).
-- Household staff separately: a menial servant ~0.7-1 koku a year plus board, a steward ~3 koku (Kanazawa rows).
+- Household staff separately, see Wages: a manservant or maid ~1.6-2.9 koku a year plus board (`wage-manservant`, `wage-maid`; the Kanazawa 0.7-1 koku lead is not used).
 **Recipe** (land and buildings): rent is **3-6% of a property's value a year** (Edo lots, 0265; Mitsui ~4.8% gross,
 ~2.4% net of the rebuilding fund). Adjusted 2026-10-19 from 8-12%, because 0265 attests 3-6%; sale price against rent against yield
 (diagram#1 Q1). **Rules**: estate >= small house >= room.
