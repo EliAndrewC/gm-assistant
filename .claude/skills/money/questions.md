@@ -21,6 +21,19 @@ a skilled craftsman 17-34 sen (1.3-2.6x the unskilled day: Osaka carpenters ~1.8
 post. A price made by labor is at least the labor-days in it times the wage. Live-in posts by the year, with board (diagram 0307): a
 servant ~3 koku (a samurai house's 1828 contract, 3 ryo 2 bu), a rice-cooking manservant 2.3-2.6, a merchant clerk 2.6-4.7 by
 seniority (Mitsui, 160-330 monme), a shop manager up to ~45. A scribe by the day, a guard and a trained cook are unrecorded.
+**Household service by rank** (diagram 0361-0364, 2026-12-15; ryo converted through the laborer's day, 12.5 sen):
+- a samurai house's manservant (chugen or komono, who also carries the sandals and leads the horse): **1.6-2.9 koku**
+  with food and lodging (`wage-manservant`); a maid (gejo) **1.6-2.5** (`wage-maid`); a town house's upper maid
+  **1.65-2.1** (`wage-maid-upper`); a townsman's woman servant ~0.8. Women got a little less than men by law (Tsuyama).
+- a bannerman's steward (yonin, Ikeda, 3,000 koku): 19-25 koku of RICE and rations, ~2% of the house's tax rice.
+- the shape above that: a great lord's inner quarters (Fukui, 1869) ran from the lowest drudge (1x) through attendant
+  (1.6x), third-room (2.5x), scribe (3.3x), lady-in-waiting (5.7x) to the elder (11.7x), with allowances.
+- SILENT, so still estimated wherever needed: the sandal-bearer, the groom and the wakato apart from the chugen (one man
+  often did all three); the reception roles; a merchant head clerk's own pay; tips; raises with years.
+- Besides the coin: clothes (a coat at New Year, two pieces a year); a placement house takes an eighth.
+- The `lead:` Kanazawa menial row (0.7-1 koku) is 2-4x below 0361 and is not used: the household-service rows are.
+Calibration (2026-12-15): wage guesses now run ~2x low (n=9), mostly these servants, anchored on that lead. Price a
+live-in place at 130-230 laborer days, keep on top.
 **Rules**: skilled >= unskilled. Every craft good's price >= its labor share.
 
 ## Lodging
@@ -69,11 +82,14 @@ its owner's name and charged soldiers for arms lost outside battle.
 Adjusted 2026-10-19: arrows priced at about half to one laborer-day each, with feathers as a main input, because
 calibration showed weapons guesses running 1.56x low (n=3, diagram 0263).
 
-**Q. A nice bow; a nice bowstring** (GM 2026-12-07). An ordinary war bow (laminated bamboo and wood): **3-8 bu**; a
-fine bow from a named bowyer: **1-2.5 koku**, 80-200 laborer-days, so a samurai pays it in gold and it marks them as
+**Q. A nice bow; a nice bowstring** (GM 2026-12-07). An ordinary war bow (laminated bamboo and wood): **1-1.6 bu**,
+8-13 laborer-days (`bow-war`, extrapolated: diagram 0360, a 1615 lot of bows with their arrows at 8.6 laborer-days a bow,
+and Beijing's 1736 list at 12.8); a fine bow from a named bowyer: **1-2.5 koku**, 80-200 laborer-days (still estimated:
+SILENT in Japan and China; China's large-horn bows cost twice the small), so a samurai pays it in gold and it marks them as
 someone who spends on their archery. An ordinary hemp bowstring: **4-10 sen**; a fine one: **15-40 sen**, about a fine
-arrow. Estimated (E0242-E0245, `requests/0025-bows-and-bowstrings.md`): a bowyer's skilled days plus seasoned bamboo,
-glue, binding and lacquer; the string is the consumable, the bow lasts years.
+arrow, still estimated (SILENT). Estimates E0242-E0245: a bowyer's skilled days plus seasoned bamboo, glue, binding and
+lacquer; the string is the consumable, the bow lasts years. Adjusted 2026-12-15: the ordinary bow from 3-8 bu, and its
+rule from eight skilled days to three, because the whole Qing bow with its materials was 6.2 craftsman days.
 **Rules**: fine >= ordinary, for both; a bow >= its string.
 
 ## Posters
@@ -232,9 +248,11 @@ running 1.68x high (n=4, typical miss 1.89x): the sickle had been priced like a 
 ## Pottery
 
 **Q. What does a teapot cost?** (GM 2026-11-24, after an omen about a teapot breaking at the Ubame kiln works.)
-All three grades are **estimated** (E0239-E0241), with research filed. A plain earthenware pot bought at a county kiln
-works: **2-6 sen**, under half a laborer-day. A moderately good stoneware pot from a known kiln district, bought in a
-town shop: **8-25 sen**, about a laborer's day. A fine pot from a noted workshop: **1-5 bu**, 8-40 laborer-days, the
+Diagram 0359 (2026-12-15) found no price that states a grade, so the two lower grades are **extrapolated**. A plain
+pot bought near the kilns: **2-3 sen**, a fifth of a laborer's day (a village dealer by Tokoname bought one maker's kyusu
+at 19.2 mon and sold it at 26, 1.35x). A moderately good stoneware pot from a known kiln district: **7-19 sen** (Edo,
+1842: 1-sho dobin of Soma, Seto and Kyoto ware, 108-186 mon, 1.2-2 laborer-days). A fine pot from a noted workshop is
+SILENT and stays **estimated** at **1-5 bu**, 8-40 laborer-days, the
 scale of a samurai's *consideration* gift. A famous master's or an heirloom piece is open-ended above that, because
 collectors set the price, not the potter. A county works like Ubame's fires coarse ware and tile, so it makes the
 plain grade only; finer stoneware comes from a kiln district.
