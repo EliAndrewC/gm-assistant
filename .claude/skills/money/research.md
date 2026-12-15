@@ -88,6 +88,7 @@ what is still open.
 | [EliAndrewC/diagram#29](https://github.com/EliAndrewC/diagram/issues/29) | horses: farm horse and packhorse, warhorse, a horse's keep and working life (`requests/0028-horses.md`; E0269-E0273) | descoped 2026-12-14 by the GM (diagram kept its search pass, spec and plan; resumes when the GM says) |
 | [EliAndrewC/diagram#30](https://github.com/EliAndrewC/diagram/issues/30) | swords plain and fine, the work in a sword, armor munitions to fine, second-hand and pawned arms (`requests/0029-swords-and-armor.md`; E0274-E0280) | descoped 2026-12-14 by the GM (diagram kept its search pass, spec and plan; resumes when the GM says) |
 | [EliAndrewC/diagram#31](https://github.com/EliAndrewC/diagram/issues/31) | street food from stalls, the stall keeper's trade, fruit from carts, peddlers and greengrocers (`requests/0030-street-food-and-fruit.md`; E0281-E0286) | descoped 2026-12-14 by the GM (diagram kept its search pass, spec and plan; resumes when the GM says) |
+| [EliAndrewC/diagram#32](https://github.com/EliAndrewC/diagram/issues/32) | live-in and live-out servants: the share living in, servants' share of a town, live-out and board-wage pay, broker and short-term hires (`requests/0031-live-in-and-live-out-service.md`; E0287-E0292) | open, filed 2026-12-14 |
 
 ## Next candidates (not yet asked)
 
