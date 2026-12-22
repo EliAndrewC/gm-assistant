@@ -64,7 +64,8 @@ firewood need a note.
   and place, and the Ministry of Retainers' mix of rice and coin is soft power.
 - Canon money rules to apply, not re-derive: stipend = rank squared; gifts by highest rank involved (token = that many
   zeni, consideration = bu, compensatory = koku); tariffs typically ~15% of declared sales value; interest (GM 2013)
-  15-20% a year in cities, ~25% in the countryside including fees. Tariffs are charged once, at the city of sale (`carry`).
+  15-20% a year in cities, ~25% in the countryside including fees. Goldsmith (`goldsmith-tokugawa.md`) gives 12-20% in
+  cities, higher with charges, rural higher; being checked as diagram#50. Tariffs are charged once, at the city of sale (`carry`).
 
 ## Two dollar readings of a koku - always give both, never mix them
 
@@ -140,6 +141,7 @@ cross-check on a derivation that rests on Japanese or Chinese evidence; never as
 | [`research.md`](research.md) | Asking the diagram repository a question, or taking in its answer. |
 | [`updating.md`](updating.md) | Re-pricing the basket, re-taking the wage, or settling one of the open knobs. |
 | [`sources.md`](sources.md) | Pricing a household, servants or a gentleman's budget; primary sources read directly (The Complete Servant). |
+| [`goldsmith-tokugawa.md`](goldsmith-tokugawa.md) | Interest, loans, banking, bills of exchange, early-1600s coin and rice, fief sizes, a domain's or the shogun's finances (Chris's notes on Goldsmith, leads only). |
 | [`complete-servant-leads.md`](complete-servant-leads.md) | Taking in diagram#49, or pricing what the first Complete Servant pass left out (fares, perquisites, household quantities, estate accounts). |
 | `requests/` | The bodies of research requests already opened. |
 | [`webapp/l7r/money/CLAUDE.md`](../../../webapp/l7r/money/CLAUDE.md) | Changing the code or data files, and how to test them. |
