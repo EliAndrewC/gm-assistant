@@ -75,6 +75,10 @@ horse-load (~120 kg) a ri**. Per 100 kg over 100 km (Cheng, late 1600s): river ~
 100 li, grain not beyond 1,000; 0281); a costly light good goes far, carriage adding a third (Wuyi tea to Canton, 0283)
 and the price 2.5-4x at the far end (brick tea at Lhasa, 0282).
 **Recipe**: driver's wage + the animal's keep + wear + return trip. **Rule**: >= driver's wage + horse feed.
+**No springs** (GM 2026-12-22): Rokugan's carts and carriages have no spring suspension. Use only figures from
+unsprung vehicles (Japanese and Chinese carts, ox-carts, early European wagons) for cart speed, loads, comfort and
+passenger travel. Sprung coaches and stagecoaches (Europe from the late 1600s, Regency England's equipage) are
+comparative at most: a passenger rode in a palanquin or on a horse, and a cart was for goods.
 
 ## Arrows
 

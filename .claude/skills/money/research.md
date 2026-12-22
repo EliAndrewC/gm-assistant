@@ -18,6 +18,8 @@ checking agents, and diagram feature 389 gave it a "Money and prices" section. N
    - **Region order** - Japan-first (Tokugawa series are the richest for prices and wages) or China-first (geography,
      transport, settlement - the project's usual order), or both.
    A diagram page session writes at most four questions at a time; bundle up to four per issue.
+   A question touching wheeled travel says the setting's carts and carriages are UNSPRUNG (no spring suspension, GM
+   2026-12-22), so a sprung coach's figures come back labeled comparative.
 2. Open and watch it, from MAIN's tree (the token is in main's gitignored `webapp/development-secrets.ini`; a clone has
    no copy, so the call fails there):
    ```
@@ -102,8 +104,12 @@ what is still open.
 | [EliAndrewC/diagram#43](https://github.com/EliAndrewC/diagram/issues/43) | fishing villages: size and number, the right to fish and licenses, overfishing and its rules, quarrels over grounds (`requests/0042-fishing-villages-rights-and-overfishing.md`; E0354-E0356) | queued 2026-12-22: one diagram feature on boats and fishing (#40-#45), after #36-#38 |
 | [EliAndrewC/diagram#44](https://github.com/EliAndrewC/diagram/issues/44) | how fishermen were taxed: Japan, China, the wholesaler's cut, evasion and payment in kind (`requests/0043-how-fishermen-were-taxed.md`; E0357-E0359) | queued 2026-12-22: one diagram feature on boats and fishing (#40-#45), after #36-#38 |
 | [EliAndrewC/diagram#45](https://github.com/EliAndrewC/diagram/issues/45) | fisheries as businesses: the great nets, whaling, processing and fish fertilizer, fish prices (`requests/0044-fisheries-and-fish-prices.md`; E0360-E0365) | queued 2026-12-22: one diagram feature on boats and fishing (#40-#45), after #36-#38 |
+| [EliAndrewC/diagram#46](https://github.com/EliAndrewC/diagram/issues/46) | building materials: stone at the quarry (wall stone, dressed blocks, paving slabs), bricks and roof tiles, lime and plaster, timber by species and size (`requests/0045-building-materials.md`; E0366-E0373) | open, filed 2026-12-22 |
+| [EliAndrewC/diagram#47](https://github.com/EliAndrewC/diagram/issues/47) | how far each kind of good was traded: goods that spoil (fresh fish), goods too heavy for their value (stone, firewood), light costly goods (incense), a stated rule of reach (`requests/0046-how-far-goods-were-traded.md`; E0374-E0378) | open, filed 2026-12-22 |
 
 ## Next candidates (not yet asked)
 
+- After diagram#47 is answered: give `carry` a reach (a good's keeping days, or the share of its price freight may
+  take) so past it the answer is "not traded here; people use X instead" rather than a price (GM 2026-12-22).
 - The flagged recipes first (weapons, food, entertainment, household, other: `calibration`), then whatever the table
   asks for.

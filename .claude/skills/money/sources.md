@@ -42,3 +42,6 @@ pot of ale a day, the women a pint, besides table beer.
 value of a koku. It is a yardstick players recognize, and the shape of a household at a given income (how many
 servants, what share goes to the stable and the table) is a useful cross-check on a samurai household. The
 pound-to-koku rate is the weak link (see the GM questions in `SKILL.md`).
+
+**Carriages are sprung here, not in Rokugan** (GM 2026-12-22): the book's coachmen, carriage horses and equipage
+belong to steel-sprung coaches. Keep them comparative; never carry a coach's speed, fare or comfort into the setting.
