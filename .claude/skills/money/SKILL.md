@@ -126,6 +126,8 @@ cross-check on a derivation that rests on Japanese or Chinese evidence; never as
 - **The pound-to-koku rate** for the English comparative rows: 145 sen per pound (the Austen sheet: 1 GBP = $80 at
   $550/koku). Anchoring on wages instead (an English laborer's GBP 15-20 a year = a Rokugani laborer's 3.12 koku) gives
   ~180 sen per pound, about 25% higher.
+  Superseded once diagram#48 lands (GM 2026-12-22: European money gets the same rigor as Asian): each European
+  source gets an era file (basket, laborer's day, coin content) and converts through it, like `era --era kyoto-1745`.
 - **The "big deal" wage**: $15/hour default; the federal minimum or a median unskilled wage are the alternatives.
 
 ## Index
