@@ -66,3 +66,5 @@
 {"rule": "a samurai house's manservant is paid at least a menial servant's floor", "row": "wage-manservant", "at_least": [["wage-unskilled-day", 100]], "why": "2-3.5 ryo with food came to 126-233 laborer days (diagram 0361): a year's place paid well over a third of a year's day labor, keep on top"}
 {"rule": "a horse's year costs at least its feed", "row": "horse-keep-year", "at_least": [["horse-feed-day", 365]], "why": "canon: grain alone 4-5 koku a year"}
 {"rule": "a samurai's riding horse costs at least an ordinary horse", "row": "horse-riding-samurai", "at_least": [["horse-market-value", 1]], "why": "Hagi 1843 ~10 ryo (0370) against the canon's ~2 koku"}
+{"rule": "noodles with something added cost at least plain noodles", "row": "soba-topped", "at_least": [["soba-bowl", 1]], "why": "24-32 mon against 16 (0377)"}
+{"rule": "a meal at an eating house costs at least a bowl of rice", "row": "meal-eatery-cheap", "at_least": [["meal-rice", 1]], "why": "36 mon at the cheapest against 13-14 for the bowl (0377)"}

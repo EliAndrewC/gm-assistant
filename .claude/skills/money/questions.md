@@ -129,6 +129,13 @@ posted on a village board, and whether anyone but the lord could post: SILENT.
 (diagram 0272); a persimmon cost 6 mon in Kanto villages (~0.5 sen, so two for a sen), and the Qing court paid nearly
 four times as much for an apple as for a persimmon. Dearer out of season or in a capital. Japan's native apples were
 small and scarce; persimmons, pears and citrus were the common fruit.
+**Street food and fruit** (diagram 0377-0379, 2026-12-22; Edo 1837-53, nearly all Morisada): night-stand soba
+**16 mon** in all three cities, 24-32 with something added (**1-2 sen**); eel on a skewer 16 mon in Edo, 6 in the west;
+buns, dango, taro or tofu skewers **4 mon** each (**five for a sen**); sushi ~4 mon, finer ~8; a cheap eating-house meal
+(tea over rice) **36-72 mon, 2-3 sen**, over twice a bowl of rice. A pear 8 mon (Edo 1860, **three for a sen**). A fixed
+market stall **6-13 sen a day**; an Edo vegetable peddler kept **17-24 sen** a day. Edo mon go through the building
+laborer's 300 mon a day; the merchant house's laborer would read every one about three times dearer. SILENT: a rice
+ball alone, other fish skewers, a food stall's takings or bowls a night, town persimmons, mandarins.
 **Recipe** (food): staple rice at ~1 sen a meal is the anchor; fresh produce in season is cheap, prepared food adds
 labor; anything carried far or out of season costs more.
 
