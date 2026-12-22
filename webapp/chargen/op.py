@@ -396,8 +396,8 @@ class OPNotConfigured(ValueError):
 
     Raised through every fail-soft read below rather than answered with an empty result: an empty
     character list on missing credentials reads as "the campaign has no characters", and on
-    2026-08-25 it nearly wrote an empty campaign cache from a session clone that had no secrets file
-    (clone-sync-hooks.sh now copies main's into each clone). A network failure is still fail-soft.
+    2026-08-25 it nearly wrote an empty campaign cache from a session clone (since retired) that had
+    no secrets file. A network failure is still fail-soft.
     """
 
 

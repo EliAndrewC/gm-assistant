@@ -31,7 +31,7 @@
 # comment naming what is being waited on. The token is deliberately explicit so the choice is
 # visible in the transcript rather than habitual.
 #
-# Wired from .claude/settings.json alongside batching-hooks.sh / clone-sync-hooks.sh (every session
+# Wired from .claude/settings.json alongside batching-hooks.sh (GUARD_EDIT_OK: comment only; every session
 # runs MAIN's copy via an absolute path, so a change here takes effect everywhere at once).
 # Tested by test-no-poll-hooks.sh - keep it green.
 set -euo pipefail

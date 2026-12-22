@@ -48,7 +48,7 @@ changed=$(git diff --name-only "$RANGE" 2>/dev/null || true)
 fail=""
 
 # THE NUMBER CLAIM IS NOT AN IMPLEMENTATION (diagram feature 165, the GM's ruling 2026-08-30).
-# `docs/session-clones.md` has a session push a new `specs/NNN-slug/` the moment `spec.md` is written,
+# `docs/working-in-main.md` has a session push a new `specs/NNN-slug/` the moment `spec.md` is written,
 # and this gate refused that push every time, for lacking a verdict a spec written a minute ago cannot
 # carry (here: feature 230's claim, 2026-10-26, which needed the escape). So a delta that is EXACTLY
 # one new spec directory - every path under it an ADDITION, `spec.md` among them, nothing anywhere

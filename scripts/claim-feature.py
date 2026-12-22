@@ -224,8 +224,6 @@ def claim(
         old_number, slug = int(m.group(1)), m.group(2)
     if not SLUG_RE.match(slug):
         raise Refusal(f"slug {slug!r} is not lower-case kebab (letters, digits, single hyphens - the house style)")
-    if root.resolve() == mirror.resolve():
-        raise Refusal(f"{root} is the MIRROR - main is the integration point, never a workspace; run this from your session clone under {mirror}/.clones/")
     with Lock(mirror / ".specify" / LOCK_NAME, lock_timeout):
         sources = collect(root, mirror)
         for n, names in duplicates_in(sources["main"]):

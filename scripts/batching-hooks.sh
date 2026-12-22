@@ -42,7 +42,7 @@
 #   3. every known counter-strategy is IN the block message (fold the retry-patch, act-on-read
 #      in the same command, never pad with no-ops) so no session has to rediscover them.
 #
-# Wired from .claude/settings.json alongside clone-sync-hooks.sh. Tested by test-batching-hooks.sh.
+# Wired from .claude/settings.json. Tested by test-batching-hooks.sh. (GUARD_EDIT_OK: comment only.)
 set -euo pipefail
 
 MODE=${1:-}

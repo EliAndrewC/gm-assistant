@@ -3,29 +3,7 @@
     "frontend-design@claude-plugins-official": true
   },
   "hooks": {
-    "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/gm-assistant/scripts/clone-sync-hooks.sh prompt",
-            "timeout": 60,
-            "statusMessage": "Syncing session clone with main..."
-          }
-        ]
-      }
-    ],
     "PreToolUse": [
-      {
-        "matcher": "Edit|Write|NotebookEdit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/gm-assistant/scripts/clone-sync-hooks.sh pretool",
-            "timeout": 30
-          }
-        ]
-      },
       {
         "matcher": "Read|Grep|Glob|Bash",
         "hooks": [
@@ -139,7 +117,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/gm-assistant/scripts/clone-sync-hooks.sh stop  # GUARD_EDIT_OK: new guard (feature 229), running gate or unpushed clone commits at turn end",
+            "command": "/gm-assistant/scripts/turn-end-hooks.sh stop  # GUARD_EDIT_OK: the feature 229 turn-end guard, moved out of clone-sync-hooks.sh when clones were retired (2026-12-22)",
             "timeout": 30
           }
         ]
@@ -147,5 +125,7 @@
     ]
   },
   "autoMemoryEnabled": false,
-  "claudeMdExcludes": ["**/.clones/*/CLAUDE.md"]
+  "claudeMdExcludes": [
+    "**/.clones/*/CLAUDE.md"
+  ]
 }

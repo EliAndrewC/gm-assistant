@@ -16,8 +16,8 @@
 # `--with-deps` pulls in for Chromium.
 #
 # This lives in container-scripts/, NOT scripts/. scripts/ is for things run OUTSIDE the container
-# (launch-container.sh creates the container; sync-with-main.sh is run by a session but manages the
-# host-side clone/main relationship). Anything here assumes it is running inside the container and
+# (launch-container.sh creates the container; sync-with-main.sh is run by a session to push main to
+# GitHub). Anything here assumes it is running inside the container and
 # may freely apt-get install.
 set -euo pipefail
 
@@ -146,7 +146,7 @@ echo "    installed - takes effect in NEW shells (or run: source ~/.bashrc)"
 echo "==> verifying"
 if check_all; then
     echo
-    echo "dev environment ready. Next: cd webapp && make done   (from a .clones/ workspace, never main)"
+    echo "dev environment ready. Next: cd webapp && make done"
 else
     echo
     echo "ERROR: something is still missing after install - see MISSING lines above"

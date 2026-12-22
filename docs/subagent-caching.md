@@ -76,7 +76,7 @@ launch prompt at all. The second launch's request can reuse only what an earlier
 a breakpoint, which is the end of `system` (and the end of an entire identical first message). That
 is the whole mechanism behind every number above: the measured reads are exactly tools + system.
 
-**What the CLAUDE.md block held in a clone: both copies.** A session whose cwd is a clone loads
+**What the CLAUDE.md block held in a clone: both copies** (history: session clones were retired 2026-12-22; the exclude stays, harmless). A session whose cwd is a clone loads
 `/gm-assistant/CLAUDE.md` as an ancestor AND the clone's own `CLAUDE.md`: 142KB of near-duplicate
 text in every general-purpose subagent and every clone session. A main-cwd session (the usual shape)
 picks up the clone copy as a nested file the first time it touches the clone. Fixed by

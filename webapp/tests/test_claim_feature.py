@@ -181,9 +181,13 @@ def _refused(world: World, r: subprocess.CompletedProcess[str], *words: str) -> 
         assert sorted(p.name for p in (world[c] / 'specs').iterdir()) == ['001-a', '002-b']
 
 
-def test_refuses_to_run_from_the_mirror(world: World) -> None:
-    _refused(world, run(world['mirror'], 'x'), 'MIRROR', 'never a workspace')
-    assert not (world['mirror'] / 'specs' / '003-x').exists()
+def test_claims_from_the_repository_itself(world: World) -> None:
+    """Sessions work in the repository itself since session clones were retired (GM
+    2026-12-22), so a claim made there is the ordinary case, no longer a refusal."""
+    r = run(world['mirror'], 'x')
+    assert r.returncode == 0, r.stderr
+    assert r.stdout.strip() == '004-x'
+    assert (world['mirror'] / 'specs' / '004-x').is_dir()
 
 
 @pytest.mark.parametrize('bad', ['Bad_Slug', 'a--b', '-a', 'a-', 'with space', '', 'ünï'])

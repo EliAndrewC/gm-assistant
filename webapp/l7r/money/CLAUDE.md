@@ -48,7 +48,7 @@ $552 per koku, by Kyoto 1745-54 alone and the arithmetic mean); if it fails, an 
 weights. `test_committed_table_is_current` fails when `conversions.json`
 is stale (run `export`). `test_browser_and_server_agree` runs `money.js` under node against `basket.reading`.
 
-The page by hand: `PORT=8097 cherryd --import l7r.app` from the clone's `webapp/`, open `/money/koku`. Switch Housing
+The page by hand: `PORT=8097 cherryd --import l7r.app` from `webapp/`, open `/money/koku`. Switch Housing
 off: the averaged figure moves and the whole-basket figure does not. Pick Calrose rice: both move. Choose the
 arithmetic mean with every good on: the two figures match. Click "goods dollars", "Which should I pick?" and "What are these?": each opens a write-up, Esc closes it. A source or research link opens in a new tab. Open "Which periods set Rokugan's prices": the periods that price only rice have no weight row and are named under the table. Set Kyoto
 1745-54's weight to 0: fish's detail now rests on Beijing 1615, Beijing 1820, Canton and Tokyo only. The address bar carries each change and

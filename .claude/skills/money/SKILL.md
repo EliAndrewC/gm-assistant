@@ -14,7 +14,7 @@ reasoned from neighbors - similar goods, the metal, the labor, the same good in 
 ## The tools (run from `webapp/`)
 
 The lookups below are read-only and fine in main's tree. `estimate`, `link` and `finding` WRITE the logs: run them
-in your session clone's `webapp/`, then commit and push (`calibration.md`).
+from `webapp/`, then commit and push (`calibration.md`).
 
 ```
 cd /gm-assistant/webapp && python3 -m l7r.money price sword          # ledger rows matching every word

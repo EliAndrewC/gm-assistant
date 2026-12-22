@@ -21,7 +21,7 @@ approximates them.
 
 1. **Estimate** from the model (`questions.md` recipes; anchors: the unskilled day, a koku of rice, cloth, worked metal,
    the skilled day), show the derivation, and answer the GM.
-2. **Record** it, before research can color it (run from the clone's `webapp/`; the logs are data files):
+2. **Record** it, before research can color it (run from `webapp/`; the logs are data files):
    ```
    python3 -m l7r.money estimate --item "a replacement tsuba (iron, plain)" \
      --question "what do we think a replacement katana handguard cost?" --low "3 bu" --high "6 bu" --per item \

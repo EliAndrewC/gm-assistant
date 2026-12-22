@@ -4,7 +4,7 @@
 # Both were documented and neither was enforced (audit, 2026-08-24).
 #
 # 1. FORCE PUSH. CLAUDE.md: "Never `git push --force` - it is the one thing that overwrites other
-#    sessions' work." The GM runs several sessions at once, each in its own clone, all pushing to one
+#    sessions' work." GUARD_EDIT_OK: wording only (clones retired 2026-12-22). The GM's laptop and every session push to one
 #    main. A force push does not lose YOUR work, it loses SOMEBODY ELSE'S, silently, and the person
 #    who finds out is not the person who did it. There is no legitimate force push in this workflow:
 #    sync-with-main.sh does a locked pull-then-push, and a conflict is resolved by merging.
@@ -67,7 +67,7 @@ case "$VERDICT" in
 BLOCKED: git push --force.
 
 CLAUDE.md calls this "the one thing that overwrites other sessions' work", and that is literal. The
-GM runs several sessions at once, each in its own clone, all pushing to one main. A force push does
+GM's laptop and every session push to one GitHub main. A force push does
 not lose YOUR work - it loses SOMEBODY ELSE'S, silently, and the person who discovers it is not the
 person who did it.
 
@@ -80,7 +80,7 @@ If a push is being refused and merging looks wrong, that is worth raising with t
 overwriting. There is deliberately no escape hatch here: "never" stops meaning never the moment one
 exists.
 
-(scripts/repo-safety-hooks.sh; CLAUDE.md session-clone workflow)
+(scripts/repo-safety-hooks.sh; CLAUDE.md 'Working in main')
 TAIL
     exit 2 ;;
   host-git-write)

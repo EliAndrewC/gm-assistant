@@ -20,10 +20,9 @@ checking agents, and diagram feature 389 gave it a "Money and prices" section. N
    A diagram page session writes at most four questions at a time; bundle up to four per issue.
    A question touching wheeled travel says the setting's carts and carriages are UNSPRUNG (no spring suspension, GM
    2026-12-22), so a sprung coach's figures come back labeled comparative.
-2. Open and watch it, from MAIN's tree (the token is in main's gitignored `webapp/development-secrets.ini`; a clone has
-   no copy, so the call fails there):
+2. Open and watch it, from the repository root (the token is in the gitignored `webapp/development-secrets.ini`):
    ```
-   cd /gm-assistant && tail -n +3 <clone>/.claude/skills/money/requests/NNNN-<slug>.md > <scratch>/body.md \
+   cd /gm-assistant && tail -n +3 .claude/skills/money/requests/NNNN-<slug>.md > <scratch>/body.md \
      && python3 ~/.claude/hooks/issue_watch.py open EliAndrewC/diagram "Money research: <title>" < <scratch>/body.md
    ```
    `open` also starts the watch. A running diagram session only sees issues it already watches, so point it at a new

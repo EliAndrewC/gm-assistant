@@ -65,12 +65,10 @@ def _shared_opcrawl_dir(module_file: Path) -> Path:
 
     The cache is deliberately SHARED across sessions (GM 2026-08-29): a future session should find
     previously-downloaded campaigns without having to know which clone fetched them. Main is the
-    tree that holds `.clones/` (the same definition `mainguard` uses), so a clone's path contains
-    a `/.clones/<name>/` segment - strip it and everything after to reach main. `opcache/` is
-    gitignored in main, so the downloaded pages are never committed; only the tooling is. This is
-    the one place opcrawl writes into the main tree, and it is a gitignored data cache, not a
-    workspace mutation - the `mainguard` rule it sits beside is about gate/test runs racing a
-    push, which this is not.
+    tree that holds `.clones/` (sessions work in main since session clones were retired,
+    2026-12-22; a leftover clone's path still contains a `/.clones/<name>/` segment, stripped with
+    everything after it to reach main). `opcache/` is gitignored, so the downloaded pages are never
+    committed; only the tooling is.
     """
     parts = module_file.resolve().parts
     if '.clones' in parts:

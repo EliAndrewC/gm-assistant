@@ -16,7 +16,7 @@ The GM's canonical notes file is `/host-l7r-repo/setting/l7r.md` - the GM's `Eli
 
 **The L7R RULES live in the same repo at `/host-l7r-repo/rules/NN-*.md`** (character creation, skills, combat, schools, knacks, spells, advantages, disadvantages, professions, ...). A question about how a mechanic works is answered THERE, by grep, before anything is built on it - and a rule that reads wrong (a formula that cannot produce the range the GM describes) is flagged to the GM, not silently fixed in the rules file. Exemplar: `discern_honor()` in `webapp/l7r/repl/honor.py`.
 
-**Never run `git commit` or `git push` against `/host-l7r-repo`** - the GM handles that repo's git from their laptop; read-only git there is fine. (This repository is different: the session pushes main itself - see Session clones.)
+**Never run `git commit` or `git push` against `/host-l7r-repo`** - the GM handles that repo's git from their laptop; read-only git there is fine. (This repository is different: the session pushes main to GitHub itself - see Working in main.)
 
 ### Protecting the GM's Writing
 
@@ -52,7 +52,7 @@ pytest + pytest-cov; tests live beside the code as `test_<module>.py`; 100% line
 | [`docs/note-intake.md`](docs/note-intake.md) | The GM pastes raw campaign notes to be written into `l7r.md` and Obsidian Portal. |
 | [`docs/l7r-style.md`](docs/l7r-style.md) | Editing `l7r.md`, or writing prose into an Obsidian Portal wiki page or character record. |
 | [`docs/dev-workflow.md`](docs/dev-workflow.md) | Running a spec-kit feature, deciding whether to stop and ask, judging a regression or a found defect, verifying before "done", or you want the full form of a loop rule. |
-| [`docs/session-clones.md`](docs/session-clones.md) | Setting up a clone, a clone/sync hook block, a push conflict, the spec-number claim protocol, or the `cd` rule's history. |
+| [`docs/working-in-main.md`](docs/working-in-main.md) | A push fails or is refused, the turn-end hook blocks you, claiming a spec number, the `cd` rule's history, or why there are no session clones. |
 | [`docs/guards.md`](docs/guards.md) | A hook blocked you, or you are adding/changing a guard or deciding whether a rule should be enforced. |
 | [`docs/iteration-loop.md`](docs/iteration-loop.md) | You want the measured evidence behind a loop rule, or you are about to argue with one. |
 | [`docs/spec-kit-and-reviews.md`](docs/spec-kit-and-reviews.md) | Adding a rule to a review subagent, the same-session agent-definition gotcha, or wiring spec-kit hooks. |
@@ -76,7 +76,7 @@ Governed by [`.specify/memory/constitution.md`](.specify/memory/constitution.md)
 
 - **Spec-kit for feature work** (new webapp sections, skills, generators) - specify -> plan -> tasks -> implement, **run end to end unattended**, answering each stage's own questions and recording the decisions. Tweaks and one-bug fixes are done directly; ask before chain-firing on an ambiguous case.
 - **No feature branches** (`scripts/no-branch-hooks.sh`). Export BOTH `SPECIFY_FEATURE=NNN-slug` and `SPECIFY_FEATURE_DIRECTORY=specs/NNN-slug` - the first alone silently writes into a peer's feature directory.
-- **Concurrent sessions: claim the spec number with `python3 scripts/claim-feature.py <kebab-slug>`** from your clone (a host-wide lock; it creates `specs/NNN-slug/` and prints the two exports), then commit and `sync-with-main.sh push` the moment `spec.md` exists - the review gate passes that claim push unreviewed. This repository's features restart at 200 (the diagram repository holds 005-131+).
+- **Concurrent sessions: claim the spec number with `python3 scripts/claim-feature.py <kebab-slug>`** (a host-wide lock; it creates `specs/NNN-slug/` and prints the two exports), then commit and `sync-with-main.sh done` the moment `spec.md` exists - the review gate passes that claim push unreviewed. This repository's features restart at 200 (the diagram repository holds 005-131+).
 - **Stop and ask ONLY when a wrong guess would be expensive to unwind**; cheap choices are made, reported and offered for adjustment.
 - **THE GM STARTS WORK AND LEAVES** (XV, NON-NEGOTIABLE): when a path forward exists, take it; when stuck, the next step is a measurement, not another speculative edit.
 - **DO THE LITERAL THING** (XVI, NON-NEGOTIABLE): asked for X, build X, never "X except Y"; a needed exception goes to an independent subagent with the GM's request verbatim. **A spec is reviewed against the GM's own words by `spec-fidelity`** before implementation, up to three rounds, then escalate.
@@ -88,20 +88,17 @@ Governed by [`.specify/memory/constitution.md`](.specify/memory/constitution.md)
 **Iteration loop** (78% of wall time is model turn latency; evidence in [`docs/iteration-loop.md`](docs/iteration-loop.md)):
 
 - **Batch into fewer, bigger turns** - independent reads in parallel, act-on-read in the same command (`scripts/batching-hooks.sh`). Edit with `Edit`, not heredoc'd Python rewrites.
-- **The gate is `make done`, run from `webapp/` inside your clone** (~15 s; ruff, format, mypy --strict, hook suites, pytest, 100% coverage). It reports ALL failures; fix them together, re-run once. Docs-only diffs skip it. Before the gate, run the WHOLE affected test file - never a `-k` subset (`scripts/gate-hooks.sh`). Never re-run what it just ran; never run pytest without `-n auto`.
+- **The gate is `make done`, run from `webapp/`** (~15 s; ruff, format, mypy --strict, hook suites, pytest, 100% coverage). It reports ALL failures; fix them together, re-run once. Docs-only diffs skip it. Before the gate, run the WHOLE affected test file - never a `-k` subset (`scripts/gate-hooks.sh`). Never re-run what it just ran; never run pytest without `-n auto`.
 - **Background the final gate and never poll it** (`scripts/no-poll-hooks.sh`); act on the notification.
 - **Iterate on ONE artifact; sweep the full test bed once, at the end** - also when building. Read derived data from recorded artifacts rather than re-running generators. Settle ordering by reading every involved path in one pass first. Never cut the process steps.
 
-**Session clones (REQUIRED for every session that modifies this repo)** - full spec and every failure mode in [`docs/session-clones.md`](docs/session-clones.md):
+**Working in main** (GM 2026-12-22: session clones retired) - full procedure, exit codes and history in [`docs/working-in-main.md`](docs/working-in-main.md):
 
-- Work in `.clones/<session-name-kebab-cased>` (resolve the name from the transcript's last `custom-title` record; `gm-assistant` is forbidden - ask the GM to `/rename`). Create with `git clone /gm-assistant .clones/<name>` and set `user.name`/`user.email` in it.
-- **Sync in at the start of every new piece of work**; **stop-work procedure every time you stop**: commit in the clone, then `scripts/sync-with-main.sh done` (locked pull + push to main and GitHub; exit 4 = landed in main, not GitHub). Never `git push --force`. Commit on `main` in the clone, never a branch.
-- **Main is the integration point, never a workspace** - nothing runs in main's tree but read-only commands.
+- Sessions work in `/gm-assistant` itself, committing on `main`. **Stop-work procedure every time you stop**: commit, then `( cd /gm-assistant && scripts/sync-with-main.sh done )` (guards, then a locked pull + push to GitHub; exit 3 = the merge touched your files, rerun the gate; exit 4 = GitHub unreachable or refused). The `Stop` hook blocks once while HEAD is ahead of `origin/main`. Never `git push --force`.
+- Another session may share the tree: `git add` your own paths by name, never `-A`.
 - **Name the tree in the command**: `git -C <abs-path>` for every git call, `( cd <abs> && ... )` when a cwd is needed, one tree per command. A bare `cd` leaks into later commands and has made sessions report the wrong tree.
-- Keep `pytest`/`ripgrep` scoped to the working dir (they would double-collect every clone).
-- Clone `CLAUDE.md` files are excluded from loading (`claudeMdExcludes` in `.claude/settings.json`), so every session reads MAIN's copy once instead of both - an edit to CLAUDE.md in your clone takes effect for sessions only after it is pushed.
 
-**Guards** - sixteen hooks and checks, each with a test companion run by the gate; the table, what is deliberately not enforced, and the four properties every new guard needs are in [`docs/guards.md`](docs/guards.md). A guideline that can be counted gets asserted at the STANDARD, not where the code sits.
+**Guards** - fourteen hooks and checks, each with a test companion run by the gate; the table, what is deliberately not enforced, and the four properties every new guard needs are in [`docs/guards.md`](docs/guards.md). A guideline that can be counted gets asserted at the STANDARD, not where the code sits.
 
 **Review subagents are pre-authorized** (`backstory-review`, `frontend-review`, `spec-fidelity`, `mention-context-review`) via `container-scripts/append-system-prompt.md`, because the default system prompt otherwise outranks this file; if one gets skipped, check `type claude` first. Run `mention-context-review` one category at a time, never in parallel (the GM's terminal has crashed on fan-out). Broad fan-out, `Workflow` and deep research still need an explicit request.
 

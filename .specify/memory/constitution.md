@@ -603,7 +603,7 @@ the tree under any review agent reading it - but a fresh worktree does NOT carry
 gitignored artifacts (the `/dream` skill's `pool-local/`, the webapp's `opcache/`
 and `setting/` snapshots), so a test that reads one fails there for reasons that
 have nothing to do with the code. **Every failure a worktree baseline reports is
-checked against the clone before it is called pre-existing.**
+checked against the working tree before it is called pre-existing.**
 
 This cuts both ways and the quiet direction is the dangerous one. A spurious baseline
 failure is loud and gets investigated. But the same gap can make a test pass ONLY in
@@ -653,14 +653,14 @@ not peers, and treating them as a menu is itself the error:
   one is only honest after the fix has been genuinely attempted.
 
 A session that truly cannot fix a regression stops and says so - and "stops
-and says so" means the work stays in the clone, unpushed, with the
+and says so" means the work stays unpushed, with the
 impossibility investigation attached. But see Principle XV: stopping is
 expensive, and the bar for it is high.
 
 **Enforcement.** `/speckit-plan` records this in its Constitution Check. The
 stop-work procedure does not run to completion on a red or regressed state: a
-session may commit inside its own clone (mid-task work is sacred) but MUST
-NOT push to main. Where a domain has a sweep, its measured before/after
+session may commit locally (mid-task work is sacred) but MUST
+NOT push to GitHub. Where a domain has a sweep, its measured before/after
 numbers are the evidence, and they belong in the commit message or the
 feature's notes.
 

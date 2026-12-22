@@ -1,5 +1,5 @@
 .PHONY: lint format types test cov done clean serve prepare-deploy deploy skill-tests \
-        screenshots dom-audit ui-verify guard hooks-test
+        screenshots dom-audit ui-verify hooks-test
 
 # The Principle X "done" checklist. A change is not done until `make done` passes.
 #
@@ -17,24 +17,6 @@ done:
 	if [ -n "$$fail" ]; then printf '\n\033[1mGATE FAILED:%s\033[0m (every phase ran - fix them together, then re-run once)\n' "$$fail"; exit 1; fi; \
 	root=$$(git rev-parse --show-toplevel 2>/dev/null) && [ -n "$$root" ] && python3 "$$root/scripts/gate-stamp.py" --write webapp || true; \
 	printf '\n\033[1mgate green\033[0m\n'
-
-# Refuse to run from the MAIN /gm-assistant tree (CLAUDE.md "Session clones": main is the
-# integration point, never a workspace - work runs in .clones/<session-name>). Every target
-# except `serve` depends on this (the GM legitimately serves the toolkit from main to browse
-# it). GM override for a deliberate main-tree run: GM_ASSISTANT_ALLOW_MAIN=1.
-# MAIN IS THE TREE THAT CONTAINS `.clones/` (feature 131, 2026-08-25): a clone or a detached
-# worktree has none of its own (gitignored), so no path is hardcoded - the same rule as the diagram
-# Makefile's guard and webapp/mainguard.py.
-guard:
-	@top=$$(git rev-parse --show-toplevel 2>/dev/null); \
-	case "$(CURDIR)" in */.clones/*) exit 0 ;; esac; \
-	if [ -n "$$top" ] && [ -d "$$top/.clones" ] && [ "$$GM_ASSISTANT_ALLOW_MAIN" != 1 ]; then \
-	    echo "ERROR: this ran from the MAIN tree ($$top). Main is the integration point, never a workspace."; \
-	    echo "Check CLAUDE.md, section 'Session clones' (reload CLAUDE.md if it has fallen out of your context"; \
-	    echo "window): create or reuse .clones/<kebab-cased-session-name>, sync it in with 'git pull origin main',"; \
-	    echo "and run this same command from inside that clone. (GM override: GM_ASSISTANT_ALLOW_MAIN=1)"; \
-	    exit 1; \
-	fi
 
 # EVERY GUARD'S TEST COMPANION ACTUALLY RUNS HERE TOO (constitution XVIII; feature 131, 2026-08-25).
 # Until the split this target existed only in the diagram skill's Makefile, so gm-assistant's own
@@ -59,8 +41,6 @@ hooks-test:
 # grown roster and the file took 4.5 minutes, refreshing Obsidian Portal per test (feature 232).
 skill-tests:
 	@cd ../.claude/skills/name && python3 -m pytest -q -p no:cacheprovider
-
-lint format format-check types skill-tests test cov clean screenshots dom-audit ui-verify prepare-deploy deploy: | guard
 
 lint:
 	ruff check .
@@ -110,8 +90,6 @@ ui-verify: screenshots dom-audit
 # Sync pool data from ../.claude/skills into the Docker build context.
 # `skills/` is gitignored - it's a build artifact, not source code.
 prepare-deploy:
-	@# GUARD_EDIT_OK: a clone must deploy main's secrets, not its own stale copy (2026-10-18).
-	@"$$(git rev-parse --show-toplevel)/scripts/deploy-secrets-hooks.sh" check .
 	@echo "[deploy] syncing pool data into webapp/skills/"
 	@rm -rf skills
 	@mkdir -p skills/relic skills/name skills/place-names skills/dream

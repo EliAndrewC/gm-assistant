@@ -14,7 +14,7 @@ The data is split three ways (feature 222; `webapp/l7r/money/basket.py` explains
 bought, `data/snapshots/YYYY-MM.json` is what each good cost in dollars that month, `data/eras/` is what it cost in
 silver at a place and time. Re-pricing touches only snapshots.
 
-1. From your clone's `webapp/`: `python3 -m l7r.money reprice YYYY-MM`. It writes the new snapshot with every good of
+1. From `webapp/`: `python3 -m l7r.money reprice YYYY-MM`. It writes the new snapshot with every good of
    every basket and each option of the last snapshot; the options tied to a BLS average-price series (rice, beans) come
    filled from FRED's newest month, the rest blank.
 2. Fill each blank `dollars_per_unit` and `link`, and set `priced_by` and `source`. Same rule as before: the cheapest

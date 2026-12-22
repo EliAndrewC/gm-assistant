@@ -12,4 +12,3 @@ performs it.
 """
 
 import l7r.app  # noqa: F401  (imported for its import-time side effect)
-import mainguard  # noqa: F401  (import-time guard: gates never run from the MAIN tree)
