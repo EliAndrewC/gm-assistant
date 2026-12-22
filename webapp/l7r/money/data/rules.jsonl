@@ -64,3 +64,5 @@
 {"rule": "a straw mat costs at least a fifth of a laborer-day", "row": "straw-mat", "at_least": [["wage-unskilled-day", 0.2]], "why": "a quarter to a half of a day's pay in Edo and Mino (diagram 0337)"}
 {"rule": "freight by pack horse costs at least freight by river", "row": "freight-land", "at_least": [["freight-river", 1]], "why": "overland rice cost several times water freight (diagram 0355, 0356)"}
 {"rule": "a samurai house's manservant is paid at least a menial servant's floor", "row": "wage-manservant", "at_least": [["wage-unskilled-day", 100]], "why": "2-3.5 ryo with food came to 126-233 laborer days (diagram 0361): a year's place paid well over a third of a year's day labor, keep on top"}
+{"rule": "a horse's year costs at least its feed", "row": "horse-keep-year", "at_least": [["horse-feed-day", 365]], "why": "canon: grain alone 4-5 koku a year"}
+{"rule": "a samurai's riding horse costs at least an ordinary horse", "row": "horse-riding-samurai", "at_least": [["horse-market-value", 1]], "why": "Hagi 1843 ~10 ryo (0370) against the canon's ~2 koku"}

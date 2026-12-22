@@ -74,6 +74,13 @@ horse-load (~120 kg) a ri**. Per 100 kg over 100 km (Cheng, late 1600s): river ~
 ~345; water ran about a tenth of pack carriage. Cheap heavy goods stay home (the Han rule: firewood is not sold beyond
 100 li, grain not beyond 1,000; 0281); a costly light good goes far, carriage adding a third (Wuyi tea to Canton, 0283)
 and the price 2.5-4x at the far end (brick tea at Lhasa, 0282).
+**Horses** (diagram 0369-0372, 2026-12-22): the canon's market value **about 2 koku**, varying wildly
+(`horse-market-value`); no ordinary Japanese horse's price was found to test it, and a breeding district's colt ran
+~1-2 koku. A samurai's ordinary riding horse **~7.6 koku** (Hagi 1843, 10 ryo; `horse-riding-samurai`); a fine horse
+bought at the breeding district for a great lord **4-9 koku**, far more at a town auction (`horse-fine-breeding`). A
+year's keep with bought grain and stabling **5-9 koku** (canon ~8; `horse-keep-year`), little with one's own pasture.
+A healthy ox **~3.6 koku** (`ox-healthy`). SILENT: farm horse, packhorse, a year's keep in Japan, years worked, an old
+horse's price (sick oxen fetched 5-18% of a healthy one). Calibration: the warhorse guess (15-50 koku) ran 2-6.5x high.
 **Recipe**: driver's wage + the animal's keep + wear + return trip. **Rule**: >= driver's wage + horse feed.
 **No springs** (GM 2026-12-22): Rokugan's carts and carriages have no spring suspension. Use only figures from
 unsprung vehicles (Japanese and Chinese carts, ox-carts, early European wagons) for cart speed, loads, comfort and
