@@ -31,66 +31,8 @@
 # GATE_OK clears. Tightening it to a real command parse is not worth the false-negative risk.
 #
 # Wired from .claude/settings.json. Tested by scripts/test-gate-hooks.sh.
-set -euo pipefail
-
-MODE=${1:-}
-INPUT=$(cat 2>/dev/null || true)
-STATE_DIR=${GATE_STATE_DIR:-/tmp/claude-gate}
-
-json_str() { printf '%s' "$INPUT" | grep -o "\"$1\"[[:space:]]*:[[:space:]]*\"[^\"]*\"" | head -1 | sed 's/.*:[[:space:]]*"//; s/"$//'; }
-# The command can contain escaped quotes and newlines, so take everything between "command":" and
-# the closing quote of that field rather than trying to be clever - only substring tests follow.
-json_cmd() { printf '%s' "$INPUT" | tr '\n' ' ' | sed -n 's/.*"command"[[:space:]]*:[[:space:]]*"\(.*\)".*/\1/p' | head -1; }
-
-SID=$(json_str session_id); SID=${SID:-nosession}
-TOOL=$(json_str tool_name); TOOL=${TOOL:-unknown}
-mkdir -p "$STATE_DIR"
-STATE="$STATE_DIR/${SID//[^A-Za-z0-9_-]/_}.subset"
-
-case "$MODE" in
-  pretool)
-    CMD=$(json_cmd)
-    case "$TOOL" in
-      Edit|Write|NotebookEdit)
-        # a source edit invalidates every earlier local run, subset or not
-        fp=$(json_str file_path)
-        case "$fp" in *.py) rm -f "$STATE" ;; esac
-        exit 0
-        ;;
-    esac
-    [ "$TOOL" = Bash ] || exit 0
-    case "$CMD" in *GATE_OK*) rm -f "$STATE"; exit 0 ;; esac
-
-    # the GATE itself
-    case "$CMD" in
-      *"make done"*|*"make -C"*done*)
-        if [ -f "$STATE" ]; then
-          WAS=$(cat "$STATE" 2>/dev/null || true)
-          rm -f "$STATE"          # block ONCE - re-issuing the gate goes straight through
-          echo "BLOCKED: the only local test run since your last edit was a \`-k\` SUBSET (${WAS:-pytest -k ...}). A subset selects the tests you were THINKING about; the ones a change breaks are the ones you were not - which is exactly how a session ran \`-k \"kura_side or punishment\"\`, went to the gate, and lost a full 3.9-minute gate cycle to a test in the SAME file it had not selected. Run the WHOLE test file(s) for the modules you touched first - \`python3 -m pytest tests/test_<mod>.py -q -n auto --no-cov\` - then run the gate. (CLAUDE.md, 'Before the gate, run the WHOLE affected test file'. Override: put GATE_OK in the command with a reason. GUARD_EDIT_OK 2026-08-25: pointer retargeted after the diagram skill moved out.)" >&2
-          exit 2
-        fi
-        exit 0
-        ;;
-    esac
-
-    # a local pytest run: subset or whole?
-    case "$CMD" in
-      *pytest*)
-        case "$CMD" in
-          *" -k "*|*" -k="*)  printf '%s' "$CMD" | head -c 120 > "$STATE" ;;
-          *)                  rm -f "$STATE" ;;   # a whole-file / whole-suite run vouches for the code
-        esac
-        ;;
-    esac
-    exit 0
-    ;;
-  status)
-    if [ -f "$STATE" ]; then echo "subset_pending=1 cmd=$(cat "$STATE")"; else echo "subset_pending=0"; fi
-    ;;
-  *)
-    echo "gate-hooks: unknown mode '$MODE' (want: pretool | status)" >&2
-    exit 1
-    ;;
-esac
-exit 0
+#
+# GUARD_EDIT_OK: the logic moved to scripts/hooks.py (GM 2026-12-22: one Python process runs every
+# guard on a tool call, instead of one per guard). This wrapper runs just this guard, so its test
+# suite still drives it; .claude/settings.json calls hooks.py directly.
+exec python3 "$(dirname "$0")/hooks.py" --only gate "$@"

@@ -21,6 +21,8 @@ done:
 # EVERY GUARD'S TEST COMPANION ACTUALLY RUNS HERE TOO (constitution XVIII; feature 131, 2026-08-25).
 # Until the split this target existed only in the diagram skill's Makefile, so gm-assistant's own
 # hooks were exercised by nothing once the diagram left. Same loop, same companion rule.
+# GUARD_EDIT_OK: it also runs scripts/test_hooks_dispatch.py, the dispatch in scripts/hooks.py that
+# runs every guard in one process (2026-12-22); each guard's own suite runs through its wrapper.
 hooks-test:
 	@root=$$(git rev-parse --show-toplevel); fail=""; n=0; \
 	for h in $$root/scripts/*-hooks.sh $$root/scripts/review-gate.sh; do \
@@ -33,6 +35,9 @@ hooks-test:
 	  "$$root/scripts/test-$$b" >/tmp/ht.$$$$ 2>&1 || { printf '\n\033[1mHOOK TESTS FAILED: %s\033[0m\n' "$$b"; sed 's/^/  /' /tmp/ht.$$$$; fail="$$fail $$b"; }; \
 	  rm -f /tmp/ht.$$$$; \
 	done; \
+	n=$$((n+1)); \
+	python3 "$$root/scripts/test_hooks_dispatch.py" >/tmp/ht.$$$$ 2>&1 || { printf '\n\033[1mHOOK TESTS FAILED: hooks.py dispatch\033[0m\n'; sed 's/^/  /' /tmp/ht.$$$$; fail="$$fail hooks.py"; }; \
+	rm -f /tmp/ht.$$$$; \
 	if [ -n "$$fail" ]; then printf '\n\033[1mhooks-test FAILED:%s\033[0m\n\n' "$$fail"; exit 1; fi; \
 	printf 'hooks-test: %s guard suites green\n' "$$n"
 

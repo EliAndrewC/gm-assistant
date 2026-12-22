@@ -5,87 +5,12 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "Read|Grep|Glob|Bash",
+        "matcher": "Read|Grep|Glob|Bash|Edit|Write|NotebookEdit",
         "hooks": [
           {
             "type": "command",
-            "command": "/gm-assistant/scripts/batching-hooks.sh pretool",
-            "timeout": 10
-          }
-        ]
-      },
-      {
-        "matcher": "Bash",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/gm-assistant/scripts/no-poll-hooks.sh pretool",
-            "timeout": 10
-          }
-        ]
-      },
-      {
-        "matcher": "Bash|Edit|Write|NotebookEdit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/gm-assistant/scripts/gate-hooks.sh pretool",
-            "timeout": 10
-          }
-        ]
-      },
-      {
-        "matcher": "Bash",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/gm-assistant/scripts/no-branch-hooks.sh pretool",
-            "timeout": 10
-          }
-        ]
-      },
-      {
-        "matcher": "Edit|Write|NotebookEdit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/gm-assistant/scripts/guard-file-hooks.sh pretool"
-          }
-        ]
-      },
-      {
-        "matcher": "Bash|Edit|Write|NotebookEdit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/gm-assistant/scripts/readme-hooks.sh pretool"
-          }
-        ]
-      },
-      {
-        "matcher": "Bash",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/gm-assistant/scripts/repo-safety-hooks.sh pretool"
-          }
-        ]
-      },
-      {
-        "matcher": "Edit|Write|NotebookEdit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/gm-assistant/scripts/house-style-hooks.sh pretool"
-          }
-        ]
-      },
-      {
-        "matcher": "Edit|Write|NotebookEdit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/gm-assistant/scripts/source-block-hooks.sh pretool"
+            "command": "python3 /gm-assistant/scripts/hooks.py pretool  # GUARD_EDIT_OK: one process runs every project guard (GM 2026-12-22); the guards and their tools are GUARDS in scripts/hooks.py",
+            "timeout": 30
           }
         ]
       },
@@ -106,7 +31,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/gm-assistant/scripts/batching-hooks.sh posttool",
+            "command": "python3 /gm-assistant/scripts/hooks.py posttool  # GUARD_EDIT_OK: one process runs every project guard (GM 2026-12-22); the guards and their tools are GUARDS in scripts/hooks.py",
             "timeout": 10
           }
         ]

@@ -6,8 +6,19 @@
 
 ---
 
-**WHAT IS ENFORCED, AND WHERE** (audit 2026-08-24; feature 229). Sixteen guards, each with a test companion that
+**WHAT IS ENFORCED, AND WHERE** (audit 2026-08-24; feature 229). Fourteen guards, each with a test companion that
 `make hooks-test` runs as a gate phase - a guard without one turns the gate red (constitution XVIII).
+
+**ONE PROCESS RUNS THE TOOL-CALL GUARDS** (GM 2026-12-22). The nine `PreToolUse`/`PostToolUse` guards below that live
+in `scripts/*-hooks.sh` (batching, no-poll, gate, no-branch, guard-file, readme, repo-safety, house-style,
+source-block) are functions in [`scripts/hooks.py`](../scripts/hooks.py); `settings.json` runs `hooks.py pretool` and
+`hooks.py posttool` once per call, which parse the payload once and run every guard whose tools match (`GUARDS`
+in that file). Each `*-hooks.sh` is now a wrapper (`hooks.py --only <name>`) that keeps the guard's history in its
+header and lets its old suite drive it; `scripts/test_hooks_dispatch.py` pins the dispatch. Measured before: 85-310
+ms per guard, seven Python starts per Bash or Edit call. **A new tool-call guard is a function added to `GUARDS`,
+not a new settings.json entry** - a separate entry brings back a Python start per call, and the dispatch test fails
+on any wrapper wired directly. Every guard runs even when another blocks; one that raises is named on stderr and
+the call proceeds (exit 1), so a broken guard is visible rather than quietly off.
 
 | rule | mechanism |
 |---|---|

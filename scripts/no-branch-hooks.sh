@@ -22,50 +22,8 @@
 # (a throwaway bisect branch, recovering someone else's work). It is deliberately visible.
 #
 # Wired from .claude/settings.json alongside the other hooks. Tested by test-no-branch-hooks.sh.
-
-set -u
-MODE="${1:-}"
-INPUT=$(cat 2>/dev/null || true)
-[ "$MODE" = "pretool" ] || exit 0
-
-# The command is nested and arbitrary text with escapes and newlines, so it needs a real JSON parse.
-CMD=$(printf '%s' "$INPUT" | python3 -c 'import json,sys
-try: print(json.load(sys.stdin).get("tool_input",{}).get("command",""))
-except Exception: print("")' 2>/dev/null || true)
-[ -n "$CMD" ] || exit 0
-
-case "$CMD" in *NO_BRANCH_OK*) exit 0 ;; esac
-
-# Only branch CREATION. Switching to an existing branch, listing, and deleting are all fine - a
-# session cleaning up someone's leftover branch must not be blocked from doing it.
-creates_branch=false
-case "$CMD" in
-  *"git checkout -b"*|*"git checkout -B"*) creates_branch=true ;;
-  *"git switch -c"*|*"git switch -C"*)     creates_branch=true ;;
-  *"git switch --create"*)                 creates_branch=true ;;
-  *"git checkout --branch"*)               creates_branch=true ;;
-esac
-$creates_branch || exit 0
-
-# Scoped to this project: a session may legitimately branch in some other repo it is helping with.
-case "$CMD" in
-  */host-l7r-repo*) exit 0 ;;
-esac
-
-echo "BLOCKED (no-branch): this project does not use feature branches - not even for spec-kit.
-
-Sessions commit on main in the repository itself; a branch buys nothing. It also broke the stop-work procedure for a whole session:
-sync-with-main.sh pushed the local ref NAMED main instead of HEAD, so work committed on a branch was
-rejected as non-fast-forward while every diagnostic reported it strictly ahead.
-
-Do this instead:
-  - Ordinary work: just commit on main. That is what sync-with-main.sh done expects.
-  - Spec-kit: export SPECIFY_FEATURE=NNN-slug   (common.sh get_current_branch() returns it ahead of
-    git, so check_feature_branch() in setup-plan.sh / setup-tasks.sh passes with no branch at all).
-    Branch creation is already off - .specify/extensions.yml, before_specify, enabled: false.
-
-If you genuinely need a branch (a throwaway bisect, recovering another session's work), put
-NO_BRANCH_OK in the command with a note saying why.
-
-(scripts/no-branch-hooks.sh; GM 2026-07-27)" >&2
-exit 2
+#
+# GUARD_EDIT_OK: the logic moved to scripts/hooks.py (GM 2026-12-22: one Python process runs every
+# guard on a tool call, instead of one per guard). This wrapper runs just this guard, so its test
+# suite still drives it; .claude/settings.json calls hooks.py directly.
+exec python3 "$(dirname "$0")/hooks.py" --only no-branch "${1:-pretool}"

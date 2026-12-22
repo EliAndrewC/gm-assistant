@@ -34,72 +34,8 @@
 # Wired from .claude/settings.json alongside batching-hooks.sh (GUARD_EDIT_OK: comment only; every session
 # runs MAIN's copy via an absolute path, so a change here takes effect everywhere at once).
 # Tested by test-no-poll-hooks.sh - keep it green.
-set -euo pipefail
-
-MODE=${1:-pretool}
-INPUT=$(cat 2>/dev/null || true)
-[ "$MODE" = "pretool" ] || exit 0
-
-# The command is nested (tool_input.command) and is arbitrary text with escapes and newlines, so it
-# needs a real JSON parse - grep would mangle it. Only Bash calls reach this hook, and those already
-# cost seconds, so python's startup is not a factor here (batching-hooks.sh, which fires on every
-# Read/Grep/Glob too, avoids python for exactly that reason).
-CMD=$(printf '%s' "$INPUT" | python3 -c 'import json,sys
-try: print(json.load(sys.stdin).get("tool_input",{}).get("command",""))
-except Exception: print("")' 2>/dev/null || true)
-[ -n "$CMD" ] || exit 0
-
-# Explicit, visible opt-out for a real external-state wait.
-case "$CMD" in *POLL_OK*) exit 0 ;; esac
-
-block() {
-  echo "BLOCKED (no-poll): $1
-
-$2
-
-Do this instead: background the work (run_in_background), spend the turn on something useful - docs,
-the commit message, the next edit - and act on the completion notification when it arrives. The
-harness re-invokes you; you never have to watch for it. If you truly must wait on EXTERNAL state the
-harness cannot see (a server port, a remote queue), put POLL_OK in the command with a note saying
-what you are waiting for.
-
-(scripts/no-poll-hooks.sh. Measured 2026-07-25: two such waits cost 10.9 minutes - 35% - of a
-31-minute feature, watching gates that had finished in 97s and 98s.)" >&2
-  exit 2
-}
-
-# ---- 1. pgrep/pkill -f with a LITERAL pattern: self-matching by construction ---------------------
-# The pattern is part of this very command line, so pgrep -f finds this shell and reports "running"
-# forever. A pattern built from a variable ($VAR - the literal text on the command line is the
-# variable name) or written with the bracket trick ([m]ake) does not self-match, so both are allowed.
-if printf '%s' "$CMD" | grep -Eq '\b(pgrep|pkill)\b[^|;&]*[[:space:]]-[a-zA-Z]*f'; then
-  PAT=$(printf '%s' "$CMD" | grep -Eo '\b(pgrep|pkill)\b[^|;&]*' | head -1)
-  case "$PAT" in
-    *'$'* | *'['*) ;; # variable or bracket-trick pattern: cannot match its own command line
-    *) block "\`pgrep -f\` / \`pkill -f\` with a literal pattern always matches ITS OWN shell." \
-        "The pattern you are searching for is an argument of the command line you are running, so pgrep
-finds this very process and reports the job as still running - the loop can never exit early. That
-exact bug cost 10.9 minutes on 2026-07-25.
-
-If you genuinely need to test whether a PID is alive, use \`kill -0 <pid>\` or read /proc/<pid>; to
-match a command line without self-matching, use the bracket trick (pgrep -f '[m]ake done')." ;;
-  esac
-fi
-
-# ---- 2. a loop containing a sleep: a busy-wait ---------------------------------------------------
-SLEEP_RE='(^|[;&|(]|[[:space:]]|\bdo\b|\bthen\b)[\\]?((command|env|busybox)[[:space:]]+)?(/(bin|usr/bin)/)?sleep[[:space:]]+[0-9.]'
-if printf '%s' "$CMD" | grep -Eq '(^|[;&|[:space:]])(while|until|for)[[:space:]]' && printf '%s' "$CMD" | grep -Eq "$SLEEP_RE"; then
-  block "this is a busy-wait loop (a loop containing \`sleep\`)." \
-    "Waiting in a loop burns wall-clock at full model-turn cost and, for anything the harness tracks, it
-is pure waste: a backgrounded Bash command notifies you the moment it exits."
-fi
-
-# ---- 3. sleep invoked in a form that only exists to dodge the harness's foreground-sleep guard ----
-if printf '%s' "$CMD" | grep -Eq '(^|[;&|(]|[[:space:]])([\\]|(command|env|busybox)[[:space:]]+|/(bin|usr/bin)/)sleep[[:space:]]+[0-9.]'; then
-  block "\`sleep\` was invoked in a form that evades the harness's foreground-sleep block." \
-    "The harness blocks foreground \`sleep\` on purpose; \`command sleep\`, \`/bin/sleep\` and \`env sleep\`
-are the same thing wearing a hat. Whatever you were about to wait for, there is a better signal for
-it - a completion notification for harness-tracked work, or POLL_OK for genuinely external state."
-fi
-
-exit 0
+#
+# GUARD_EDIT_OK: the logic moved to scripts/hooks.py (GM 2026-12-22: one Python process runs every
+# guard on a tool call, instead of one per guard). This wrapper runs just this guard, so its test
+# suite still drives it; .claude/settings.json calls hooks.py directly.
+exec python3 "$(dirname "$0")/hooks.py" --only no-poll "${1:-pretool}"
