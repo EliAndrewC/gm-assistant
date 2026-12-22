@@ -34,6 +34,14 @@ seniority (Mitsui, 160-330 monme), a shop manager up to ~45. A scribe by the day
 - The `lead:` Kanazawa menial row (0.7-1 koku) is 2-4x below 0361 and is not used: the household-service rows are.
 Calibration (2026-12-15): wage guesses now run ~2x low (n=9), mostly these servants, anchored on that lead. Price a
 live-in place at 130-230 laborer days, keep on top.
+**Trades by grade** (diagram 0365-0368, 2026-12-22): a village carpenter (Kiso 1861) **21-24 sen a day**, master and
+journeyman alike (`wage-carpenter-journeyman-day`), the master's year from his trade ~8.4-9.4 koku with rice, his gain on
+contracts besides; an apprentice put down at about a laborer's day and paid half (`wage-carpenter-apprentice-day`),
+ten years to craftsman, a live-in apprentice's money SILENT. A great city's carpenter for hire ran far higher by one
+Edo table, **41-53 sen** plus meal money (`wage-carpenter-edo-day`), against 0275's Edo 1.75-2x: sources disagree.
+A writing-school teacher with ~50 pupils **2.5-3.75 koku a year** (`wage-terakoya-teacher`); a pupil's fees and gifts
+**1.5-5.6 bu a year** (`terakoya-fee-year`). SILENT, so still estimated: a groom or cartwright for hire, a household
+tutor, an embroiderer, a fletcher's day (domain arrow-makers had three man rations, ~5.4 koku of rice).
 **Rules**: skilled >= unskilled. Every craft good's price >= its labor share.
 
 ## Lodging
