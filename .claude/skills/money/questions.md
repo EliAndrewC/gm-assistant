@@ -111,6 +111,19 @@ lacquer; the string is the consumable, the bow lasts years. Adjusted 2026-12-15:
 rule from eight skilled days to three, because the whole Qing bow with its materials was 6.2 craftsman days.
 **Rules**: fine >= ordinary, for both; a bow >= its string.
 
+## Swords and armor
+
+Diagram 0373-0376 (2026-12-22), laborer-days at 12.5 sen. A plain mounted katana **5.5-10 bu, about a ryo**
+(`sword-katana-plain`); a plain mounted wakizashi **~5 bu** (`sword-wakizashi-plain`), well under the 2017 working figure
+of 1.5 koku, which no ordinary samurai's wakizashi price settles. A new blade by a named smith **1.6-7 koku** before
+mountings (`sword-named-smith-new`); an old famous-school blade **11-36 koku** (`sword-old-famous`). Polishing **1.25-2.25
+bu**; scabbard and hilt **0.5-2.3 bu**; guard maker and smith-days SILENT. Fine armor made to order **39-134 koku**, a
+quote and a boast, not sales (`armor-fine`); an ordinary suit and Edo munitions armor SILENT, Qing soldiers' armor
+**3.6-4.4 bu** (`armor-soldier-qing`, comparative). Second-hand: under half the cost in one forced sale (Katsu Kokichi,
+1843); a pawn loan SILENT (1622 pledges: a third of the appraisal to the pawnbroker). Calibration: sword guesses ran
+2-6x high, the fine sword far higher.
+**Rules**: katana >= wakizashi; a named smith's blade >= a plain katana.
+
 ## Posters
 
 **Q3. Wanted posters.** A large sheet of ordinary paper: **1-3 sen**; a poster with ink and paste, written by the PCs:

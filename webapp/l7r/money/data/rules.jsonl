@@ -68,3 +68,5 @@
 {"rule": "a samurai's riding horse costs at least an ordinary horse", "row": "horse-riding-samurai", "at_least": [["horse-market-value", 1]], "why": "Hagi 1843 ~10 ryo (0370) against the canon's ~2 koku"}
 {"rule": "noodles with something added cost at least plain noodles", "row": "soba-topped", "at_least": [["soba-bowl", 1]], "why": "24-32 mon against 16 (0377)"}
 {"rule": "a meal at an eating house costs at least a bowl of rice", "row": "meal-eatery-cheap", "at_least": [["meal-rice", 1]], "why": "36 mon at the cheapest against 13-14 for the bowl (0377)"}
+{"rule": "a plain katana costs at least a plain wakizashi", "row": "sword-katana-plain", "at_least": [["sword-wakizashi-plain", 1]], "why": "1 ryo against 2 bu 1 monme, Nagoya 1763 (0373)"}
+{"rule": "a named smith's new blade costs at least a plain katana", "row": "sword-named-smith-new", "at_least": [["sword-katana-plain", 1]], "why": "3-11 ryo against 1 (0373)"}
