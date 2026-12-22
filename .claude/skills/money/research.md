@@ -96,6 +96,12 @@ what is still open.
 | [EliAndrewC/diagram#37](https://github.com/EliAndrewC/diagram/issues/37) | repairs on a city estate: carpentry on pavilions, gardens and ponds, walls, plaster and roofs, yearly upkeep (`requests/0036-estate-repairs-and-upkeep.md`; E0318-E0323) | open, filed 2026-12-22 |
 | [EliAndrewC/diagram#38](https://github.com/EliAndrewC/diagram/issues/38) | town services: physicians and midwives, barbers and baths, masseurs, letter-writers and menders, pawnbroker and moneylender interest (`requests/0037-town-services.md`; E0324-E0329) | open, filed 2026-12-22 |
 | [EliAndrewC/diagram#39](https://github.com/EliAndrewC/diagram/issues/39) | yearly incomes: peddlers and small shopkeepers, fishermen and sailors, miners and woodcutters, women's piecework (`requests/0038-incomes-by-occupation.md`; E0330-E0334) | open, filed 2026-12-22 |
+| [EliAndrewC/diagram#40](https://github.com/EliAndrewC/diagram/issues/40) | boat prices: rowboats and fishing boats, river barges and passenger boats, sails, nets and rigging, shipwrights (`requests/0039-boats-sails-and-nets.md`; E0335-E0343) | open, filed 2026-12-22 |
+| [EliAndrewC/diagram#41](https://github.com/EliAndrewC/diagram/issues/41) | boatmen's pay, river fares up and down stream, licensed boats and guilds, dues on boats (`requests/0040-boatmen-and-river-fares.md`; E0344-E0348) | open, filed 2026-12-22 |
+| [EliAndrewC/diagram#42](https://github.com/EliAndrewC/diagram/issues/42) | a fisherman's living: income against a farmer's, the fishing year, good and bad years and losses, women's work (`requests/0041-a-fishermans-living.md`; E0349-E0353) | open, filed 2026-12-22 |
+| [EliAndrewC/diagram#43](https://github.com/EliAndrewC/diagram/issues/43) | fishing villages: size and number, the right to fish and licenses, overfishing and its rules, quarrels over grounds (`requests/0042-fishing-villages-rights-and-overfishing.md`; E0354-E0356) | open, filed 2026-12-22 |
+| [EliAndrewC/diagram#44](https://github.com/EliAndrewC/diagram/issues/44) | how fishermen were taxed: Japan, China, the wholesaler's cut, evasion and payment in kind (`requests/0043-how-fishermen-were-taxed.md`; E0357-E0359) | open, filed 2026-12-22 |
+| [EliAndrewC/diagram#45](https://github.com/EliAndrewC/diagram/issues/45) | fisheries as businesses: the great nets, whaling, processing and fish fertilizer, fish prices (`requests/0044-fisheries-and-fish-prices.md`; E0360-E0365) | open, filed 2026-12-22 |
 
 ## Next candidates (not yet asked)
 
