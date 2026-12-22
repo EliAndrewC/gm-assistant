@@ -106,7 +106,7 @@ what is still open.
 | [EliAndrewC/diagram#45](https://github.com/EliAndrewC/diagram/issues/45) | fisheries as businesses: the great nets, whaling, processing and fish fertilizer, fish prices (`requests/0044-fisheries-and-fish-prices.md`; E0360-E0365) | queued 2026-12-22: one diagram feature on boats and fishing (#40-#45), after #36-#38 |
 | [EliAndrewC/diagram#46](https://github.com/EliAndrewC/diagram/issues/46) | building materials: stone at the quarry (wall stone, dressed blocks, paving slabs), bricks and roof tiles, lime and plaster, timber by species and size (`requests/0045-building-materials.md`; E0366-E0373) | queued 2026-12-22: #46 and #47 together, last in the queue (after #40-#45) |
 | [EliAndrewC/diagram#47](https://github.com/EliAndrewC/diagram/issues/47) | how far each kind of good was traded: goods that spoil (fresh fish), goods too heavy for their value (stone, firewood), light costly goods (incense), a stated rule of reach (`requests/0046-how-far-goods-were-traded.md`; E0374-E0378) | queued 2026-12-22: #46 and #47 together, last in the queue (after #40-#45) |
-| [EliAndrewC/diagram#48](https://github.com/EliAndrewC/diagram/issues/48) | European money by era: London 1820s, medieval Tuscany and Provence, Allen's other cities, where the method holds and where a modern index takes over (`requests/0047-european-money-by-era.md`; E0379-E0381) | open, filed 2026-12-22 |
+| [EliAndrewC/diagram#48](https://github.com/EliAndrewC/diagram/issues/48) | European money by era: London 1820s, medieval Tuscany and Provence, Allen's other cities, where the method holds and where a modern index takes over (`requests/0047-european-money-by-era.md`; E0379-E0381) | queued 2026-12-22, last (after #29-#47) |
 
 ## Next candidates (not yet asked)
 
