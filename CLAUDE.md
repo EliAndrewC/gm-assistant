@@ -89,6 +89,7 @@ Governed by [`.specify/memory/constitution.md`](.specify/memory/constitution.md)
 
 - **Batch into fewer, bigger turns** - independent reads in parallel, act-on-read in the same command (`scripts/batching-hooks.sh`). Edit with `Edit`, not heredoc'd Python rewrites.
 - **The gate is `make done`, run from `webapp/`** (~15 s; ruff, format, mypy --strict, hook suites, pytest, 100% coverage). It reports ALL failures; fix them together, re-run once. Docs-only diffs skip it. Before the gate, run the WHOLE affected test file - never a `-k` subset (`scripts/gate-hooks.sh`). Never re-run what it just ran; never run pytest without `-n auto`.
+- **While `/tmp/claude-low-memory` exists, run no tests, gate, mypy or screenshots** (`scripts/low-memory-hooks.sh` blocks them): the GM's switch for a memory-starved host; use `python3 -m l7r.money check` and reading the files, and say what was not run.
 - **Background the final gate and never poll it** (`scripts/no-poll-hooks.sh`); act on the notification.
 - **Iterate on ONE artifact; sweep the full test bed once, at the end** - also when building. Read derived data from recorded artifacts rather than re-running generators. Settle ordering by reading every involved path in one pass first. Never cut the process steps.
 
@@ -98,7 +99,7 @@ Governed by [`.specify/memory/constitution.md`](.specify/memory/constitution.md)
 - Another session may share the tree: `git add` your own paths by name, never `-A`.
 - **Name the tree in the command**: `git -C <abs-path>` for every git call, `( cd <abs> && ... )` when a cwd is needed, one tree per command. A bare `cd` leaks into later commands and has made sessions report the wrong tree.
 
-**Guards** - fourteen hooks and checks, each with a test companion run by the gate; the table, what is deliberately not enforced, and the four properties every new guard needs are in [`docs/guards.md`](docs/guards.md). A guideline that can be counted gets asserted at the STANDARD, not where the code sits.
+**Guards** - fifteen hooks and checks, each with a test companion run by the gate; the table, what is deliberately not enforced, and the four properties every new guard needs are in [`docs/guards.md`](docs/guards.md). A guideline that can be counted gets asserted at the STANDARD, not where the code sits.
 
 **Review subagents are pre-authorized** (`backstory-review`, `frontend-review`, `spec-fidelity`, `mention-context-review`) via `container-scripts/append-system-prompt.md`, because the default system prompt otherwise outranks this file; if one gets skipped, check `type claude` first. Run `mention-context-review` one category at a time, never in parallel (the GM's terminal has crashed on fan-out). Broad fan-out, `Workflow` and deep research still need an explicit request.
 

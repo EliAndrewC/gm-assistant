@@ -595,6 +595,51 @@ the reason is in the diff.
     )
 
 
+# ---- low-memory (low-memory-hooks.sh) ------------------------------------------------------------
+# GUARD_EDIT_OK: new guard (GM 2026-12-22). While the marker file exists, test runs and the gate are
+# refused: the containers share an 11 GB cap, and a parallel pytest took this one to 1.7 GB while the
+# diagram container was being killed by memguard - after the GM had asked for no test runs. A promise
+# to remember was the alternative; this is the switch. The GM deletes the marker to lift it.
+
+LOWMEM_FLAG = "/tmp/claude-low-memory"
+_CMD_POS = r"(?:^|[\n;|(]|&&|\|\|)\s*(?:timeout\s+\S+\s+|env\s+|nice\s+|[A-Za-z_][A-Za-z0-9_]*=\S*\s+)*"
+_HEAVY = (
+    _CMD_POS + r"(?:\S*/)?python3?(?:\.\d+)?\s+(?:-\S+\s+)*-m\s+(?:pytest|mypy)\b",
+    _CMD_POS + r"(?:\S*/)?(?:pytest|mypy)\b",
+    _CMD_POS + r"(?:\S*/)?make\b[^\n;|&]*\s(?:done|test|cov|types|hooks-test|skill-tests|screenshots|dom-audit|ui-verify)\b",
+)
+
+
+def low_memory(ev: Event, mode: str) -> str:
+    if mode != "pretool":
+        return ""
+    flag = pathlib.Path(os.environ.get("LOWMEM_FLAG", LOWMEM_FLAG))
+    cmd = ev.command
+    if not cmd or not flag.exists() or "LOWMEM_OK" in cmd:
+        return ""
+    # heredoc bodies and quoted strings are payload: a commit message naming pytest runs nothing
+    c = re.sub(r"<<-?\s*['\"]?(\w+)['\"]?\n.*?\n\s*\1\b", " <<BODY ", cmd, flags=re.S)
+    c = re.sub(r"'[^']*'|\"[^\"]*\"", " QUOTED ", c)
+    if not any(re.search(p, c) for p in _HEAVY):
+        return ""
+    raise Block(
+        f"""BLOCKED (low-memory): the GM has asked for no test runs while the containers are short of memory.
+
+{flag} exists, which is the GM's switch for "do not run tests, the gate, mypy or screenshots in this
+container right now" (the containers share an 11 GB cap; a parallel pytest here once took 1.7 GB while
+another container's work was being killed). Research filing and intake need none of it.
+
+Use the light checks instead: read the files you changed, and `python3 -m l7r.money check` from
+webapp/ (one small process). Say in your report what you did not run, so it can run once the switch
+is lifted.
+
+The GM lifts it with `rm {flag}`. A session never removes it. For a run the GM asked for by name, put
+LOWMEM_OK in the command with their words.
+
+(scripts/low-memory-hooks.sh; GM 2026-12-22)"""
+    )
+
+
 # ---- dispatch ------------------------------------------------------------------------------------
 
 Guard = Callable[[Event, str], str]
@@ -610,6 +655,7 @@ GUARDS: dict[str, tuple[Guard, dict[str, tuple[str, ...]]]] = {
     "repo-safety": (repo_safety, {"pretool": ("Bash",)}),
     "house-style": (house_style, {"pretool": ("Edit", "Write", "NotebookEdit")}),
     "source-block": (source_block, {"pretool": ("Edit", "Write", "NotebookEdit")}),
+    "low-memory": (low_memory, {"pretool": ("Bash",)}),  # GUARD_EDIT_OK: new guard, GM 2026-12-22
 }
 
 

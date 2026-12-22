@@ -6,12 +6,12 @@
 
 ---
 
-**WHAT IS ENFORCED, AND WHERE** (audit 2026-08-24; feature 229). Fourteen guards, each with a test companion that
+**WHAT IS ENFORCED, AND WHERE** (audit 2026-08-24; feature 229). Fifteen guards, each with a test companion that
 `make hooks-test` runs as a gate phase - a guard without one turns the gate red (constitution XVIII).
 
-**ONE PROCESS RUNS THE TOOL-CALL GUARDS** (GM 2026-12-22). The nine `PreToolUse`/`PostToolUse` guards below that live
+**ONE PROCESS RUNS THE TOOL-CALL GUARDS** (GM 2026-12-22). The ten `PreToolUse`/`PostToolUse` guards below that live
 in `scripts/*-hooks.sh` (batching, no-poll, gate, no-branch, guard-file, readme, repo-safety, house-style,
-source-block) are functions in [`scripts/hooks.py`](../scripts/hooks.py); `settings.json` runs `hooks.py pretool` and
+source-block, low-memory) are functions in [`scripts/hooks.py`](../scripts/hooks.py); `settings.json` runs `hooks.py pretool` and
 `hooks.py posttool` once per call, which parse the payload once and run every guard whose tools match (`GUARDS`
 in that file). Each `*-hooks.sh` is now a wrapper (`hooks.py --only <name>`) that keeps the guard's history in its
 header and lets its old suite drive it; `scripts/test_hooks_dispatch.py` pins the dispatch. Measured before: 85-310
@@ -35,6 +35,7 @@ the call proceeds (exit 1), so a broken guard is visible rather than quietly off
 | the root CLAUDE.md keeps the launcher's `container-ports` / `container-mounts` / `container-setup` comment lines | `webapp/tests/test_container_directives.py` (2026-11-30: the 2026-10-17 CLAUDE.md trim deleted them as clutter, and the next rebuilt container had no `/host-l7r-repo`, so `repl`'s `begin_conversation` died on the missing rules files) |
 | INI files are read with ConfigObj (`l7r.inifile.read_ini`), never configparser | `webapp/tests/test_ini_reader.py`, which parses every tracked `.py` for a configparser import (2026-10-26: configparser keeps the quotes `development-secrets.ini` writes around values, so a quoted Gemini key was sent with its quotes and rejected as invalid - for the second time, after feature 218) |
 | a turn does not end with a `make done` still running in the tree, or with commits GitHub lacks | [`scripts/turn-end-hooks.sh`](../scripts/turn-end-hooks.sh), a `Stop` hook; blocks ONCE (the re-fired stop passes, for a session deliberately waiting) - 2026-08-25, a gate notification that never came left work unpushed for hours (feature 229); judged against main until session clones were retired (2026-12-22, with the clone sync, edit routing, secrets seeding and clone-deploy guards: [`working-in-main.md`](working-in-main.md)) |
+| no test runs, gate, mypy or screenshots while the GM has the containers short of memory | [`scripts/low-memory-hooks.sh`](../scripts/low-memory-hooks.sh) (`low_memory` in `hooks.py`): on while `/tmp/claude-low-memory` exists, which the GM creates and removes (`rm` lifts it; a session never does); `LOWMEM_OK` with the GM's words lets a run they asked for through - 2026-12-22, a parallel pytest took 1.7 GB here after the GM had asked for none, while memguard was killing the diagram container's work |
 
 **Deliberately NOT enforced**, because a guard that fires on correct work teaches a session to bypass
 every guard: the caste sense of "people" (correct in narrative and vow voice), gender-neutral
