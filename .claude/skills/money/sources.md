@@ -45,3 +45,7 @@ pound-to-koku rate is the weak link (see the GM questions in `SKILL.md`).
 
 **Carriages are sprung here, not in Rokugan** (GM 2026-12-22): the book's coachmen, carriage horses and equipage
 belong to steel-sprung coaches. Keep them comparative; never carry a coach's speed, fare or comfort into the setting.
+
+**A second reading** (2026-12-22) found ~500 more leads - London fares and tariffs, perquisites and pay in kind,
+household quantities, an estate's accounts, the law of service: `complete-servant-leads.md`, being checked as
+diagram#49.

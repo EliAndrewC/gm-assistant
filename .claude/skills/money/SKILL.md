@@ -140,6 +140,7 @@ cross-check on a derivation that rests on Japanese or Chinese evidence; never as
 | [`research.md`](research.md) | Asking the diagram repository a question, or taking in its answer. |
 | [`updating.md`](updating.md) | Re-pricing the basket, re-taking the wage, or settling one of the open knobs. |
 | [`sources.md`](sources.md) | Pricing a household, servants or a gentleman's budget; primary sources read directly (The Complete Servant). |
+| [`complete-servant-leads.md`](complete-servant-leads.md) | Taking in diagram#49, or pricing what the first Complete Servant pass left out (fares, perquisites, household quantities, estate accounts). |
 | `requests/` | The bodies of research requests already opened. |
 | [`webapp/l7r/money/CLAUDE.md`](../../../webapp/l7r/money/CLAUDE.md) | Changing the code or data files, and how to test them. |
 
