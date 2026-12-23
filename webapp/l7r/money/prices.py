@@ -140,14 +140,16 @@ SHEETS = (
     ),
     Sheet(
         'repairs',
-        'Repairs, gardens and upkeep',
-        'Carpentry, plaster, a roof and paint mended, a garden remade and a pond dug out.',
+        'Building, repairs and upkeep',
+        'Timber, tiles, lime and plaster; carpentry, a roof and paint mended, a garden remade and a'
+        ' pond dug out.',
         ('repair', 'carpentry', 'plaster', 'roof', 'paint', 'fence', 'garden'),
     ),
     Sheet(
         'fees',
         'Fees, law and dues',
-        "A lawsuit, a fine, a guild share and its yearly dues, a license's price and a school's fee.",
+        "A lawsuit, a fine, a guild share and its yearly dues, a license's price and a school's"
+        ' fee.',
         ('law', 'guild', 'dues', 'license', 'fee'),
     ),
 )

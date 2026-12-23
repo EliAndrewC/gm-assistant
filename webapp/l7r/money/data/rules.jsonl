@@ -107,3 +107,6 @@
 {"rule": "a used cotton robe costs at least its cloth's washing", "row": "kimono-cotton-used", "at_least": [["wash-stretch-length", 1]], "why": "0485, 0486"}
 {"rule": "a kamishimo's sewing costs at least a plain robe's", "row": "sew-kamishimo", "at_least": [["sew-robe-cotton", 1]], "why": "0476: formal dress cost far more"}
 {"rule": "arai-hari costs at least a plain robe's sewing", "row": "arai-hari-robe", "at_least": [["sew-robe-cotton", 1]], "why": "0485: it resews the robe and washes it too"}
+{"rule": "tiles after a great fire cost at least tiles in quiet times", "row": "roof-tile-thousand-edo-after-fire", "at_least": [["roof-tile-thousand-edo", 1]], "why": "0470"}
+{"rule": "a great pine beam costs at least a cedar post", "row": "timber-pine-beam-great", "at_least": [["timber-cedar-post-edo", 1]], "why": "0472"}
+{"rule": "a cedar post in Edo costs at least one near the forest", "row": "timber-cedar-post-edo", "at_least": [["timber-cedar-post-forest", 1]], "why": "0472, 0512: freight and a dealer's cut"}

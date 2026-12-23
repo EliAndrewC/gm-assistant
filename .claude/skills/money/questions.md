@@ -358,6 +358,18 @@ re-covered **14-89 sen**, a shoji re-papered 4-12; an Edo rental lot spent ~13 r
 to 4.2 (1790s) and 17.5 (1867), mostly debasement. Calibration: estate repair guesses ran low, the wall and pond far
 low for large official work; the gardener ran low. **Rules**: gardener and plasterer >= laborer.
 
+**Building materials** (diagram 0458, 0464, 0470-0472, 0484, 0512, 2026-12-23; SILENTs provisional). **Stone has no
+price in Japan** - no block, slab or load, in any century (castle stone was a daimyo's duty); a mason earned 22-27 sen a
+day, about two laborers' (Sakai 1842, Tottori 1649). China's offices priced stone by the 'squared zhang' (~880 kg), 2.7
+taels for small blocks of good stone at Beijing (~15 craftsman's days); a paving slab is SILENT in both. **Brick**: Japan
+used it only in two ironworks of the 1850s, so a Rokugani brick building is unusual; Qing allowed 0.6-3.5 taels a
+thousand small bricks (188-788 sen, comparative). **Roof tiles**: a thousand pantiles in Edo 460-1,670 sen in quiet times,
+up to 2.5x after a great fire; Osaka bulk 475-740. **Lime**: a bale 7-31 sen in Edo, 9 at a kiln; ready plaster 45-210 a
+cask. **Timber**: a 5-sun cedar post 2 ken long 21-125 sen in Edo, 15-70 near the forest (no matched ratio); cypress
+27-210; floating and shipping were a fifth to three fifths of the landed cost. Wherever the band spans Edo's two wages,
+the low end is the tobi's and the high the Mitsui house's. Calibration: a mason's day, lime and roof tiles about right;
+timber's band wider than guessed; stone and paving SILENT (E0366-E0368); bricks graded on China.
+
 ## Tools
 
 **Q13. A set of chef's knives given to a peasant cook out of respect for the craft** (GM 2026-10-19). An ordinary
