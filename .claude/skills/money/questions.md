@@ -530,6 +530,17 @@ population "essentially pure farmers" and names no fishing village, a gap and no
 mediating first fits. Calibration: the village size and boat guesses were about right; the province share SILENT.
 **Rule**: a net's right >= a line fisherman's.
 
+**How fishermen were taxed** (diagram 0447-0450, 0452, 2026-12-23; SILENTs provisional): the GM's picture holds.
+A lord took a share of the catch or its sale (**a hundredth to a fifth** by domain), often turned into a fixed yearly sum,
+or a fixed silver tax on the village's sea, rice in place of boatmen's service, a boat tax (12-325 sen a year), or a due on
+the compulsory auction. The burden as a share of the catch's value: **6.5%** in two dues alone (Habu ~1841) to **~15.6%**
+by the Izu rule of 1750. The wholesaler took **4-12%** commission, advanced rice, gear and boats, and in several places
+paid the lord himself (1,100-16,600 sen a year), the fisherman taxed only through him; Esaki held back 34% of a sale. Fish
+slipped past (beach sales, sales at sea, gifts to clerks), and officials knew it; how much is SILENT. China's share of a
+catch is SILENT; Taiwan's nets paid fixed taxes. Canon: the notes' coastal "small assessments" and merchant "business
+license fees" both have matches. Calibration: the Japanese share and the commission were right; China SILENT.
+**Rule**: a net's due >= a boat's yearly tax.
+
 ## Household work (time, not money)
 
 **Q15. How much unpaid work a household did, by task** (GM 2026-10-26; estimates E0194-E0218 in hours, days, percent

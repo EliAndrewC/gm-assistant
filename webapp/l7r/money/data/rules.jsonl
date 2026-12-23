@@ -103,3 +103,4 @@
 {"rule": "a heavy fine is at least a minor one", "row": "fine-heavy-commoner", "at_least": [["fine-minor-commoner", 1]], "why": "0406: 10 kanmon against 3 or 5"}
 {"rule": "a long examination at the capital costs at least a village's petition", "row": "lawsuit-edo-examination", "at_least": [["lawsuit-village-petition", 1]], "why": "0404"}
 {"rule": "a bathhouse share costs at least a barbers' round", "row": "guild-share-bathhouse", "at_least": [["guild-share-barber", 1]], "why": "0415"}
+{"rule": "a net's due costs at least a boat's yearly tax", "row": "fish-tax-net-payment", "at_least": [["fish-tax-boat-year", 1]], "why": "0447"}
