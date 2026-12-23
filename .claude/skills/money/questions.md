@@ -502,6 +502,18 @@ monme a head; home weaving ~5-16 sen a day by arithmetic. Debts to buyers ran on
 share fisherman's year was right; the fishing-against-farm ratio and the share who also farmed ran high.
 **Rules**: a boat's year >= a fisherman's; a fisherman's year >= two thirds of a laborer's.
 
+**Fishing villages, rights and quarrels** (diagram 0433-0436, 0446, 2026-12-23; SILENTs provisional): a village
+that mainly fished ran **18-350 houses** (eastern Izu 1799, Bizen ~1790s), as big as a farming neighbor on a fraction of
+the land, with some fields always; **7-43 boats** a village (Nada 182), two to three houses a boat. No province's share of
+fishing houses: on eastern Izu's shore the four fishing villages held 662 of 1,480 houses; Suo's islands 28%. Boats
+needed a strand to haul up on. The shore went with the village in front of it, the open sea was common (1742); a
+neighbor's water cost a net **4,250-10,000 sen** (Sanuki), a line fisherman 100-210; a great river leased whole ~467 ryo a
+year. A village's suit over an inland water **182 ryo**; mediation came first. Most limits at sea protected other
+fishermen, not the fish; a closed-day fine 2 bu and 40 octopuses. Canon: `setting/demographics.md` calls the rural
+population "essentially pure farmers" and names no fishing village, a gap and no contradiction; the setting's magistrate
+mediating first fits. Calibration: the village size and boat guesses were about right; the province share SILENT.
+**Rule**: a net's right >= a line fisherman's.
+
 ## Household work (time, not money)
 
 **Q15. How much unpaid work a household did, by task** (GM 2026-10-26; estimates E0194-E0218 in hours, days, percent

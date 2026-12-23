@@ -99,3 +99,4 @@
 {"rule": "a tree gardener earns at least a laborer", "row": "wage-gardener-day", "at_least": [["wage-unskilled-day", 1]], "why": "0442: 2-3.5 Kyoto laborer days"}
 {"rule": "a plasterer earns at least a laborer", "row": "wage-plasterer-day", "at_least": [["wage-unskilled-day", 1]], "why": "0443: a third more than the helper"}
 {"rule": "a boathouse's general repair costs at least a small gate's roof", "row": "repair-boathouse-general", "at_least": [["repair-small-gate-roof", 1]], "why": "0441"}
+{"rule": "a net's fishing right costs at least a line fisherman's", "row": "fishing-right-net", "at_least": [["fishing-right-line", 1]], "why": "0434: Sanuki"}
