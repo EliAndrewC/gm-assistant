@@ -64,8 +64,9 @@ firewood need a note.
   and place, and the Ministry of Retainers' mix of rice and coin is soft power.
 - Canon money rules to apply, not re-derive: stipend = rank squared; gifts by highest rank involved (token = that many
   zeni, consideration = bu, compensatory = koku); tariffs typically ~15% of declared sales value; interest (GM 2013)
-  15-20% a year in cities, ~25% in the countryside including fees. Goldsmith (`goldsmith-tokugawa.md`) gives 12-20% in
-  cities, higher with charges, rural higher; being checked as diagram#50. Tariffs are charged once, at the city of sale (`carry`).
+  15-20% a year in cities, ~20% in the countryside including fees, varying a little (GM 2026-12-23, down from the 2013
+  ~25%: Japan's villages ran 8-18% from 1700 on, diagram 0498; China's 12-48%). Goldsmith (`goldsmith-tokugawa.md`)
+  gives 12-20% in cities, higher with charges; diagram#38 found the cities' 15 lawful and 20 usual. Tariffs are charged once, at the city of sale (`carry`).
 
 ## Two dollar readings of a koku - always give both, never mix them
 

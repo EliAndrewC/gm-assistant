@@ -557,8 +557,8 @@ letter written for hire is SILENT in Japan. **Interest**: a pawnbroker took 2-4%
 larger; a townsman's ordinary loan 12-20% a year (the law's 15, 12 from 1842; 60 was shocking); a villager's 8-18; a
 retainer's from a rice broker 6-18, far more with the brokers' tricks. China (comparative): the cap 3% a month, villages
 12-48% a year. **Canon** (GM 2013: "15-20% a year in cities, ~25% in the countryside including fees"): the cities fit;
-Japan's villages ran no dearer than its towns, so ~25% fits China's villages (or Japan's few local 20-30) better - the GM's
-to weigh. The setting's moneylending temples are Ebisu's and Fukurokujin's in Fox lands only. Calibration: every
+Japan's villages ran no dearer than its towns, so the GM set **the countryside at ~20%, varying a little** (2026-12-23;
+it was ~25%, which fits China's villages better). The setting's moneylending temples are Ebisu's and Fukurokujin's in Fox lands only. Calibration: every
 estimate fits (hair, bath, massage, pledge, loan); the doctor's fee SILENT.
 
 ## Boats and river trade

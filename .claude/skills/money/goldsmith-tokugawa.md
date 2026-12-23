@@ -15,7 +15,8 @@ reads the book or its sources (the debt request asks for the interest rates; `re
 - **Interest** - city moneylenders' and bankers' loans 12-20% a year, higher with charges; rural rates unknown but
   likely higher; Osaka banking houses' loans averaged 12-15%; daimyo borrowed at 12-15% against future rice crops,
   often from their own rice agents. The canon rule (GM 2013: 15-20% in cities, ~25% in the countryside with fees;
-  `SKILL.md`) matches this almost exactly and very likely came from it.
+  `SKILL.md`) matches this almost exactly and very likely came from it. The countryside is ~20% since 2026-12-23 (GM),
+  by diagram 0498's village rates of 8-18%.
 - **Banking** - bills of exchange (30-60 days, transferable, cleared on fixed dates) and warehouse rice-delivery orders
   by the later 1600s; by 1675 ten large Osaka houses acting as a quasi-central bank for ~150 smaller ones; no interest
   on deposits; deposit certificates and checks passed as money; changing gold (east) for silver (west) at 0.66-2%. No
