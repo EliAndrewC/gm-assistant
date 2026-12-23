@@ -149,8 +149,8 @@ SHEETS = (
     Sheet(
         'fees',
         'Fees, law and dues',
-        "A lawsuit, a fine, a guild share and its yearly dues, a license's price and a school's"
-        ' fee.',
+        "A lawsuit, a fine, a guild share and its dues, a license and a school's fee; a doctor's"
+        ' medicine, a midwife, a barber, a masseur and a loan.',
         ('law', 'guild', 'dues', 'license', 'fee'),
     ),
 )

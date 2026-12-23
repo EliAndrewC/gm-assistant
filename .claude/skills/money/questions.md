@@ -549,6 +549,18 @@ cooper ~21-25 sen (the canon leaves small artisans unlicensed: Edo's paid a smal
 and dues guesses were right; the share right at the low end; the suit at the capital ran 2-13x low. **Rules**: heavy fine
 >= minor; an Edo examination >= a petition; a bathhouse share >= a barbers' round.
 
+**Town services and borrowing** (diagram 0495-0498, 0511, 0516, 0521, 2026-12-23; SILENTs provisional; Edo's bands span its
+two wages). **Doctors mostly named no fee** and were thanked twice a year; what had a price was the medicine, a packet of
+herbs 2-4 sen. A doctor of Dutch medicine examined for 63-413 sen (1850s). A midwife at a poor Edo birth 14-43 sen. A man's
+shave and hairdressing 1-4 sen, a woman's hairdresser 1-6, a bath 1 (by the month 6-19), a full massage 2-6, moxa 1-3; a
+letter written for hire is SILENT in Japan. **Interest**: a pawnbroker took 2-4% a month on the smallest pledges, 1-2% on
+larger; a townsman's ordinary loan 12-20% a year (the law's 15, 12 from 1842; 60 was shocking); a villager's 8-18; a
+retainer's from a rice broker 6-18, far more with the brokers' tricks. China (comparative): the cap 3% a month, villages
+12-48% a year. **Canon** (GM 2013: "15-20% a year in cities, ~25% in the countryside including fees"): the cities fit;
+Japan's villages ran no dearer than its towns, so ~25% fits China's villages (or Japan's few local 20-30) better - the GM's
+to weigh. The setting's moneylending temples are Ebisu's and Fukurokujin's in Fox lands only. Calibration: every
+estimate fits (hair, bath, massage, pledge, loan); the doctor's fee SILENT.
+
 ## Boats and river trade
 
 Diagram 0395-0402 (2026-12-23; its SILENTs provisional until its archive search runs). Day counts are diagram's, mostly

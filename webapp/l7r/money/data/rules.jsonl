@@ -116,3 +116,5 @@
 {"rule": "a new plain tatami costs at least its facing", "row": "tatami-new-plain", "at_least": [["tatami-facing", 1]], "why": "0517"}
 {"rule": "a hundred large nails cost at least a hundred small ones", "row": "nails-hundred-large", "at_least": [["nails-hundred-small", 1]], "why": "0492"}
 {"rule": "a tea boiler costs at least the cheapest family pot", "row": "tea-boiler-cast", "at_least": [["pot-iron-family", 1]], "why": "0514: Edo's foundries priced boilers above pots of a width"}
+{"rule": "a small pledge pays at least a large pledge's monthly rate", "row": "pawn-interest-small", "at_least": [["pawn-interest-large", 1]], "why": "0498: the smaller the pledge, the dearer"}
+{"rule": "a month of baths costs at least one bath", "row": "bath-public-month", "at_least": [["bath-public", 1]], "why": "0496"}
