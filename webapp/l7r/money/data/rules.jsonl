@@ -87,4 +87,4 @@
 {"rule": "a great net's outfit costs at least its hemp", "row": "seine-outfit-new", "at_least": [["seine-hemp-net", 1]], "why": "0411"}
 {"rule": "a hewer earns at least a pit helper", "row": "wage-miner-hewer-day", "at_least": [["wage-mine-helper-day", 1]], "why": "0426: helpers ran about half a hewer at Ikuno and Sanko"}
 {"rule": "a hewer's year is at least a laborer's year", "row": "wage-miner-hewer-year", "at_least": [["wage-unskilled-year", 1]], "why": "0426: Ikuno's hewers 250-520 Kyoto days"}
-{"rule": "a coaster's captain is paid at least its hand: the year band at least the day by the reckoning", "row": "wage-sailor-coaster-year", "at_least": [["wage-sailor-day", 1]], "why": "0425: a year at sea is many days"}
+{"rule": "a sailor's year pays at least one day of the official fare", "row": "wage-sailor-coaster-year", "at_least": [["wage-sailor-day", 1]], "why": "0425: a year at sea is many days"}
