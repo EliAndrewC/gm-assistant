@@ -10,8 +10,8 @@ row's `notes`, and point `source` at its public URL. The diagram repository stil
 
 [Project Gutenberg #69487](https://www.gutenberg.org/ebooks/69487) (plain text: `.../ebooks/69487.txt.utf-8`), from
 Internet Archive scans; a second scan is in the Wellcome Collection. Late Regency, pre-industrial household practice, a
-decade after Austen. Its servant wages are in the ledger (label `comparative`, tag `complete-servant`), converted at
-the Austen sheet's 1 GBP = 145 sen, citing diagram's checked questions:
+decade after Austen. Its servant wages are in the ledger (label `comparative`, tag `complete-servant`), converted by
+London's laborer's day of the 1820s, 1 GBP = 83 sen (diagram 0456; the flat 145 sen until 2026-12-23), citing diagram's checked questions:
 [0252](https://github.com/EliAndrewC/diagram/blob/main/research/questions/0252-what-did-a-regency-english-household-pay-its-servants.html) (wages by post),
 [0253](https://github.com/EliAndrewC/diagram/blob/main/research/questions/0253-how-did-a-regency-english-household-divide-its-income.html) (the income division and servants by income),
 [0254](https://github.com/EliAndrewC/diagram/blob/main/research/questions/0254-what-did-provisions-and-household-goods-cost-in-regency-england.html) (provisions: mostly SILENT; post-chaise hire, gold and silver, the book's price).

@@ -7,7 +7,7 @@ Five readers went through the whole book on 2026-12-22 (GM: *"it's just such a g
 what the ledger already held, and wrote what was new. These are UNCHECKED LEADS: line numbers are lines of the Project
 Gutenberg plain text (#69487); quotes had em-dashes and British spellings altered by the house-style hook, so diagram
 quotes the book itself when it checks them. Everything here is comparative (`sources.md`): English, 1825, and the
-pound still converts at the flat 145 sen until diagram#48 gives England an era.
+pound converted at the flat 145 sen when these leads were written; the ledger now uses 83 sen (London's laborer's day, diagram 0456), so a sen figure below is about 1.75x the ledger's.
 
 **Checked** (diagram#49, 2026-12-23, pages 0453-0455, 0461-0463, 0465): the book bears out the leads except five, each
 marked "Checked, diagram#49" where it stands (a horse's oats, the grain prices, how long meat keeps, the saddler's and

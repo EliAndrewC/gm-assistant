@@ -124,11 +124,15 @@ cross-check on a derivation that rests on Japanese or Chinese evidence; never as
   (`data/swings.jsonl`, from [diagram#15](https://github.com/EliAndrewC/diagram/issues/15)); the ledger's own page on
   the Money section, which will show them beside each narrow range, is still to build.
 
-- **The pound-to-koku rate** for the English comparative rows: 145 sen per pound (the Austen sheet: 1 GBP = $80 at
-  $550/koku). Anchoring on wages instead (an English laborer's GBP 15-20 a year = a Rokugani laborer's 3.12 koku) gives
-  ~180 sen per pound, about 25% higher.
-  Superseded once diagram#48 lands (GM 2026-12-22: European money gets the same rigor as Asian): each European
-  source gets an era file (basket, laborer's day, coin content) and converts through it, like `era --era kyoto-1745`.
+- **The pound-to-koku rate** for the English comparative rows: since diagram#48 (0456, 2026-12-23) a pound converts by
+  the laborer's day - London's 36 pence = 12.5 sen, **1 GBP = 83 sen** (`complete-servant` rows); southern England's 32
+  pence, 94 sen (the Austen rows). The Austen sheet's flat 145 is retired. Still owed (GM 2026-12-22: European money
+  gets the same rigor as Asian): era files (basket, day, coin) for London 1820s and Florence 1340s/1350s, converting
+  like `era --era kyoto-1745`; an era not named in `era-weights.json` weighs 1 in Rokugan's prices, so a European era
+  needs weight 0 or it moves every Rokugani price - the GM's call, and the gate must run. The London basket to set
+  beside Kyoto is the 158 1/2 shillings (916 g, Bassino and Ma's partner to `bassino-ma-a`), not Allen's 180. The
+  medieval rows keep 1 florin ~ 8 zeni until the GM rules: a florin was 88-200 sen by Florence's day, and Marseille
+  has no wage or basket.
 - **The "big deal" wage**: $15/hour default; the federal minimum or a median unskilled wage are the alternatives.
 
 ## Index

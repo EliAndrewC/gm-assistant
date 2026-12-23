@@ -502,6 +502,15 @@ budgets.md, and so does the GM (2026-12-23: sea trade is cheaper than caravans; 
 and theirs to revise). Calibration: the fish distance a little low, ordinary stone low (official
 works), the preserved-fish ratio, the Izu stone and incense's margin SILENT.
 
+**European money** (diagram 0456, 0457, 0466, 0468, 0508-0510, 2026-12-23; SILENTs provisional). London's building
+laborer had **36 pence a day** in the 1820s, so by the wage **a pound is 83 sen** (southern England's 32 pence, 94); the
+English rows now convert so, and the Austen sheet's 145 is retired. A London cottage-class year: the basket that matches
+Kyoto's basket A cost one man 158 1/2 shillings (53 days), a laborer's cottage GBP 3-6 a year (249-498 sen). A Florentine
+florin was **~7 laborer-days in the 1350s and 16+ before the plague** (88-200 sen): no flat rate holds, and Marseille has
+no wage or basket. Of Allen's ten other cities only Amsterdam has basket, day and coin at 1500, 1650, 1750 and 1820. A
+price index is sound only from ~1914 (Britain, the US); for Edo and Qing, use the basket. Calibration: the London day at
+145 sen a pound about right (19-22 sen), the pound itself guessed high (120-200 against 83-94), the florin a little low.
+
 ## Fees, law and dues
 
 Diagram 0403-0406, 0415, 0421-0423, 0430-0432 (2026-12-23; SILENTs provisional). **Travel**: a temple's pass rice and
