@@ -78,3 +78,8 @@
 {"rule": "a bannerman's dowry costs at least his house's betrothal gift", "row": "dowry-bannerman", "at_least": [["betrothal-gift-bannerman", 1]], "why": "30 ryo against 2 ryo 2 bu (0391, 0392)"}
 {"rule": "a great merchant's wedding costs at least a rich farmer's", "row": "wedding-great-merchant", "at_least": [["wedding-rich-farmer", 1]], "why": "334-510 ryo against ~10 (0391)"}
 {"rule": "a noted diviner costs at least a street diviner", "row": "diviner-noted", "at_least": [["diviner-street", 1]], "why": "1-2 shu against 24 mon (0428)"}
+{"rule": "a palanquin a ri costs at least an errand runner a ri", "row": "palanquin-street-ri", "at_least": [["errand-city-ri", 1]], "why": "two bearers and a load against one runner (0383, 0384)"}
+{"rule": "an express courier costs at least a fast letter in a shared bag", "row": "letter-courier-express", "at_least": [["letter-fast-bag", 1]], "why": "0385"}
+{"rule": "a fast letter costs at least an ordinary one", "row": "letter-fast-bag", "at_least": [["letter-ordinary-far", 1]], "why": "0385"}
+{"rule": "a platform crossing costs at least a crossing on a carrier's shoulders", "row": "ferry-river-platform", "at_least": [["ferry-river-carried", 1]], "why": "four or more carriers against one (0386)"}
+{"rule": "a palanquin bearer kept by the year earns at least a house's own manservant", "row": "bearer-year-mansion", "at_least": [["wage-manservant", 1]], "why": "6.5-13 ryo with rice (0384)"}

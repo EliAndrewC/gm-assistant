@@ -88,6 +88,15 @@ bought at the breeding district for a great lord **4-9 koku**, far more at a tow
 year's keep with bought grain and stabling **5-9 koku** (canon ~8; `horse-keep-year`), little with one's own pasture.
 A healthy ox **~3.6 koku** (`ox-healthy`). SILENT: farm horse, packhorse, a year's keep in Japan, years worked, an old
 horse's price (sick oxen fetched 5-18% of a healthy one). Calibration: the warhorse guess (15-50 koku) ran 2-6.5x high.
+**Carriers, letters and ferries** (diagram 0383-0386, 0409-0410, 0418-0419, 2026-12-23; its SILENTs provisional until its
+archive search runs): a city porter or day hand **6-18 sen a day** (Edo 1843, 140 mon); an errand runner **3-10 sen a
+ri**. A street palanquin **11-45 sen a ri** (Edo ~350-370 mon a ri), a long day's ride (Hakone to Edo) **2-6 bu**; a
+mansion's bearer kept by the year **4-8 koku** with rice; buying a palanquin **1.25-4 koku**. An ordinary letter between
+great cities **1-10 sen** (8-9 days in the 1700s, 15-16 by the 1860s), a fast one in a shared bag **~1 bu**, a courier
+for one letter in four to seven days **0.6-3 koku**; a letter within the city **1-12 sen**. A great unbridged river on a
+carrier's shoulders **4-11 sen**, on a platform **22-63**; a short sea passage **3-8**; city ferries 1-3 mon. A ferry
+boatman's year ~5-7 koku with food. SILENT: a private porter's year, a street palanquin's price, a boat and boatman by
+the day. Calibration: palanquin and ferry guesses ran 2-6x low; letters and porters about right.
 **Recipe**: driver's wage + the animal's keep + wear + return trip. **Rule**: >= driver's wage + horse feed.
 **No springs** (GM 2026-12-22): Rokugan's carts and carriages have no spring suspension. Use only figures from
 unsprung vehicles (Japanese and Chinese carts, ox-carts, early European wagons) for cart speed, loads, comfort and
