@@ -169,6 +169,21 @@ for one, real money if he hands out dozens.
 **Recipe** (religious goods): materials and labor, plus a donation that is customary rather than priced.
 **Rule**: the bag >= its salt, bag and paper.
 
+## Funerals and the dead
+
+Diagram 0387-0390 and 0416 (2026-12-22; its SILENTs are provisional until its archive search runs), laborer-days at
+12.5 sen. A townsman's funeral **~4 koku** (a scholar's house, Osaka 1785, item by item: mourning clothes 23%, coffin
+18%, hired men 13%, temple 11%; `funeral-townsman`); a rich merchant's with the later rites **~22 koku** (Edo 1765,
+second hand); a modest samurai house's **3-11 koku**, about a quarter of a year's income, with mourners' gifts meeting
+a fifth to three quarters (`funeral-samurai-modest`). A poor household's whole funeral SILENT; the temple's fee at the
+plainest **25-38 sen**. A coffin **~6 bu**; a temple grave plot **1.6-9.4 bu**; digging **~1-2 bu**; a wooden marker
+**5 sen**; a cut gravestone SILENT. Posthumous names: plain **40-440 sen**, a lay title **0.8-1.3 koku**, a cloister
+title **2.25-4.1 koku**, rising with the house's standing. An anniversary offering **12-225 sen** and rice, by standing;
+a village household's yearly temple dues **6-76 sen**. A mourner's gift ~200 mon (`funeral-mourner-gift`).
+**Canon**: cremation is Rokugan's funeral custom (`RokuganHistory.md`); in Japan it was regional, and the Osaka house
+buried its dead, so a Rokugani funeral swaps digging and lime for the cremator (an outcast trade, `l7r.md`).
+**Rules**: cloister title >= lay title >= plain name; a funeral >= its coffin.
+
 ## Rentals
 
 **Q7. A remote riverside warehouse, empty, off season, for a week**: **10-30 sen** (a storehouse worth 10-30 koku

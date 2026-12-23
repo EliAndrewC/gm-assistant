@@ -72,3 +72,6 @@
 {"rule": "a named smith's new blade costs at least a plain katana", "row": "sword-named-smith-new", "at_least": [["sword-katana-plain", 1]], "why": "3-11 ryo against 1 (0373)"}
 {"rule": "a hired attendant's year costs at least a house's own manservant", "row": "wage-attendant-hired-year", "at_least": [["wage-manservant", 1]], "why": "6-12 ryo with rations against a chugen's 1.6-2.9 koku (0382)"}
 {"rule": "a senior clerk living out earns at least a live-in clerk", "row": "wage-clerk-senior-live-out", "at_least": [["wage-clerk-live-in", 1]], "why": "Konoike 2,300 monme against 160-330 (0381, 0307)"}
+{"rule": "a lay title costs at least a plain posthumous name", "row": "kaimyo-lay-title", "at_least": [["kaimyo-plain", 1]], "why": "0389"}
+{"rule": "a cloister title costs at least a lay title", "row": "kaimyo-cloister-title", "at_least": [["kaimyo-lay-title", 1]], "why": "0389"}
+{"rule": "a townsman's funeral costs at least its coffin", "row": "funeral-townsman", "at_least": [["coffin-townsman", 1]], "why": "coffin 18% of the Osaka funeral (0387)"}
