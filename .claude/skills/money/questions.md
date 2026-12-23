@@ -32,6 +32,11 @@ seniority (Mitsui, 160-330 monme), a shop manager up to ~45. A scribe by the day
   often did all three); the reception roles; a merchant head clerk's own pay; tips; raises with years.
 - Besides the coin: clothes (a coat at New Year, two pieces a year); a placement house takes an eighth.
 - The `lead:` Kanazawa menial row (0.7-1 koku) is 2-4x below 0361 and is not used: the household-service rows are.
+- Narrowed by diagram's follow-up (2026-12-22): the manservant and maid wages are ATTESTED ONLY FOR a few cases each,
+  and Tsuyama's 1843 figures are a legal limit, not what a house paid. A wet-nurse in Kyoto or Osaka ~2,400-2,600 sen a
+  year with clothes (`wage-wet-nurse-year`); the shogun's own women from 4 koku, a ration and 2 ryo up to 12 koku, four
+  rations and 40 ryo (`wage-palace-lady-year`), a palace scale. A banto's pay stays SILENT (the 6-9 ryo was a third
+  clerk's; Mitsui's managers 1,800-3,240 monme are the nearest).
 **Living in and out, brokers** (diagram 0380-0382, 0407-0408, 2026-12-22): the share living in is SILENT; servants
 were ~10% of a castle town's townsmen about 1700 and 17.6% of Osaka's (1689), registers counting live-in servants only.
 Living out was for senior clerks: Konoike's married senior clerk **~33 koku a year** (1732), an Edo pawnbroker's third
