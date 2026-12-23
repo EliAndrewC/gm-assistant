@@ -386,6 +386,18 @@ is about a quarter of its price (a Beijing sickle 0.07 tael, ~10 sen, against 0.
 0306), and in the itinerant smith's trade the farmer brought the charcoal. Because calibration showed tools guesses
 running 1.68x high (n=4, typical miss 1.89x): the sickle had been priced like a knife, 15-35 sen against ~10.
 
+## Furnishings and footwear
+
+(diagram 0517, 0518, 0522, 0523, 2026-12-23; SILENTs provisional; Edo's bands span its two wages.) A **new plain
+tatami** 29-104 sen (Edo 6.5-7.5 monme), a fine one 90-278; a facing alone 7-47, and a re-covering paid near Edo in 1856
+about a laborer's day; how often a townsman re-covered is SILENT (a Kyoto priest's house every 5-7 1/2 years). **One
+cotton futon** 100-250 sen; a set's shop price is SILENT; bedding hired 1-5 sen a night. A new shoji 27-113; re-papering
+one ~1 monme. **A tansu** 383-861 sen (Sakai 1842, the only price), a long chest 102-191. **Umbrellas**: common 9-40,
+snake's eye 28-121, the cheapest 5-15. **Straw sandals 1-2 sen a pair, lasting a day to a day and a half on the road**
+(under 2 sen a day of travel); straw slippers 1-3; paulownia clogs 7-52, chestnut 2-5. Calibration: mats, sandals and
+umbrellas between the two wages (about right); re-covering a little low; the futon set SILENT, one futon alone near
+the guess for a set.
+
 ## Pottery
 
 **Q. What does a teapot cost?** (GM 2026-11-24, after an omen about a teapot breaking at the Ubame kiln works.)

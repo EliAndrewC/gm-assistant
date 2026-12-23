@@ -110,3 +110,7 @@
 {"rule": "tiles after a great fire cost at least tiles in quiet times", "row": "roof-tile-thousand-edo-after-fire", "at_least": [["roof-tile-thousand-edo", 1]], "why": "0470"}
 {"rule": "a great pine beam costs at least a cedar post", "row": "timber-pine-beam-great", "at_least": [["timber-cedar-post-edo", 1]], "why": "0472"}
 {"rule": "a cedar post in Edo costs at least one near the forest", "row": "timber-cedar-post-edo", "at_least": [["timber-cedar-post-forest", 1]], "why": "0472, 0512: freight and a dealer's cut"}
+{"rule": "a fine tatami costs at least a plain one", "row": "tatami-new-fine", "at_least": [["tatami-new-plain", 1]], "why": "0517"}
+{"rule": "a snake's eye umbrella costs at least the cheapest", "row": "umbrella-snake-eye", "at_least": [["umbrella-daikoku", 1]], "why": "0522"}
+{"rule": "a tansu costs at least a long chest", "row": "tansu-chest", "at_least": [["nagamochi-chest", 1]], "why": "0522"}
+{"rule": "a new plain tatami costs at least its facing", "row": "tatami-new-plain", "at_least": [["tatami-facing", 1]], "why": "0517"}

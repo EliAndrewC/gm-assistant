@@ -104,8 +104,9 @@ SHEETS = (
     ),
     Sheet(
         'pottery',
-        'Pottery',
-        'What a household buys from the kiln and breaks, from a plain local teapot to a fine one.',
+        'Household goods and pottery',
+        'Mats, bedding, a chest and an umbrella, and what a household buys from the kiln and'
+        ' breaks, from a plain local teapot to a fine one.',
         ('household', 'pottery'),
     ),
     Sheet('offerings', 'Offerings', 'Small things given at a shrine.', ('religious', 'offering')),
