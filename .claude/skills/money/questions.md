@@ -458,6 +458,22 @@ Adjusted 2026-12-13, because calibration showed food guesses for tea and sugar 2
 20-60 sen a kg against 9-28; E0223 brown sugar 15-40 against 2-4) and raw silk about 2x low (E0225, 300-700 against
 850-990): price a processed cash crop at the producer from research, not as "a few times rice".
 
+## Fees, law and dues
+
+Diagram 0403-0406, 0415, 0421-0423, 0430-0432 (2026-12-23; SILENTs provisional). **Travel**: a temple's pass rice and
+~100 mon (5-13 sen); a headman's or domain's pass SILENT; barrier payments and bridge tolls small change (a bridge 0-1 sen
+a person), a gift to Hakone's searcher 8-362. The setting's no-road-tolls rule is a knowing choice. **Law**: a village's
+petition or a magistrate's hearing **275-1,100 sen**; a long examination in Edo **65,000-196,000** (241 ryo; one great case
+1,500 ryo); each side paid its own, a village by assessed yield; claims under 1 bu not heard at Edo (from 1822); scribes',
+suit inns' and officials' fees SILENT (China's are priced: `lawsuit-fees-qing`). **Shares and dues**: an Edo bathhouse
+share **42,500-584,000** (50-700 ryo), a barbers' round 10,900-32,500, a rice-pounder, brewer or stipend broker 23,750-437,500;
+shares were rented at ~7% a year. Yearly dues a share **8-11,500 sen**, most Osaka trades under 70 monme; an Edo smith or
+cooper ~21-25 sen (the canon leaves small artisans unlicensed: Edo's paid a small due). **Fines**: minor **162-1,000 sen**
+(3 or 5 kanmon), heavy 525-1,990 (10 kanmon). **Service in coin**: a man-day **7-31 sen**. A town lot's ward levies
+**325-3,100 sen a year**, 8-22% of its rents; a province levy 190-5,600 sen per 100 koku. Calibration: the pass, fine, man-day
+and dues guesses were right; the share right at the low end; the suit at the capital ran 2-13x low. **Rules**: heavy fine
+>= minor; an Edo examination >= a petition; a bathhouse share >= a barbers' round.
+
 ## Boats and river trade
 
 Diagram 0395-0402 (2026-12-23; its SILENTs provisional until its archive search runs). Day counts are diagram's, mostly
