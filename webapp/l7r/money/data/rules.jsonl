@@ -93,3 +93,5 @@
 {"rule": "a one-scull boat costs at least its scull", "row": "boat-skiff-one-scull", "at_least": [["scull-small-boat", 1]], "why": "0399, 0401"}
 {"rule": "the fare upriver is at least the fare down", "row": "fare-river-up", "at_least": [["fare-river-down", 1]], "why": "0396: about twice"}
 {"rule": "a shipwright earns at least a laborer", "row": "wage-shipwright-day", "at_least": [["wage-unskilled-day", 1]], "why": "0402: 1.65-2.6x"}
+{"rule": "a fishing boat's year takes in at least one fisherman's year", "row": "fishing-boat-year", "at_least": [["fisherman-year-village", 1]], "why": "0437: a boat worked by several men"}
+{"rule": "a fisherman's year is at least a laborer's year less a third", "row": "fisherman-year-village", "at_least": [["wage-unskilled-year", 0.66]], "why": "0437: 170-290 Kyoto days"}

@@ -476,6 +476,18 @@ times its fishery price in the towns. European and American whaling (0429) is co
 Calibration: the seine outfit guess ran 3-10x low; sardines 3-10x low; sea bream about right.
 **Rules**: fertilizer where used >= where made; a net's outfit >= its hemp.
 
+**A fisherman's living** (diagram 0437-0440, 2026-12-23; one Choshu survey of 1841 for most of it, SILENTs
+provisional): a shore fisherman's year **2,100-3,600 sen** (170-290 Kyoto days), and in two of three villages the boat
+still to pay for; a fishing house had **0.7-0.9 of a farm house**; a boat's year of takings **8,900-14,750**, boat and
+tackle ~330-460 days a boat a year; a new island boat **4,250-8,400**, one in eight rebuilt a year. Men went away for half
+a year to salt beaches, breweries and whalers (1,000-4,750). Seasons filled most of the year where several fish were
+taken (Ijika), but some places had a dead season (Koshika's autumn); days at sea a year, losses at sea and any one
+woman's earnings are SILENT. Of 599 fishing houses on five north-coast shores 18% also farmed (all in two places, none in
+three). Women: divers (80 beside 74 fishermen at Ijika, 1681), abalone 8-21 sen by size where landed, a diver's due 30
+monme a head; home weaving ~5-16 sen a day by arithmetic. Debts to buyers ran on for a century in Shima. Calibration: the
+share fisherman's year was right; the fishing-against-farm ratio and the share who also farmed ran high.
+**Rules**: a boat's year >= a fisherman's; a fisherman's year >= two thirds of a laborer's.
+
 ## Household work (time, not money)
 
 **Q15. How much unpaid work a household did, by task** (GM 2026-10-26; estimates E0194-E0218 in hours, days, percent
