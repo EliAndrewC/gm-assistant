@@ -49,7 +49,21 @@ Edo table, **41-53 sen** plus meal money (`wage-carpenter-edo-day`), against 027
 A writing-school teacher with ~50 pupils **2.5-3.75 koku a year** (`wage-terakoya-teacher`); a pupil's fees and gifts
 **1.5-5.6 bu a year** (`terakoya-fee-year`). SILENT, so still estimated: a groom or cartwright for hire, a household
 tutor, an embroiderer, a fletcher's day (domain arrow-makers had three man rations, ~5.4 koku of rice).
-**Rules**: skilled >= unskilled. Every craft good's price >= its labor share.
+**Incomes by trade** (diagram 0424-0427, 0445, 2026-12-23; SILENTs provisional until its archive search runs): an
+Edo vegetable peddler kept **400-580 mon a day** (17-24 sen by the building laborer, 50-73 by the merchant house's;
+`peddler-day-kept`); his year, a small shop's year and Edo's peddler licence fee are SILENT. Fishing: a village net
+hand's shares **480-875 sen a year** as a side income (`fishing-net-hand-share-year`), a hired herring hand **~4,100 sen**
+for six months with food; a household living by fishing alone SILENT. Sailors: a coaster's hand **~1-2 koku a year**,
+food aboard, captain ~3.6 (`wage-sailor-coaster-year`), the crew's cargo cut often worth more than the wage. Mines: a
+hewer **19-41 sen a day** (Sado's ~6), a pit helper **7-18**, a hewer's year **3.1-6.5 koku** (`wage-miner-hewer-year`), a
+coal miner 10-24. A woodcutter **12-24 sen a day** with food; a sawyer about a carpenter. An ironworks' charcoal burner
+~11 koku a year in pay and rice (likely a household's keep); a free burner SILENT. Women: silk reeling **7-10 sen a day**
+for the house; a hired farm day 29-100% of a man's (Osaka 60-67%); cotton spinning and weaving for pay SILENT in Japan
+(Qing estimates 2-7 sen, comparative). The canon puts miners and charcoal burners among the hinin laborers and gives no
+wage for any of these trades. Calibration: the peddler's day ran low up to 4x by the merchant reading; the miner's year
+was about right, a little low at the top.
+**Rules**: skilled >= unskilled. Every craft good's price >= its labor share. A hewer >= a pit helper; a hewer's year
+>= a laborer's year.
 
 ## Lodging
 
