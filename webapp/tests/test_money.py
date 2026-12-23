@@ -321,6 +321,26 @@ def test_cli_check_fails_on_a_broken_rule(monkeypatch: pytest.MonkeyPatch) -> No
         main(['check'])
 
 
+def test_cli_check_fails_on_a_finding_the_loader_refuses(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """2026-12-22: a hand-written finding of 0.3 sen passed `check` and broke the next `finding`."""
+    from l7r.money import calibration as cal
+
+    rec = json.loads(cal.FINDINGS.read_text().splitlines()[0])
+    rec['low'] = 0.3
+    bad = tmp_path / 'findings.jsonl'
+    bad.write_text(json.dumps(rec) + '\n')
+    monkeypatch.setattr(cal, 'FINDINGS', bad)
+    refused = r'findings\.jsonl line 1: .*whole sen.*\n.*l7r\.money estimate\|finding'
+    with pytest.raises(SystemExit, match=refused):
+        main(['check'])
+
+
+def test_cli_check_reports_the_calibration_files(capsys: pytest.CaptureFixture[str]) -> None:
+    assert 'findings load' in run(capsys, 'check')
+
+
 def test_cli_marks_source_and_synthesis_rows(capsys: pytest.CaptureFixture[str]) -> None:
     out = run(capsys, 'price', 'valet', 'kanazawa')
     assert 'source row: synthesize before answering' in out

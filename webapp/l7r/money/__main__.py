@@ -302,12 +302,29 @@ def _check(args: argparse.Namespace, basis: _Basis) -> None:
         raise SystemExit('broken consistency rules:\n  ' + '\n  '.join(broken))
     if bad := bk.problems(basis.model):
         raise SystemExit('baskets, snapshots and eras:\n  ' + '\n  '.join(bad))
+    # The calibration files are checked too (GM 2026-12-22): a hand-written finding of 0.3 sen
+    # passed `check`, was pushed, and broke the next `finding` call, because only the loaders below
+    # (run by `finding`, `link` and `calibration`) refused it. Same loaders, so the same rules.
+    try:
+        estimates = cal.load_estimates()
+        cal.load_links(estimates)
+        findings = cal.load_findings(estimates)
+        cal.load_withdrawn(estimates)
+    except (ValueError, KeyError) as e:
+        raise SystemExit(
+            f'estimates, findings, links and withdrawals:\n  {e}\n'
+            '  Fix: write these files with `python3 -m l7r.money estimate|finding|link|withdraw`, '
+            'which validate each record; a hand edit must still load. Amounts in sen are whole '
+            'numbers: round a fraction of a sen to the nearest whole sen and give the exact figure '
+            'in the notes.'
+        ) from e
     leads = sum(not r.verified for r in rows)
     _say(
         f'ledger ok: {len(rows)} rows, {len(rules)} consistency rules hold, '
         f'{leads} rows still resting on leads or derivations; {len(swings)} swing notes; '
         f'{len(basis.model.baskets)} baskets, {len(basis.model.snapshots)} snapshots and '
-        f'{len(basis.model.eras)} eras ok'
+        f'{len(basis.model.eras)} eras ok; '
+        f'{len(estimates)} estimates and {len(findings)} findings load'
     )
 
 

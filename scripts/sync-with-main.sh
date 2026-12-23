@@ -79,6 +79,14 @@ push_cmd() {
   # pushes included. Selftest first: a checker that cannot prove it still bites is worse than none.
   python3 "$ROOT/scripts/check-duplicate-defs.py" --selftest >/dev/null || die "check-duplicate-defs selftest failed - the guard itself is broken; fix scripts/check-duplicate-defs.py before pushing"
   python3 "$ROOT/scripts/check-duplicate-defs.py" "$ROOT" || die "duplicate top-level definitions (above) - a later def silently shadows the earlier; fix before pushing"
+  # MONEY DATA GUARD (GM 2026-12-22): a push that touches webapp/l7r/money/ runs `l7r.money check`
+  # first, one small process. A hand-written finding of 0.3 sen was pushed and broke the next
+  # `finding` call, because nothing between the edit and GitHub loaded the file. MONEY_CHECK_CMD is
+  # the test seam (scripts/test-turn-end-hooks.sh).
+  if git rev-parse -q --verify origin/main >/dev/null && ! git diff --quiet origin/main...HEAD -- webapp/l7r/money/; then
+    ( cd "$ROOT/webapp" && eval "${MONEY_CHECK_CMD:-python3 -m l7r.money check}" ) >&2 \
+      || die "push refused: this push changes webapp/l7r/money/ and \`python3 -m l7r.money check\` (run from webapp/) fails (above) - fix the record it names, commit, and push again"
+  fi
   # GREEN-GATE GUARD (constitution Principle XIII, GM 2026-08-17): the push does not run to
   # completion on Python no green gate has seen. Python-only and per-area, so a docs-only push skips it.
   if [ -n "${GATE_STAMP_OK:-}" ]; then

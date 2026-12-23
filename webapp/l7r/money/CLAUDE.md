@@ -40,6 +40,8 @@ toolkit's Money section is `/money` (landing), `/money/koku` (the playground) an
 ```
 ( cd webapp && python3 -m pytest -n auto tests/test_money.py tests/test_money_carry.py tests/test_money_basket.py tests/test_money_calibration.py tests/test_money_routes.py tests/test_money_js.py )
 ( cd webapp && python3 -m l7r.money check && python3 -m l7r.money calibration && python3 -m l7r.money estimates --open )
+
+`check` also loads the estimate log, findings, links and withdrawals with the same validators the commands use (amounts in sen are whole numbers), and `scripts/sync-with-main.sh` runs it before any push that touches `webapp/l7r/money/`: a hand-written finding of 0.3 sen once passed `check`, was pushed, and broke the next `finding` (2026-12-22).
 ```
 
 `test_2017_snapshot_reproduces_the_spreadsheet` pins the 2017 basket to the shared sheet ($797.22 = 144.32 zeni ->

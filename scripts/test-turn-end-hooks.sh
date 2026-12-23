@@ -90,6 +90,16 @@ echo laptop2 > "$LAPTOP/i"; git -C "$LAPTOP" add i; git -C "$LAPTOP" commit -qm 
 sync "$REPO" sync-in;                                        check "sync-in pulls GitHub's main" 0 "$RC"
 [ -f "$REPO/i" ]; check "sync-in brought the laptop's commit" 0 $?
 
+# a push touching the money data runs `l7r.money check` first (MONEY_CHECK_CMD is the seam)
+mkdir -p "$REPO/webapp/l7r/money/data"; echo '{}' > "$REPO/webapp/l7r/money/data/findings.jsonl"
+git -C "$REPO" add webapp/l7r/money; git -C "$REPO" commit -qm money
+MONEY_CHECK_CMD="echo 'findings.jsonl line 1: whole sen' >&2; false" sync "$REPO" done
+                                                             check "a money-data push whose check fails is refused" 1 "$RC"
+expect_out "the refusal names the check and the record" "*findings.jsonl line 1*l7r.money check*"
+MONEY_CHECK_CMD=true sync "$REPO" done;                      check "a money-data push whose check passes goes out" 0 "$RC"
+echo m4 > "$REPO/f"; git -C "$REPO" commit -qam m4
+MONEY_CHECK_CMD=false sync "$REPO" done;                     check "a push not touching the money data skips the check" 0 "$RC"
+
 # no token for a github.com origin -> exit 4, naming the fix, before any network call
 git -C "$REPO" remote set-url origin https://github.com/example/never-contacted
 sync "$REPO" done;                                           check "a github.com origin with no push_pat -> exit 4" 4 "$RC"
