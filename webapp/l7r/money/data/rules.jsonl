@@ -75,3 +75,6 @@
 {"rule": "a lay title costs at least a plain posthumous name", "row": "kaimyo-lay-title", "at_least": [["kaimyo-plain", 1]], "why": "0389"}
 {"rule": "a cloister title costs at least a lay title", "row": "kaimyo-cloister-title", "at_least": [["kaimyo-lay-title", 1]], "why": "0389"}
 {"rule": "a townsman's funeral costs at least its coffin", "row": "funeral-townsman", "at_least": [["coffin-townsman", 1]], "why": "coffin 18% of the Osaka funeral (0387)"}
+{"rule": "a bannerman's dowry costs at least his house's betrothal gift", "row": "dowry-bannerman", "at_least": [["betrothal-gift-bannerman", 1]], "why": "30 ryo against 2 ryo 2 bu (0391, 0392)"}
+{"rule": "a great merchant's wedding costs at least a rich farmer's", "row": "wedding-great-merchant", "at_least": [["wedding-rich-farmer", 1]], "why": "334-510 ryo against ~10 (0391)"}
+{"rule": "a noted diviner costs at least a street diviner", "row": "diviner-noted", "at_least": [["diviner-street", 1]], "why": "1-2 shu against 24 mon (0428)"}

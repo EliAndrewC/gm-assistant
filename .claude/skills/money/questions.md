@@ -184,6 +184,20 @@ a village household's yearly temple dues **6-76 sen**. A mourner's gift ~200 mon
 buried its dead, so a Rokugani funeral swaps digging and lime for the cremator (an outcast trade, `l7r.md`).
 **Rules**: cloister title >= lay title >= plain name; a funeral >= its coffin.
 
+## Weddings, rites and prayers
+
+Diagram 0391-0394, 0417 and 0428 (2026-12-23; its SILENTs are provisional until its archive search runs), laborer-days
+at 12.5 sen. A rich farmer's wedding **3.4-8.9 koku** (Kofu 1829, ~10 ryo); a great merchant house's **87-325 koku**
+(clothes half of it); a poor commoner's or a domain samurai's whole wedding SILENT, and no fee to marry anywhere. A
+go-between **1.6 bu to 5.75 koku**; a commoner's betrothal gift **1.4-4.1 bu** by custom (~2 bu, rich or poor); a
+bannerman's **0.65-2 koku**. A bannerman's daughter's dowry **7.9-25 koku** (30 ryo usual); commoners rarely gave money
+with a bride (held a disgrace), but an upper farmer's bride-clothes took **7.5-13 koku**, 12-16% of the farm's cash
+income. Qing bride-price **1.5-2.75 koku** (comparative; the Moto pay dowry for a wife). A household prayer **3-9 sen**;
+a great rain prayer for ten villages **~5.9 koku**; a shrine talisman **~1 sen**, the offering to a talisman-bearer at
+the door **3-25 sen**; a street diviner **1-3 sen**, a noted one **16-100**; a fox-spirit swindler took ~12 sen a
+client. A lord's child's first shrine visit ~50 sen. The midwife's fee is diagram#38's.
+**Rules**: dowry >= betrothal gift; great merchant's wedding >= rich farmer's; noted diviner >= street diviner.
+
 ## Rentals
 
 **Q7. A remote riverside warehouse, empty, off season, for a week**: **10-30 sen** (a storehouse worth 10-30 koku
