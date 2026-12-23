@@ -131,9 +131,14 @@ cross-check on a derivation that rests on Japanese or Chinese evidence; never as
   gets the same rigor as Asian): era files (basket, day, coin) for London 1820s and Florence 1340s/1350s, converting
   like `era --era kyoto-1745`; an era not named in `era-weights.json` weighs 1 in Rokugan's prices, so a European era
   needs weight 0 or it moves every Rokugani price - the GM's call, and the gate must run. The London basket to set
-  beside Kyoto is the 158 1/2 shillings (916 g, Bassino and Ma's partner to `bassino-ma-a`), not Allen's 180. The
-  medieval rows keep 1 florin ~ 8 zeni until the GM rules: a florin was 88-200 sen by Florence's day, and Marseille
-  has no wage or basket.
+  beside Kyoto is the 158 1/2 shillings (916 g, Bassino and Ma's partner to `bassino-ma-a`), not Allen's 180.  The
+  medieval rows convert at 88-200 sen a florin (Florence's day across the 1348 plague; Marseille has no wage or basket).
+  Era weight: 0.25 recommended (the GM left it to the skill, 2026-12-23: "low, not zero"); a London era has no rice
+  price, so at any weight it moves no Rokugani price until one is found.
+- **How such questions are decided**: a fact the research can settle is settled by it (a conversion follows the
+  evidence, and a span the evidence leaves open becomes a band); two supportable answers become a knob with a stated
+  default; only what is the setting's to choose (how much Europe resembles Rokugan, a canon rate) goes to the GM, with
+  a recommendation.
 - **The "big deal" wage**: $15/hour default; the federal minimum or a median unskilled wage are the alternatives.
 
 ## Index
