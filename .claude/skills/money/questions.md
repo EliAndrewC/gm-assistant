@@ -430,6 +430,19 @@ Adjusted 2026-12-13, because calibration showed food guesses for tea and sugar 2
 20-60 sen a kg against 9-28; E0223 brown sugar 15-40 against 2-4) and raw silk about 2x low (E0225, 300-700 against
 850-990): price a processed cash crop at the producer from research, not as "a few times rice".
 
+## Fish and fisheries
+
+Diagram 0411-0414, 0420 and 0429 (2026-12-23; its SILENTs provisional until its archive search runs), ryo at ~50
+laborer-days. A new great seine net's season outfit **525-612 koku** (net, three boats, ~45 hands' wages and food,
+1790s); a seine house's gross takings **470-1,060 koku a season**, the owner's profit SILENT. A whaling group's season
+**~3,000 koku** (Ojika 1856: wages 28%, rice 23%, hemp 15%), one season in two at a loss; a whale **68-172 koku**;
+whale oil **25-34 sen a sho**. Dried sardine fertilizer **37-125 sen a bale** where made, **190-275** at the farm;
+herring lees ~7 bu a koku in Ezo (1821), doubling by 1849. In towns: a dozen sardines ~10 sen, a sea bream **22-70 sen**
+(stormy Edo 160-375), a salted salmon **28-42**, an abalone ~12, a dried bonito **12-40**. Salted salmon ran two to three
+times its fishery price in the towns. European and American whaling (0429) is comparative only and not converted.
+Calibration: the seine outfit guess ran 3-10x low; sardines 3-10x low; sea bream about right.
+**Rules**: fertilizer where used >= where made; a net's outfit >= its hemp.
+
 ## Household work (time, not money)
 
 **Q15. How much unpaid work a household did, by task** (GM 2026-10-26; estimates E0194-E0218 in hours, days, percent

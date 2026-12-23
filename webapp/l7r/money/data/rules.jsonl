@@ -83,3 +83,5 @@
 {"rule": "a fast letter costs at least an ordinary one", "row": "letter-fast-bag", "at_least": [["letter-ordinary-far", 1]], "why": "0385"}
 {"rule": "a platform crossing costs at least a crossing on a carrier's shoulders", "row": "ferry-river-platform", "at_least": [["ferry-river-carried", 1]], "why": "four or more carriers against one (0386)"}
 {"rule": "a palanquin bearer kept by the year earns at least a house's own manservant", "row": "bearer-year-mansion", "at_least": [["wage-manservant", 1]], "why": "6.5-13 ryo with rice (0384)"}
+{"rule": "dried sardines cost at least as much where used as where made", "row": "sardines-dried-used", "at_least": [["sardines-dried-made", 1]], "why": "carriage, dealer and boat on top (0413)"}
+{"rule": "a great net's outfit costs at least its hemp", "row": "seine-outfit-new", "at_least": [["seine-hemp-net", 1]], "why": "0411"}
