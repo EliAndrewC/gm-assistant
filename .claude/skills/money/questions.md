@@ -327,6 +327,20 @@ but the swept path (a 1704 road-sweeping crew, 7 laborer-days, inside 39-160 sen
 woodcarver earned 3.6 monme a day, 1.4-2.4x a carpenter (row `wage-carver-day`, 45-80 sen). The Qing porter rates
 (0278) bracket the trail's 10 porter-days a load, so porterage stands.
 
+**Repairs and upkeep** (diagram 0441-0444, 0451, 0460, 2026-12-23; SILENTs provisional). Nearly every bill is an
+official building, shrine or temple; a lord's town estate, a retainer's or a family's own house is SILENT, so price
+estate work from these neighbors. Helper days come from each bill's own laborer, ~3x Mitsui's wage. Carpentry: the 1751
+standard's **20 carpenter-days a tsubo** (6 more for the roof), a repair **28-35%** of building new (`repair-carpentry-tsubo`,
+442-884 sen a tsubo in labor); a small gate's roof ~2,300 sen, a boathouse's general repair 12,000-14,600, a temple hall
+after an earthquake ~24,000. Gardens: a tree gardener **25-44 sen a day**; a front garden remade with stones ~18,000; a great
+garden's weeding ~7,000 a year; a great pond re-dug **18,000-21,000** (relining SILENT). Walls: a 2-ken granary wall rebuilt
+**~450 sen a ken** (a courtyard wall SILENT, presumably less); plaster 15-58 sen a tsubo; a plasterer **17-19 sen** a day,
+a third over a helper; tile roof relaid 83-125 sen a tsubo; thatch, bark or shingle by area SILENT. Upkeep: a tatami
+re-covered **14-89 sen**, a shoji re-papered 4-12; an Edo rental lot spent ~13 ryo a year, a tenth of its income; shops
+~2% of expenses; upkeep as a share of a building's value SILENT. The carpenter's coin day rose from ~3 monme (1657-1729)
+to 4.2 (1790s) and 17.5 (1867), mostly debasement. Calibration: estate repair guesses ran low, the wall and pond far
+low for large official work; the gardener ran low. **Rules**: gardener and plasterer >= laborer.
+
 ## Tools
 
 **Q13. A set of chef's knives given to a peasant cook out of respect for the craft** (GM 2026-10-19). An ordinary

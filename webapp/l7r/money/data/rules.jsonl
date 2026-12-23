@@ -96,3 +96,6 @@
 {"rule": "a fishing boat's year takes in at least one fisherman's year", "row": "fishing-boat-year", "at_least": [["fisherman-year-village", 1]], "why": "0437: a boat worked by several men"}
 {"rule": "a fisherman's year is at least a laborer's year less a third", "row": "fisherman-year-village", "at_least": [["wage-unskilled-year", 0.66]], "why": "0437: 170-290 Kyoto days"}
 {"rule": "a London chair costs at least a porter's parcel the same mile", "row": "london-sedan-chair-mile", "at_least": [["london-porter-parcel-mile", 1]], "why": "0453: 12d against 6d"}
+{"rule": "a tree gardener earns at least a laborer", "row": "wage-gardener-day", "at_least": [["wage-unskilled-day", 1]], "why": "0442: 2-3.5 Kyoto laborer days"}
+{"rule": "a plasterer earns at least a laborer", "row": "wage-plasterer-day", "at_least": [["wage-unskilled-day", 1]], "why": "0443: a third more than the helper"}
+{"rule": "a boathouse's general repair costs at least a small gate's roof", "row": "repair-boathouse-general", "at_least": [["repair-small-gate-roof", 1]], "why": "0441"}
