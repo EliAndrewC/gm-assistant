@@ -46,6 +46,26 @@ pound-to-koku rate is the weak link (see the GM questions in `SKILL.md`).
 **Carriages are sprung here, not in Rokugan** (GM 2026-12-22): the book's coachmen, carriage horses and equipage
 belong to steel-sprung coaches. Keep them comparative; never carry a coach's speed, fare or comfort into the setting.
 
+**Checked by diagram#49** (2026-12-23; 0453 fares, 0454 pay beyond the wage, 0455 law, 0461 quantities, 0462 estate,
+0463 and 0465 the still-room). All comparative, unconverted by diagram until diagram#48's London laborer (0456) lands;
+"the book does not say" is final for the book and provisional for England.
+- **London rates laid down**: a sedan chair or hackney coach ~12d a mile (coach 24-33d an hour), a porter's parcel to 56 lb
+  6d a mile, a Thames sculler 3d-1s 3d from London Bridge (a whole boat 5.5-7.5 seats), a single letter 4d-12d by distance,
+  the two-penny post. Ledger rows `london-*`, `thames-sculler-fare`, `english-letter-single`.
+- **Beyond the wage**: a servant's food on a large establishment ~10s a week (the authors' guess, more than any maid's
+  wage on the book's real list); board wages 10s/12s; housing, fuel and vegetables for upper outdoor men, unpriced;
+  liveries, butler's and lady's maid's perquisites in kind; the dairy maid's poultry and butter rates; vails, the cook's
+  poundage and kickbacks only in Swift's satire. Stable helpers living out 16s-21s a week against a groom's GBP 22-25.
+- **The law**: a hiring with no term ran a year with three months' notice (London commonly a month); 40s for breaking it;
+  wages kept through sickness; ten tabled offenses. How often enforced: SILENT.
+- **Quantities**: a horse 14 lb of hay a day and three quarterns of oats (the quartern's size SILENT); a cow on good
+  pasture 3 gallons a day to Michaelmas, then 1, 1 lb of butter from 3 gallons, 1-1.5 acres; beef loses a quarter boiled,
+  a third roasted; the wash ran Monday to Friday; an 18-gallon cask of fruit wine took 8-10 gallons of fruit and 10-30 lb
+  of sugar; 86 wines and 24 preserves tabled, none priced.
+- **The estate**: the steward's journal is a form, not real sums; the wage bill on the one real list is 3.6-4.5% of a
+  GBP 16,000-18,000 income (food, liveries and housing left out); apprenticeship seven years with full keep, premium and
+  wage SILENT.
+
 **A second reading** (2026-12-22) found ~500 more leads - London fares and tariffs, perquisites and pay in kind,
 household quantities, an estate's accounts, the law of service: `complete-servant-leads.md`, being checked as
 diagram#49.

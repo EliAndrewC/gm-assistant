@@ -95,3 +95,4 @@
 {"rule": "a shipwright earns at least a laborer", "row": "wage-shipwright-day", "at_least": [["wage-unskilled-day", 1]], "why": "0402: 1.65-2.6x"}
 {"rule": "a fishing boat's year takes in at least one fisherman's year", "row": "fishing-boat-year", "at_least": [["fisherman-year-village", 1]], "why": "0437: a boat worked by several men"}
 {"rule": "a fisherman's year is at least a laborer's year less a third", "row": "fisherman-year-village", "at_least": [["wage-unskilled-year", 0.66]], "why": "0437: 170-290 Kyoto days"}
+{"rule": "a London chair costs at least a porter's parcel the same mile", "row": "london-sedan-chair-mile", "at_least": [["london-porter-parcel-mile", 1]], "why": "0453: 12d against 6d"}

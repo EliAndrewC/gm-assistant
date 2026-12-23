@@ -9,6 +9,11 @@ Gutenberg plain text (#69487); quotes had em-dashes and British spellings altere
 quotes the book itself when it checks them. Everything here is comparative (`sources.md`): English, 1825, and the
 pound still converts at the flat 145 sen until diagram#48 gives England an era.
 
+**Checked** (diagram#49, 2026-12-23, pages 0453-0455, 0461-0463, 0465): the book bears out the leads except five, each
+marked "Checked, diagram#49" where it stands (a horse's oats, the grain prices, how long meat keeps, the saddler's and
+smith's bills, the ticket fines). The checked figures are summarized in `sources.md`. Swift's satire, reprinted in the
+book, shows a practice was known, not how common it was or what it paid.
+
 Parts: A (lines 186-2899: management, budgets, the housekeeper, marketing), B (2900-8521: confectionery, wines,
 distilling - no money figures, bills of materials only), C (8522-14287: cook, maids, nurses, laundry, dairy), D
 (14288-18458: land steward, butler, valet, coachmen, groom, gardener, apprentices), E (18459-: appendix - fares,
@@ -541,6 +546,7 @@ Quotations are verbatim except two words put in American spelling, shown in [bra
 6. **The weekly wash, and who washes for whom** (book 12482-12489): the laundry maid gets the foul linen on Monday and returns it on Friday night or Saturday. Junior maids wash their own clothes. "All the men servants find their own washing", except the footmen's aprons and jackets. Washing was a cost that lay with the servant, not the house.
 7. **Fuel was dear and was managed** (book 12389, 9647-9659, 8790): "the very expensive article of coals". Ashes were sifted and the cinders reused under the brewing and washing boilers and in the ironing stove. A tin-lined meat screen "saves coals", and the book says time, not a fierce fire, does the cooking.
 8. **How long meat keeps, and what it costs in time** (book 8631, 8641, 9375-9380, 9426, 9437, 8875): salted pieces are fit to dress in 3 - 4 days. A round of beef or a leg of pork stays 8 - 10 days in pickle. Venison treated with vinegar keeps a fortnight; poultry hangs at least 4 days; parboiling buys "a day or two" more. "Much loss is sustained by the spoiling of meat in warm weather."
+   **Checked, diagram#49:** 0461: these are days in the pickle (beef 3-10, a large leg of pork 8-10, hams 3 then a fortnight in brine); how long salted meat then kept is not said.
 9. **Perquisites beyond cash, by post**: the lady's maid's wage comes "with tea and washing" (book 10224). The young ladies' maid gets less salary, and her mistress's left-off clothes as a perquisite "reckoned at the same rate" (book 11026-11031). The head nurse has "Perquisites at christenings" (book 11273). A long-serving governess may get "some provision for life" (book 11797).
 10. **Soap savings in figures** (book 12492-12500, 10818): 2 oz of pearl-ash to 1½ lb of soap is "a considerable saving". "The use of soft soap, saves nearly half". Hard soap is about ½ oil, ⅓ water and the rest soda. A lye of furze-blossom ash washes "with half the soap". These give inputs and substitutes for a laundry-cost model.
 
@@ -675,8 +681,10 @@ House-style hook: the book's em-dashes are shown as " - " inside quotes, and quo
 ### Top 10 most valuable
 
 1. **A horse's daily ration** (22900, 22904): 14 lb hay a day (100 lb a week) plus three feeds of a quartern of oats and a few beans. That is about 7.5 lb of oats a day, roughly 68 bushels a year (derived). This is the base rate for any stable or cavalry cost.
+   **Checked, diagram#49:** 0461: not in the book. It gives "a quartern of oats and a few beans" three times a day and never says how large the quartern was; 68 bushels a year if a quarter peck, 34 if a quart. Do not use 7.5 lb.
 2. **Idle cash lent at 5%; the return "sufficient to pay the wages of all the servants"** (14456, 14463): this puts a great household's whole wage bill at about 3-4% of its income.
 3. **A steward's journal with real sums** (14498-14518): a half-year's farm rent of GBP 25, a year's rent of GBP 75, a heriot (death duty) commuted for GBP 30, and a saddler's and a smith's half-yearly bills of GBP 22 5s and GBP 29 6s.
+   **Checked, diagram#49:** 0462: the journal is a form to copy, and nothing says its sums were real. The bills say only "to Xmas" (no half year), and "W. R. Smith" may be a surname, not a smith.
 4. **The butler's perquisites** (14744-14747): cast-off clothes, candle ends, used playing cards, tradesmen's "compliments" (kickbacks) and Christmas boxes, and wine for his own use. He pays for his own clothes and washing.
 5. **Livery as part of pay** (16100-16104, 16371, 17255, 16161): each post's yearly clothing is spelled out (suits, box coat, hats, boots, stable dress), and a servant who quits leaves behind any livery under six months old.
 6. **The one-gardener household** (17530-17535): a garden of up to 1 acre and a paddock of 3-4 acres needs one man at a guinea a week. He also milks the cow, feeds the poultry and sometimes keeps the horse, and a hired laborer helps for a few weeks a year.
@@ -689,6 +697,7 @@ House-style hook: the book's em-dashes are shown as " - " inside quotes, and quo
 
 - **22900** (fn 24): "Fourteen pounds of hay a day, or one hundred pounds per week, with three feeds of corn a day, is deemed sufficient for a horse that is not over worked." That is 14 lb hay a day plus 3 grain feeds. Useful as the core daily ration for any horse-cost model.
 - **22904** (fn 25): "a quartern of oats and a few beans, three times a day, with some chaff". A quartern is a quarter-peck (2 dry quarts, 1/16 bushel), so about 2.5 lb of oats a feed and about 7.5 lb a day (derived, at about 40 lb to the bushel), roughly 0.19 bushel a day or about 68 bushels a year. Useful for turning the ration into grain bought per horse.
+   **Checked, diagram#49:** 0461: not in the book. It gives "a quartern of oats and a few beans" three times a day and never says how large the quartern was; 68 bushels a year if a quarter peck, 34 if a quart. Do not use 7.5 lb.
 - **22924**: "When at grass, equal quantities of oats and old white peas; when in the stable, two thirds oats and one third old white peas." This is the feed of the best-conditioned horses. Useful as a premium ration where pulses replace part of the grain.
 - **22910-22917** (fn 25): corn dealers air musty, sea-carried oats and "pass them off on inexperienced Coachmen and Grooms as fresh farmer's oats, which latter it will always be best to buy." Useful as a fodder-dealer fraud and a reason to buy straight from farmers.
 - **17191**: "a due portion of hay, (about three or four pounds) is shaken into the rack" at the morning dressing. That is 3-4 lb of hay at the first feed. Useful for splitting the daily ration across feeds.
@@ -746,6 +755,7 @@ House-style hook: the book's em-dashes are shown as " - " inside quotes, and quo
   - "half year's rent, due at Christmas last 25 0 0". GBP 25 for a half-year, so a GBP 50 a year farm (7,250 sen).
   - "one year's rent in full ... 75 0 0". A GBP 75 a year farm (10,875 sen).
   - "T. M. saddler, as pr. bill to Xmas. 22 5 0 / W. R. Smith ... 29 6 0". GBP 22 5s and GBP 29 6s for the saddler's and smith's half-year bills. Useful for what tack and smithing cost a great estate in half a year.
+   **Checked, diagram#49:** 0462: a form's sums; period not said; "Smith" may be a surname.
   - Monthly receipts GBP 100, payments GBP 51 11s, balance GBP 48 9s.
   This gives typical rents and trade bills. Rents are paid half-yearly at quarter days and tradesmen are settled at Christmas.
 - **14456**: tenant notes "may be made to fall due at periods when cash will be wanted, while it will thus be accumulating at five per cent." The steward lends idle cash to tenants by discounting their notes at 5%. Useful as an interest rate and a credit practice on the estate.
@@ -856,6 +866,7 @@ Mail coaches (20204) give departure times and inns only, NO fares. Hackney-coach
 7. **Bread price rule** (21487-21491): the quartern loaf (4 lb 5 oz) costs as many pence as the best wheat costs in shillings, plus 1d for baking. Three grades of bread sell at 8d, 7d and 6d. This is a rule that links bread to grain.
 8. **Master-servant law: notice and wages owed** (18986-19065): a general hiring is for a year and needs a quarter's notice. Town servants are on a month's notice or a month's wages. A servant is paid for the time served, even if he dies partway through the year. A sick servant cannot be dismissed or have his wages cut.
 9. **Grain prices per bushel** (21542-21547): oats at 2s 8d, barley or rye at 5s 4d, and wheat or malt at 8s a bushel. They are given as worked examples of the new measure.
+   **Checked, diagram#49:** 0461: a worked example of converting measures (32, 64 and 96 pence), not evidence of what grain cost. Do not use as prices.
 10. **Schedule of servant fines** (19114-19221, 19251): swearing 1s, 2s and 3s; drunkenness 5s; gaming 5-20s; pawning a master's goods 40s; false characters GBP 20. Theft of 40s from a master is a felony carrying transportation, and so is theft of 12d from a locked room. Gives the scale of penalties against the size of wages.
 
 ### Transport: carried, rowed and portered (directly useful)
@@ -867,6 +878,7 @@ Mail coaches (20204) give departure times and inns only, NO fares. Hackney-coach
 - **19970-19981, porterage (39 Geo. III c.58).** For "packages, not exceeding 56 lbs." the rates are: up to 1/4 mile 3d; up to 1/2 mile 4d; up to 1 mile 6d; up to 1.5 miles 8d; up to 2 miles 10d; "every other half mile 3". In sen that is 1.8 sen for a quarter mile, 3.6 sen for a mile and 6 sen for 2 miles. *Useful:* a porter's charge for half a hundredweight, by distance.
 - **19983.** "On pain of a fine of not more than 20s. nor less than 5s." A porter who overcharges is fined 5-20s. *Useful:* enforcement of the tariff.
 - **19985-19989.** "Tickets are to be delivered from the inn with the name of the porter and charge for porterage ... forfeit 40s." The inn issues a ticket naming the porter and his charge; a forged or missing ticket costs 40s. Parcels must leave the inn within 6 hours of the coach arriving. *Useful:* inn-based parcel delivery and accountability for a porters' guild.
+   **Checked, diagram#49:** 0453: two fines, not one: the inn 5s-40s for sending no ticket, the porter a flat 40s for not bringing it.
 - **19995-19998.** "Parcels brought by waggon, are to be delivered within twenty hours ... warehouse room, of 2d. for the first week, and 1d. for every subsequent week". Waggon parcels must be delivered within 20 hours. Uncollected parcels pay storage of 2d for the first week and 1d a week after. *Useful:* an inn or warehouse storage fee.
 - **20007.** Porters guilty of misbehavior are fined 10-20s. A customer who refuses to pay can be compelled by a justice. *Useful:* recourse for both sides.
 - **20021-20068, watermen's fares by stage (westward and eastward from London Bridge).** "Oars 6d. - Sculler 3d." up to "Oars 2s. 6d. - Sculler 1s. 3d. From London Bridge to Chelsea Bridge." There are six fare bands: 6d/3d, 8d/4d, 1s/6d, 1s 6d/9d, 2s/1s and 2s 6d/1s 3d. Representative stages: London Bridge to Temple costs 8d or 4d; to Westminster Bridge 1s or 6d; to Lambeth 1s 6d or 9d; to Chelsea (about 4-5 river miles) 2s 6d or 1s 3d. *Useful:* a river-boat fare scale by stage, in two boat sizes.
@@ -916,6 +928,7 @@ Mail coaches (20204) give departure times and inns only, NO fares. Hackney-coach
 - **21487-21491, the bread assize rule.** "whatever is the price of the best wheat in shillings, so many pence must be the price of the quartern loaf, (with one penny more for baking.) ... best wheaten bread is sold at 8d., the standard should be sold for 7d., and the household for 6d." The quartern loaf weighs 4 lb 5 oz. At 8d it is about 1.9d a pound. The three grades are 8d, 7d and 6d. *Useful:* a formula tying bread to grain, plus quality tiers.
 - **21474-21485.** "A Peck Loaf weighs 17 6 2 ... Quartern do. 4 5 8". The peck loaf weighs 17 lb 6 oz, the half-peck 8 lb 11 oz and the quartern 4 lb 5 oz. London bakers must weigh every loaf in front of the buyer. *Useful:* standard loaf sizes and consumer protection.
 - **21542-21547, grain per bushel (worked examples).** "a Bushel of Oats ... worth 2s. 8d. ... a Bushel of Barley, Rye ... 5s. 4d. ... a Bushel of Wheat, Malt, &c. worth 8s." A bushel of oats is 2s 8d (19 sen), barley or rye 5s 4d (39 sen), and wheat or malt 8s (58 sen). The new measure adds ¼d per 8d. The figures are illustrative but plausible. *Useful:* relative grain prices, wheat at three times oats.
+   **Checked, diagram#49:** 0461: a worked example of converting measures (32, 64 and 96 pence), not evidence of what grain cost. Do not use as prices.
 - **21501-21508.** "a gallon of Wine ... worth 5s. by the old Wine Measure, is worth 6s. by this measure". The example values wine at about 6s an imperial gallon. *Useful:* an illustrative wine price.
 - **21389-21412, customary weights.** A firkin of butter is 56 lb and a barrel 224 lb. A firkin of soap is 64 lb. A barrel of candles is 120 lb. "A Stone of Butchers' Meat 8 ... Horsemen's weight ... 14". A cord of wood is 108 cubic feet. A load of timber is 40 ft rough or 50 ft hewn. "a long Dozen is 13." *Useful:* the bulk-trade units in which goods were priced; the stone differs by trade.
 - **21563-21566, coal.** 36 bushels make a chaldron. "Coals bought in large quantities have an allowance of one Chaldron on 20 ... called the Ingrain." A bulk buyer gets 1 free in 20, a 5% bulk allowance. *Useful:* a wholesale "baker's dozen" custom.
