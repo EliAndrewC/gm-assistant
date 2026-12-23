@@ -70,3 +70,5 @@
 {"rule": "a meal at an eating house costs at least a bowl of rice", "row": "meal-eatery-cheap", "at_least": [["meal-rice", 1]], "why": "36 mon at the cheapest against 13-14 for the bowl (0377)"}
 {"rule": "a plain katana costs at least a plain wakizashi", "row": "sword-katana-plain", "at_least": [["sword-wakizashi-plain", 1]], "why": "1 ryo against 2 bu 1 monme, Nagoya 1763 (0373)"}
 {"rule": "a named smith's new blade costs at least a plain katana", "row": "sword-named-smith-new", "at_least": [["sword-katana-plain", 1]], "why": "3-11 ryo against 1 (0373)"}
+{"rule": "a hired attendant's year costs at least a house's own manservant", "row": "wage-attendant-hired-year", "at_least": [["wage-manservant", 1]], "why": "6-12 ryo with rations against a chugen's 1.6-2.9 koku (0382)"}
+{"rule": "a senior clerk living out earns at least a live-in clerk", "row": "wage-clerk-senior-live-out", "at_least": [["wage-clerk-live-in", 1]], "why": "Konoike 2,300 monme against 160-330 (0381, 0307)"}

@@ -32,6 +32,13 @@ seniority (Mitsui, 160-330 monme), a shop manager up to ~45. A scribe by the day
   often did all three); the reception roles; a merchant head clerk's own pay; tips; raises with years.
 - Besides the coin: clothes (a coat at New Year, two pieces a year); a placement house takes an eighth.
 - The `lead:` Kanazawa menial row (0.7-1 koku) is 2-4x below 0361 and is not used: the household-service rows are.
+**Living in and out, brokers** (diagram 0380-0382, 0407-0408, 2026-12-22): the share living in is SILENT; servants
+were ~10% of a castle town's townsmen about 1700 and 17.6% of Osaka's (1689), registers counting live-in servants only.
+Living out was for senior clerks: Konoike's married senior clerk **~33 koku a year** (1732), an Edo pawnbroker's third
+clerk **3.75-5.6 koku**. A day's food in cash **3-7 sen** (a meal ~25 mon to farm hands, 1829; `board-money-day`); fed
+or unfed pay for one post only at Fuzhou 1865, ~3 dollars a month apart. Hired through brokers (Edo 1842): an attendant
+**13-29 sen a day**, a palanquin bearer **17-42**, by the year **3.9-7.5 koku** with rations; hired men were 95% of one
+castle gate's guard and 35% of Kaga's 1827 train. A house's everyday share hired short-term: SILENT.
 Calibration (2026-12-15): wage guesses now run ~2x low (n=9), mostly these servants, anchored on that lead. Price a
 live-in place at 130-230 laborer days, keep on top.
 **Trades by grade** (diagram 0365-0368, 2026-12-22): a village carpenter (Kiso 1861) **21-24 sen a day**, master and
