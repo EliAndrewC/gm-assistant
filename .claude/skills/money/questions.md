@@ -474,7 +474,8 @@ daimyo's duty, ~100-125 sen a stone in freight alone. Light goods: the finest al
 (1620), ginseng 3-6x, needles 33x; incense inside either country SILENT. Proverb: 100 li for firewood, 1,000 for grain;
 von Thunen's model (comparative) had grain to ~235 km and firewood ~60. Canon: `budgets.md` has water carriage 5-30
 times cheaper than land, `RokuganHistory.md` sea trade dearer than caravans; diagram's history (0280) sides with
-budgets.md, and the choice is the GM's. Calibration: the fish distance a little low, ordinary stone low (official
+budgets.md, and so does the GM (2026-12-23: sea trade is cheaper than caravans; the history file's line is older
+and theirs to revise). Calibration: the fish distance a little low, ordinary stone low (official
 works), the preserved-fish ratio, the Izu stone and incense's margin SILENT.
 
 ## Fees, law and dues

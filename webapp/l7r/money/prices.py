@@ -118,10 +118,38 @@ SHEETS = (
     Sheet(
         'tools',
         'Tools and weapons',
-        "A smith's work: knives, a sickle, arrows.",
-        ('tool', 'tools', 'weapon', 'knife'),
+        "A smith's work: knives, a sickle, arrows, swords and armor.",
+        ('tool', 'tools', 'weapon', 'knife', 'armor'),
     ),
     Sheet('fuel', 'Fuel', 'Charcoal, from a small bag to an ox-cart load.', ('fuel', 'charcoal')),
+    # Four sheets for the research of December 2026 (GM 2026-12-23), after the older sheets so
+    # that no row already placed moves: first match wins.
+    Sheet(
+        'rites',
+        'Weddings, funerals and prayers',
+        'A wedding and its gifts, a funeral, a grave and a posthumous name, prayers, talismans and '
+        'a diviner.',
+        ('funeral', 'wedding', 'religion'),
+    ),
+    Sheet(
+        'boats',
+        'Boats and fishing',
+        'A boat and its gear, a net fishery and a whaling season, fish fertilizer, and the right '
+        'to fish a water.',
+        ('boat', 'ship', 'fishing', 'whaling', 'hemp'),
+    ),
+    Sheet(
+        'repairs',
+        'Repairs, gardens and upkeep',
+        'Carpentry, plaster, a roof and paint mended, a garden remade and a pond dug out.',
+        ('repair', 'carpentry', 'plaster', 'roof', 'paint', 'fence', 'garden'),
+    ),
+    Sheet(
+        'fees',
+        'Fees, law and dues',
+        "A lawsuit, a fine, a guild share and its yearly dues, a license's price and a school's fee.",
+        ('law', 'guild', 'dues', 'license', 'fee'),
+    ),
 )
 
 REPO = 'https://github.com/EliAndrewC/gm-assistant'
