@@ -114,3 +114,5 @@
 {"rule": "a snake's eye umbrella costs at least the cheapest", "row": "umbrella-snake-eye", "at_least": [["umbrella-daikoku", 1]], "why": "0522"}
 {"rule": "a tansu costs at least a long chest", "row": "tansu-chest", "at_least": [["nagamochi-chest", 1]], "why": "0522"}
 {"rule": "a new plain tatami costs at least its facing", "row": "tatami-new-plain", "at_least": [["tatami-facing", 1]], "why": "0517"}
+{"rule": "a hundred large nails cost at least a hundred small ones", "row": "nails-hundred-large", "at_least": [["nails-hundred-small", 1]], "why": "0492"}
+{"rule": "a tea boiler costs at least the cheapest family pot", "row": "tea-boiler-cast", "at_least": [["pot-iron-family", 1]], "why": "0514: Edo's foundries priced boilers above pots of a width"}

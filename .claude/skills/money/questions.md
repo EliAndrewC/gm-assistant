@@ -398,6 +398,16 @@ snake's eye 28-121, the cheapest 5-15. **Straw sandals 1-2 sen a pair, lasting a
 umbrellas between the two wages (about right); re-covering a little low; the futon set SILENT, one futon alone near
 the guess for a set.
 
+## Small metal goods
+
+(diagram 0492-0494, 0499, 0507, 0513-0515, 2026-12-23; SILENTs provisional; Edo's bands span its two wages.) **A hundred
+large nails** (~6.5 cm) 10-32 sen, small ones 2-7; heavy nails 36-110 a kan, about twice bar iron. **A plain lock with
+its key** 15-44 sen (Kyoto, 1-2 days commonly), a lock mended 6-50; door hinges 2-5. **Ten needles** 1-2 sen; scissors
+3-34 (wholesale). **A family's iron pot** 25-138 sen (2-11 days by size and place), dearer than a kitchen knife; a tea
+boiler 25-188. **The tinker**: a Japanese household's mending is SILENT; China's street tinker took a quarter to a
+third of a porter's day (3-4 sen comparative). Calibration: nails fit the low wage, locks and needles fit, the pot fits,
+mending SILENT.
+
 ## Pottery
 
 **Q. What does a teapot cost?** (GM 2026-11-24, after an omen about a teapot breaking at the Ubame kiln works.)
