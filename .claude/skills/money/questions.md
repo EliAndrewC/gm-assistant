@@ -463,6 +463,20 @@ Adjusted 2026-12-13, because calibration showed food guesses for tea and sugar 2
 20-60 sen a kg against 9-28; E0223 brown sugar 15-40 against 2-4) and raw silk about 2x low (E0225, 300-700 against
 850-990): price a processed cash crop at the producer from research, not as "a few times rice".
 
+**How far a good went** (diagram 0459, 0467, 0469, 0473-0475, 2026-12-23; SILENTs provisional). No source, in Japan
+or China, states a share of the price at which carriage ended a trade, so `carry` keeps no percent cutoff (none can be
+cited). The nearest to a real limit is **fresh sea fish: about a night or a day of travel** (Wakasa to Kyoto ~72 km, a
+day and a night), up to two days with a boat for part of the way, less in summer; raw bonito never reached Kyoto
+(1690s); past that it went salted or dried, and inland a yellowtail cost 62-175 sen (Kofu 1829). Edo's vegetables came
+from within ~15 km, later 30-50 by boat; a litchi kept four or five days. Stone: ordinary stone by water 100-200 li, by
+land 29-81 km to Beijing (official works); where builders of houses gave stone up is SILENT; castle stone was a
+daimyo's duty, ~100-125 sen a stone in freight alone. Light goods: the finest aloeswood 40x its source price in Japan
+(1620), ginseng 3-6x, needles 33x; incense inside either country SILENT. Proverb: 100 li for firewood, 1,000 for grain;
+von Thunen's model (comparative) had grain to ~235 km and firewood ~60. Canon: `budgets.md` has water carriage 5-30
+times cheaper than land, `RokuganHistory.md` sea trade dearer than caravans; diagram's history (0280) sides with
+budgets.md, and the choice is the GM's. Calibration: the fish distance a little low, ordinary stone low (official
+works), the preserved-fish ratio, the Izu stone and incense's margin SILENT.
+
 ## Fees, law and dues
 
 Diagram 0403-0406, 0415, 0421-0423, 0430-0432 (2026-12-23; SILENTs provisional). **Travel**: a temple's pass rice and
