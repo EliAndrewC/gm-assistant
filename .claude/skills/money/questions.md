@@ -444,6 +444,25 @@ Adjusted 2026-12-13, because calibration showed food guesses for tea and sugar 2
 20-60 sen a kg against 9-28; E0223 brown sugar 15-40 against 2-4) and raw silk about 2x low (E0225, 300-700 against
 850-990): price a processed cash crop at the producer from research, not as "a few times rice".
 
+## Boats and river trade
+
+Diagram 0395-0402 (2026-12-23; its SILENTs provisional until its archive search runs). Day counts are diagram's, mostly
+by the Edo shop laborer (~66 days a ryo); the building laborer would give a third as many. **Boats, hull alone**: a
+one-scull boat **4,500-7,500 sen** (Edo refuse boats held at 8-9 ryo for seventy years), a village tender ~1 ryo, a
+line-fishing boat **8,100-9,000**, a fish-carrier **16,000-19,000**, a bonito boat **22,000-31,000**, a river freight boat
+**17,500-32,500**, a harbor lighter ~5,200, a ferry ~12,000, a city flood boat 32,000-46,000. A small boat lasts **11-20
+years**, a great repair costs half a new one or more. **Gear**: a scull 825 sen (small) to 1,600-2,400 (bonito boat); a
+fishing sail **600-1,450**; a 1,500-koku ship's mainsail ~72 koku (1844; hull 44% of the ship, sails 7%, cables 10%,
+anchors 12%); fine hemp ~410 sen a kan; a net alone SILENT. A **shipwright 21-33 sen a day**, a house carpenter's rate
+or a little more; city boats went by lowest bid with five years' warranty. **River work**: a Mogami hand's year **~1,200
+sen** for four voyages, paid ahead as a loan, fed; a day's pay SILENT. **Fares**, the Yodo's nine ri: down **1-10 sen**, up
+**2-23**, about twice; fares were posted and often broken. **Licences**: counts of licensed boats, no licence price; a
+Kizu ferry share ~200 monme. **Dues** **56-375 sen a year** a boat around Edo, a guild's dues, a cut of the fare (12-15%)
+and tolls at posts (4-44 sen a run). The canon's tariffs are point-of-sale on roads and name no river; history's boats did
+pay at posts. Calibration: boat guesses ran 2-6x low, sails about right, the shipwright right, river fares a little high,
+yearly dues 2-3x high. **Rules**: bonito boat and fish-carrier >= line-fishing boat; a boat >= its scull; up >= down;
+shipwright >= laborer.
+
 ## Fish and fisheries
 
 Diagram 0411-0414, 0420 and 0429 (2026-12-23; its SILENTs provisional until its archive search runs), ryo at ~50
