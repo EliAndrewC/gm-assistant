@@ -56,7 +56,7 @@ A writing-school teacher with ~50 pupils **2.5-3.75 koku a year** (`wage-terakoy
 tutor, an embroiderer, a fletcher's day (domain arrow-makers had three man rations, ~5.4 koku of rice).
 **Incomes by trade** (diagram 0424-0427, 0445, 2026-12-23; SILENTs provisional until its archive search runs): an
 Edo vegetable peddler kept **400-580 mon a day** (17-24 sen by the building laborer, 50-73 by the merchant house's;
-`peddler-day-kept`); his year, a small shop's year and Edo's peddler licence fee are SILENT. Fishing: a village net
+`peddler-day-kept`); his year, a small shop's year and Edo's peddler license fee are SILENT. Fishing: a village net
 hand's shares **480-875 sen a year** as a side income (`fishing-net-hand-share-year`), a hired herring hand **~4,100 sen**
 for six months with food; a household living by fishing alone SILENT. Sailors: a coaster's hand **~1-2 koku a year**,
 food aboard, captain ~3.6 (`wage-sailor-coaster-year`), the crew's cargo cut often worth more than the wage. Mines: a
@@ -245,12 +245,12 @@ Edo, rate SILENT).
 
 **Q8. Ten plain kimono for low-to-mid ranking samurai**, simply dyed in clan colors, no mon or embroidery:
 - Cotton, the cloth alone: **65-145 sen a kimono** - one *tan* (~36 cm by ~10 m) cost 4-9 monme of silver in Ako,
-  1781-90, 5-11 laborer-days (diagram 0261). Dyed and sewn: **110-290 sen**. **Ten: 1.1-2.9 koku.** (The first answer,
+  1781-90, 5-11 laborer-days (diagram 0261). Dyed and sewn: **80-190 sen** (revised 2026-12-23 by Sakai's dyeing and sewing, 0485; it was 110-290). **Ten: 0.8-1.9 koku.** (The first answer,
   3.5-4.5 koku, used Bassino and Ma's Osaka 1840s cloth price, 2-5x Ako's.)
 - Plain silk, as a mid-rank samurai would wear: **4.5-10.5 bu each; ten: 4.5-10.5 koku.** Silk ran ~3-7x cotton; the
   one Japanese price is from fiction (habutae 45 monme a tan, 1692).
-- Against a Rank 3 stipend of 9 koku, ten cotton kimono are two to four months of it: clothing is expensive, as the GM
-  remembers. Most commoners and poor samurai bought used clothes (used clothing and tailoring: SILENT).
+- Against a Rank 3 stipend of 9 koku, ten cotton kimono are one to two and a half months of it: clothing is expensive, as the GM
+  remembers. Most commoners and poor samurai bought used clothes (below).
 
 **Q9. Silk sheets**: **0.85-2 koku a set** (about two kimono lengths of silk). Worth a thief's trouble and a magistrate's
 attention.
@@ -265,6 +265,18 @@ how far East Asia adopted them. Asian cotton was grown in India by about 2500 BC
 The cotton prices above are already Asian cotton: Ako 1781-90 and Osaka in the 1840s, before Japan's ports opened in
 1859, with no American cotton recorded as planted in Japan in the period. They assume cotton is a settled local crop; a
 cold region that buys it in pays more, or wears more hemp and used clothes ([diagram 0318](https://github.com/EliAndrewC/diagram/blob/main/research/questions/0318-when-did-cotton-become-ordinary-clothing-in-japan.html)).
+
+**Clothing care and used clothes** (diagram 0476, 0477, 0483, 0485-0487, 0489, 2026-12-23; SILENTs provisional).
+Sewing was cheap against the cloth: at Sakai in 1842 a plain robe from the customer's cloth was **5-8 sen** (0.4-0.6
+of a laborer's day), a hakama 8-25, a kamishimo 14-45; a garment-sewer earned 14-41 sen a day at Edo, less than a
+carpenter. **Mending has no price in Japan** (no trade mending a customer's clothes was found; a hem, a lining or a
+collar is SILENT in both countries); in China poor women mended in the street, a tear 5-8 sen in a story of 1849 - so
+a Rokugani mend is the household's own work or a few sen to such a woman, and either is the GM's to set. Arai-hari (taken
+apart, washed, stretched and resewn) **9-13 sen** a robe; washing one length 4; re-dyeing a faded robe plain 11-34; dyeing
+a length blue 8-35 (light to dark). A used cotton robe **86-124 sen**, about half of new (43-72%); the poorest rank in
+Suo's villages, ~80% of inhabitants, wore only bought used clothes; a dealer kept 5-18% before costs. Calibration:
+sewing and mending guessed several times high (E0390, E0391), arai-hari about right, re-dyeing a little high, the used
+share a little low.
 
 ## Drink
 
@@ -506,7 +518,7 @@ fishing sail **600-1,450**; a 1,500-koku ship's mainsail ~72 koku (1844; hull 44
 anchors 12%); fine hemp ~410 sen a kan; a net alone SILENT. A **shipwright 21-33 sen a day**, a house carpenter's rate
 or a little more; city boats went by lowest bid with five years' warranty. **River work**: a Mogami hand's year **~1,200
 sen** for four voyages, paid ahead as a loan, fed; a day's pay SILENT. **Fares**, the Yodo's nine ri: down **1-10 sen**, up
-**2-23**, about twice; fares were posted and often broken. **Licences**: counts of licensed boats, no licence price; a
+**2-23**, about twice; fares were posted and often broken. **Licenses**: counts of licensed boats, no license price; a
 Kizu ferry share ~200 monme. **Dues** **56-375 sen a year** a boat around Edo, a guild's dues, a cut of the fare (12-15%)
 and tolls at posts (4-44 sen a run). The canon's tariffs are point-of-sale on roads and name no river; history's boats did
 pay at posts. Calibration: boat guesses ran 2-6x low, sails about right, the shipwright right, river fares a little high,

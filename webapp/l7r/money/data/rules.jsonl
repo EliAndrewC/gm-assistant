@@ -104,3 +104,6 @@
 {"rule": "a long examination at the capital costs at least a village's petition", "row": "lawsuit-edo-examination", "at_least": [["lawsuit-village-petition", 1]], "why": "0404"}
 {"rule": "a bathhouse share costs at least a barbers' round", "row": "guild-share-bathhouse", "at_least": [["guild-share-barber", 1]], "why": "0415"}
 {"rule": "a net's due costs at least a boat's yearly tax", "row": "fish-tax-net-payment", "at_least": [["fish-tax-boat-year", 1]], "why": "0447"}
+{"rule": "a used cotton robe costs at least its cloth's washing", "row": "kimono-cotton-used", "at_least": [["wash-stretch-length", 1]], "why": "0485, 0486"}
+{"rule": "a kamishimo's sewing costs at least a plain robe's", "row": "sew-kamishimo", "at_least": [["sew-robe-cotton", 1]], "why": "0476: formal dress cost far more"}
+{"rule": "arai-hari costs at least a plain robe's sewing", "row": "arai-hari-robe", "at_least": [["sew-robe-cotton", 1]], "why": "0485: it resews the robe and washes it too"}
