@@ -124,7 +124,7 @@ def test_source_links_say_where_a_price_comes_from() -> None:
 
 def test_the_page_and_its_landing_card(root: Root) -> None:
     page = html.unescape(root.money('prices').decode())
-    for title in ('Wages and incomes', 'Food and drink', 'Fuel', 'Paper and books'):
+    for title in ('Wages and incomes', 'Food and drink', 'Fuel and light', 'Paper and books'):
         assert f'<h2 class="prices__title">{title}</h2>' in page
     assert 'Inn on the Imperial Road' in page
     assert 'Wage dollars' in page
