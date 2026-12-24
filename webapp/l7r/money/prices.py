@@ -109,7 +109,13 @@ SHEETS = (
         ' breaks, from a plain local teapot to a fine one.',
         ('household', 'pottery'),
     ),
-    Sheet('offerings', 'Offerings', 'Small things given at a shrine.', ('religious', 'offering')),
+    Sheet(
+        'offerings',
+        'Offerings and pilgrimage',
+        "Small things given at a shrine, and a pilgrim's costs there: a guide's house, a sacred"
+        " dance, a charm and a club's yearly due.",
+        ('religious', 'offering'),
+    ),
     Sheet(
         'paper',
         'Paper and books',
