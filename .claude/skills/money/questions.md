@@ -171,6 +171,19 @@ quote and a boast, not sales (`armor-fine`); an ordinary suit and Edo munitions 
 2-6x high, the fine sword far higher.
 **Rules**: katana >= wakizashi; a named smith's blade >= a plain katana.
 
+**Martial training and sword care** (diagram 0553, 0554, 0564, 0565, 2026-12-24; Edo's two days, 12.5 sen each). A city
+hall's entrance gift **37-112 sen** (2 shu, 1820s Edo; `dojo-entry-city`), a famous master's **137-437** (`dojo-entry-famous`),
+a domain school about **a day** (`dojo-entry-domain`). No monthly tuition anywhere: **seasonal gifts, 75-450 a year**
+(`dojo-gifts-year`). Licenses: a hall's four grades **562-2,437** paid one by one (`dojo-license-grades`), a domain's
+full transmission **575-1,800** by rank (`dojo-license-full-domain`), the scroll and box **37-125**; a gunnery license
+**1,187-3,875** (1809). A polish **100-150** at an Edo shop (`sword-polish-edo-shop`), a small wakizashi 35-73; a
+lacquered scabbard **88-212**, a pair of hilts wrapped **45-75**; a fine guard **1,355-7,180** (1860s); cheap swords sold
+complete at Edo 1860, katana **203-1,690**, wakizashi 115-359. Armor: relacing and relacquering SILENT; a lord's repair
+gift 20 ryo (`armor-repair-lord-gift`); repairs every **5-10 years** (`armor-repair-interval`). A bill of 1828 for a pair's
+refit is to follow. Calibration: entry fits; a month's tuition NOT ATTESTED as a fee (gifts, ~6-38 a month spread); the
+full license guessed 2,000-10,000 starts where most of the history ends (562-2,437); a polish fits its lower half.
+**Rules**: a famous hall >= a city hall; full transmission >= its scroll; a cheap katana >= a cheap wakizashi.
+
 ## Posters
 
 **Q3. Wanted posters.** A large sheet of ordinary paper: **1-3 sen**; a poster with ink and paste, written by the PCs:
@@ -182,6 +195,18 @@ town magistrate's leave. A magistrate's wanted notice would be a plaque; PCs pas
 posted on a village board, and whether anyone but the lord could post: SILENT.
 **Recipe** (paper and writing): paper by sheet and quality; labor of a calligrapher if hired (a skilled day writes many).
 **Rule**: a poster >= its paper.
+
+## Writing and printing
+
+Diagram 0555, 0556, 0558-0560, 0563, 0571 (2026-12-24; Edo's two days, 12.5 sen each). Brushes **1-8 sen a pair**
+(`brush-writing-pair`), an ink stick **3-13** (`ink-stick-ordinary`), a plain inkstone **~19** (`inkstone-plain`); China's
+best ink ten days or more (comparative). A wooden name seal **8-25** (`seal-wood-name`), horn **14-56**, a business seal
+**19-65**; stone and ivory SILENT in Japan (China 4-11 days, comparative). A woodblock leaf carved **44-94**
+(`woodblock-leaf-carve`), its fair copy **16-19**; a thirty-leaf book's blocks **2,060-3,370** (`woodblock-blocks-30-leaves`);
+a copy printed and bound **4-13** (`book-print-copy-30-leaves`). A copyist **1-8 a thousand characters** (`copy-1000-characters`;
+a Chinese city 38-50, comparative), a volume **25-69** paper extra (Edo 1831); **1,300-2,300 characters a day** (927).
+Calibration: ink, brush and seal stand; the blocks' low end stands (Edo 1730s ~2,600-3,100); copying stands between the cases.
+**Rules**: thirty leaves' blocks >= thirty carved leaves; a volume copied >= a thousand characters.
 
 ## Apples
 
@@ -640,6 +665,19 @@ week of a physician's medicine**, unpriced in any source, works out at 28-146 se
 Calibration: the packet (E0419), moxa (E0421) and massage fit; ginseng (E0420, 300-1,500) runs high, the one year with a
 wage beside it giving about five days; acupuncture (E0422) is unsettled; a week's course (E0423, 10-40) runs low by the
 Mitsui wage.
+
+**Debt** (diagram 0478-0482, 0498, 0500, 0502-0505, 0511, 0566-0568, 2026-12-24). The shogunate's cap **20% to 1736, 15%
+from 1736, 12% from 1842** (`interest-cap-japan`); China's 3% a month and never more interest than the principal
+(comparative). Osaka's great houses to lords **12.5% falling to 5-7%** (`loan-osaka-to-lord-year`); a town house pledged
+**3.6-8%**; unpledged **8.4-14%** (Osaka 1740), the pleasure quarter's 36%; Edo's pawn scale of 1701 **8-50% by size**;
+blind lenders' notes 11% that cost the whole sum a year; temples **10-12%**; before 1700 **10-60%** (`loan-before-1700-year`;
+Goldsmith's chapter unread). Collecting: placards at samurai gates forbidden (1730), crowding and shouting banned again and
+again, hired collectors punished (1797, 1802); guarantors liable by local custom; an Edo court's installments **1-12 years**
+(`debt-court-installments`). A daughter's two years' service against **~1,250-1,375 sen** of debt, seldom clearing it. A
+failed townsman's creditors got **1-20%** in the one real case (`debt-recovered-japan`; China 37-80). Cancellations: 1789
+(the brokers lost 1,187,808 ryo), 1843-44 interest taken off, medieval tokusei. Domains owed **2.5-50 years** of income
+(`domain-debt-years`). Calibration: the late cap guessed 15-20 is high (15, then 12); a village lender's 20-35 high (10-18);
+Osaka to domains 8-15 roughly right (5-12.5); share of samurai in debt SILENT.
 
 ## Boats and river trade
 

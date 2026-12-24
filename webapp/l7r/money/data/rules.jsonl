@@ -136,3 +136,8 @@
 {"rule": "a pilgrim's day at inns costs at least the cheap night", "row": "pilgrim-day-road", "at_least": [["pilgrim-night-cheap", 1]], "why": "0531"}
 {"rule": "the Ise round costs at least the Fuji trip", "row": "pilgrimage-ise-edo", "at_least": [["pilgrimage-fuji-edo", 1]], "why": "0532: 57-86 days against 13"}
 {"rule": "a club's grant is at least a year's due", "row": "pilgrimage-club-grant", "at_least": [["pilgrimage-club-due-year", 1]], "why": "0542"}
+{"rule": "a famous hall's entrance costs at least a city hall's", "row": "dojo-entry-famous", "at_least": [["dojo-entry-city", 1]], "why": "0553"}
+{"rule": "full transmission costs at least its scroll", "row": "dojo-license-full-domain", "at_least": [["dojo-license-scroll", 1]], "why": "0554"}
+{"rule": "a cheap katana costs at least a cheap wakizashi", "row": "sword-katana-cheap-edo-1860", "at_least": [["sword-wakizashi-cheap-edo-1860", 1]], "why": "0564"}
+{"rule": "a thirty-leaf book's blocks cost at least thirty carved leaves' low", "row": "woodblock-blocks-30-leaves", "at_least": [["woodblock-leaf-carve", 30]], "why": "0559"}
+{"rule": "a volume copied costs at least a thousand characters", "row": "copy-volume-edo", "at_least": [["copy-1000-characters", 1]], "why": "0571"}
