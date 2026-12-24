@@ -475,7 +475,9 @@ one ~1 monme. **A tansu** 383-861 sen (Sakai 1842, the only price), a long chest
 snake's eye 28-121, the cheapest 5-15. **Straw sandals 1-2 sen a pair, lasting a day to a day and a half on the road**
 (under 2 sen a day of travel); straw slippers 1-3; paulownia clogs 7-52, chestnut 2-5. Calibration: mats, sandals and
 umbrellas between the two wages (about right); re-covering a little low; the futon set SILENT, one futon alone near
-the guess for a set.
+the guess for a set. Later (2026-12-24): a jail mat by its parts 4.4 monme (1867), guard posts re-faced
+yearly; a militia's futon 440-1,373 (1868); a small hand chest 62-187 (1842); an umbrella 120 mon (1851), China's ~37
+(comparative); sandals and clogs as bought. The 1838 hospital's 36 1/2 ryo was washing alone, not mending.
 
 ## Small metal goods
 
@@ -678,6 +680,25 @@ failed townsman's creditors got **1-20%** in the one real case (`debt-recovered-
 (the brokers lost 1,187,808 ryo), 1843-44 interest taken off, medieval tokusei. Domains owed **2.5-50 years** of income
 (`domain-debt-years`). Calibration: the late cap guessed 15-20 is high (15, then 12); a village lender's 20-35 high (10-18);
 Osaka to domains 8-15 roughly right (5-12.5); share of samurai in debt SILENT.
+
+**Rewards, ransoms and the watch** (diagram 0569, 0570, 0573-0575, 2026-12-24; laborer-days at 12.5 sen, Edo's two
+wages spanned). Rewards: a village's for leading a thief's capture **412-1,912** (Mikawa 1819); Edo's constables
+**1,220-3,803** a burglar, **2,032-6,338** robbers breaking in (1865), **1,375-4,500** a man for a murderer (1813); an
+arsonist **~18,750** (30 pieces of silver, 1722, information paid the same), the dearest in Japan; word of hidden guns
+~3,125 (a quarter of capture), a gambling house ~12,500, a lottery's head 813-4,225. Word of a thief or murderer as
+information alone SILENT. China (comparative): a robber 3,125-3,875 and a thief 1,562-1,937 by law, an arsonist ~11,375,
+a murderer 2,125-26,750 as county offers, informants a third to a half of the capture. Who paid: fines in the villages,
+the treasury in Edo. **Ransoms** (China, comparative; no source sorts by class): a poor family **1,625-2,375**, a townsman
+**10,625-16,250**, a merchant **37,500-42,500**, a licentiate ~212,500; an official 80-100 laborer's years (1805). Japan
+outside war SILENT. **The watch**: a watchman's month **87-487** in Edo (`wage-watchman-month-edo`), 137-350 in Osaka; a
+ward's watch house **200-387 a house lot** a year (never per head); a renter's share **50-75** in Edo, a village
+household's **5-19**. **Thief-takers**: a paid okappiki's month **75-1,325** (Edo 1867, 69 of 159 unpaid), funded by
+the pleasure quarters' 1,000 ryo a year; Hakata's appointed man 2,917-4,375 a year; squeeze on wards 75-437 to move a
+prisoner, a geisha's levy 50-75 a month. Calibration: a murderer's capture 1,000-10,000 stands (Edo 1,375-4,500); the
+thief's informant SILENT; the watchman 200-400 fits by the Kyoto wage, high by the Mitsui one; the household's 5-20
+fits a village, a city renter paid 3-4x. The canon's tithe to an informant is below every share found (a quarter in
+Japan, a third to a half in China). **Rules**: robbers >= burglars; an arsonist >= a murderer; ransoms rise poor <
+townsman < merchant.
 
 ## Boats and river trade
 

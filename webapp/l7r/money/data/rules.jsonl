@@ -141,3 +141,7 @@
 {"rule": "a cheap katana costs at least a cheap wakizashi", "row": "sword-katana-cheap-edo-1860", "at_least": [["sword-wakizashi-cheap-edo-1860", 1]], "why": "0564"}
 {"rule": "a thirty-leaf book's blocks cost at least thirty carved leaves' low", "row": "woodblock-blocks-30-leaves", "at_least": [["woodblock-leaf-carve", 30]], "why": "0559"}
 {"rule": "a volume copied costs at least a thousand characters", "row": "copy-volume-edo", "at_least": [["copy-1000-characters", 1]], "why": "0571"}
+{"rule": "robbers who broke in pay at least a burglar", "row": "reward-robbers-constables-edo", "at_least": [["reward-burglar-constables-edo", 1]], "why": "0569"}
+{"rule": "an arsonist's reward is at least a murderer's", "row": "reward-arsonist-edo", "at_least": [["reward-murderer-constable-edo", 1]], "why": "0569"}
+{"rule": "a townsman's ransom is at least a poor family's", "row": "ransom-townsman-china", "at_least": [["ransom-poor-china", 1]], "why": "0575"}
+{"rule": "a merchant's ransom is at least a townsman's", "row": "ransom-merchant-china", "at_least": [["ransom-townsman-china", 1]], "why": "0575"}
