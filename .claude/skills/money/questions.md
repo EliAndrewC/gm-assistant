@@ -278,6 +278,17 @@ Suo's villages, ~80% of inhabitants, wore only bought used clothes; a dealer kep
 sewing and mending guessed several times high (E0390, E0391), arai-hari about right, re-dyeing a little high, the used
 share a little low.
 
+## Eating out
+
+Diagram 0526, 0527, 0535-0538 (2026-12-24; not-founds provisional; Edo's bands span its two wages). **A bowl of soba** was
+16 mon from the 1770s to the 1850s, 1-2 sen. **A set meal** at an eating house (rice, soup, a side, pickles) about 100 mon,
+4-13 sen. **An ordinary restaurant** in Edo 5-8 monme a head, 23-111 sen, with tea and sweets, dishes to drink by, rice,
+a bath and leftovers boxed (sake perhaps not in it); Kyoto and Osaka dearer, 59-209 in a party. **A fine restaurant**
+about 10 monme a head, 45-209 sen. **A geisha** 1 bu a sitting of about two hours, 68-209 sen, and a tip of as much again;
+no bill shows a banquet's cost a guest, which diagram reckons at 135-650 sen. Calibration: soba (E0410) and the fine
+meal (E0413) fit; the set meal (E0411) fits only by Mitsui's wage; the ordinary restaurant (E0412, 8-25) ran low, a day or
+two being the cheapest riverside house's price; the banquet (E0414, 200-1,000) is supported in its lower half.
+
 ## Drink
 
 **Q10. Sake.** Ordinary sake from a brewer or shop: **1-3 sen a cup** (one *go*, 180 ml; diagram 0262: Kazusa 1842,

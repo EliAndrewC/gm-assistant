@@ -123,3 +123,6 @@
 {"rule": "a large candle costs at least a medium one", "row": "candle-large", "at_least": [["candle-medium", 1]], "why": "0491: sold by weight"}
 {"rule": "a fine box lantern costs at least a plain one", "row": "lantern-box-fine", "at_least": [["lantern-hand-plain", 1]], "why": "0519"}
 {"rule": "a large andon costs at least a small one", "row": "andon-large", "at_least": [["andon-small", 1]], "why": "0525"}
+{"rule": "a set meal costs at least a bowl of soba", "row": "meal-set-eating-house", "at_least": [["soba-bowl", 1]], "why": "0526, 0535"}
+{"rule": "a fine restaurant costs at least an ordinary one", "row": "restaurant-fine-head", "at_least": [["restaurant-ordinary-head", 1]], "why": "0527, 0536"}
+{"rule": "a banquet with geisha costs a guest at least a fine meal", "row": "banquet-geisha-guest", "at_least": [["restaurant-fine-head", 1]], "why": "0537: the fine meal plus the fee and tip"}
