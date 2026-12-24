@@ -179,8 +179,8 @@ full transmission **575-1,800** by rank (`dojo-license-full-domain`), the scroll
 **1,187-3,875** (1809). A polish **100-150** at an Edo shop (`sword-polish-edo-shop`), a small wakizashi 35-73; a
 lacquered scabbard **88-212**, a pair of hilts wrapped **45-75**; a fine guard **1,355-7,180** (1860s); cheap swords sold
 complete at Edo 1860, katana **203-1,690**, wakizashi 115-359. Armor: relacing and relacquering SILENT; a lord's repair
-gift 20 ryo (`armor-repair-lord-gift`); repairs every **5-10 years** (`armor-repair-interval`). A bill of 1828 for a pair's
-refit is to follow. Calibration: entry fits; a month's tuition NOT ATTESTED as a fee (gifts, ~6-38 a month spread); the
+gift 20 ryo (`armor-repair-lord-gift`); repairs every **5-10 years** (`armor-repair-interval`). A pair's refit
+(hilt fittings, cord, wrapping, guard rims) **187-575** (Edo 1828, `sword-refit-pair-edo-1828`). Calibration: entry fits; a month's tuition NOT ATTESTED as a fee (gifts, ~6-38 a month spread); the
 full license guessed 2,000-10,000 starts where most of the history ends (562-2,437); a polish fits its lower half.
 **Rules**: a famous hall >= a city hall; full transmission >= its scroll; a cheap katana >= a cheap wakizashi.
 
