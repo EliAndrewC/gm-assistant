@@ -347,6 +347,17 @@ Calibration: the stake (E0424) fits; the cut (E0425, 5-10%) is China's, Japan's 
 floor; the buy-out (E0427) holds the post town, below the Yoshiwara; the indenture (E0428, 1,500-6,000 for ten years) is
 low by about tenfold, a year's advance being 140-470 days.
 
+**Arts and learning** (diagram 0548, 0549, 0561, 0562, 2026-12-24; Edo's bands span its two wages). **No month's fee**
+for any art is on record: pupils gave thanks-money at the festivals, a shamisen pupil up to about 1 bu (68-209 sen) each
+time, and 1-3 sen a month for strings; tea, flowers and poetry lessons are SILENT. **Licenses**: a flower school's
+first certificate 2 bu (313 sen, 1708); courtly kickball 1.5 ryo to enter (1,088) up to 6 ryo (4,325) for a commoner;
+tea's grades unpriced; the head's share SILENT. **Commissions**: a famous painter's single picture about 2 bu, 135-417
+sen; a lesser painter's large screen 2 shu, 34-104; a known scholar's sheet of calligraphy about 90. **Mounting** a
+scroll 34-104 sen in paper, 47-146 in silk; papering a two-panel screen 90-278. Calibration: tea lessons (E0434) SILENT,
+the shamisen's 0.9-7 days a month holding the guess; the flower certificate fits E0435, kickball's entry twice its top;
+E0436's 500-5,000 for a known local painter runs high, even famous painters' single pictures sitting below its floor;
+mounting (E0437) fits in paper, silk runs above.
+
 ## Construction
 
 **Shrines** (the shrine builder, feature 216; Shizu's memorial hermitage for Shoda, 2026-10-18). The builder prices at
