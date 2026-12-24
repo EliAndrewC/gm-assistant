@@ -131,9 +131,9 @@ cross-check on a derivation that rests on Japanese or Chinese evidence; never as
   `london-1820`, `florence-1340` (1336-45) and `florence-1350` (1350-59) convert like any era (`era 1 shilling
   --era london-1820`), read by a whole basket matched to `bassino-ma-a` (the era file's `matched`; diagram 0457: never
   good for good across bread and rice). London's is the 916 g list, not Allen's 180 shillings; Florence's is Allen's
-  list of 2001 carried to basket A by London's 916/1,041, this project's estimate. A pound buys 184 sen of goods and
-  matters like 83 (the wage the ledger's English rows use); a florin 221 and 197 sen before the plague, 166 and 86
-  after. Weight 0.25 each ("low, not zero", GM 2026-12-23); with no rice they move no Rokugani price at any weight.
+  list of 2001 carried to basket A by London's 916/1,041, this project's estimate. A pound buys 185 sen of goods and
+  matters like 83; a florin 222 and 197 sen before the plague, 166 and 86 after. **Every English and medieval row
+  shows both** (2026-12-24): its figure is the wage reading, its note the goods reading. Weight 0.25 each ("low, not zero", GM 2026-12-23); with no rice they move no Rokugani price at any weight.
 - **How such questions are decided**: a fact the research can settle is settled by it (a conversion follows the
   evidence, and a span the evidence leaves open becomes a band); two supportable answers become a knob with a stated
   default; only what is the setting's to choose (how much Europe resembles Rokugan, a canon rate) goes to the GM, with

@@ -126,10 +126,8 @@ what is still open.
 
 ## Next candidates (not yet asked)
 
-- The European rows through the new eras (`london-1820`, `florence-1340`, `florence-1350`, built 2026-12-24): the
-  English rows convert by the laborer's day (83 sen a pound) and the medieval rows at 88-200 sen a florin, which the
-  eras' wage readings reproduce (83; 197 and 86); their goods readings are higher (184; 221 and 166). Whether a
-  comparative row shows both readings is the open part; the florin's 8 zeni waits on the GM, since Marseille has no era.
+- The florin's 8 zeni waits on the GM, since Marseille has no era (the European rows show both readings since
+  2026-12-24).
 - After diagram#47 is answered: give `carry` a reach (a good's keeping days, or the share of its price freight may
   take) so past it the answer is "not traded here; people use X instead" rather than a price (GM 2026-12-22).
 - The flagged recipes first (weapons, food, entertainment, household, other: `calibration`), then whatever the table
