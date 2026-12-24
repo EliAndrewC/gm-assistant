@@ -122,6 +122,18 @@ unsprung vehicles (Japanese and Chinese carts, ox-carts, early European wagons) 
 passenger travel. Sprung coaches and stagecoaches (Europe from the late 1600s, Regency England's equipage) are
 comparative at most: a passenger rode in a palanquin or on a horse, and a cart was for goods.
 
+**Pilgrimage** (diagram 0531, 0532, 0539-0543, 2026-12-24; Edo's bands span its two wages). **A day on the road** at
+inns with supper and breakfast 16-69 sen (Edo-area pilgrims 373-526 mon, 1831-1855; a rich party 715); the cheap way, a
+bare bed and rice bought apart, 4-13 a night. **The Ise round** from near Edo with its detours ran 57-86 days and
+1,500-6,760 sen (a farmer's own total, 35,771 mon, 1845); a month without them is SILENT. Fuji and home, 13 days,
+325-1,005. **At Ise** a guide's house took about 2 bu a head for three nights (135-417), a small sacred dance 12 monme
+(54-167), a great one ten times that and a grand one a whole club's 100 ryo; charms 1-8 sen. **Clubs**: a due of 4-91 sen
+a year, the traveler chosen by lot from 6-30 members and given 2 bu to 1 ryo 3 bu; parting gifts paid about a third.
+**Tolls**: some domain barriers charged travelers 10-200 mon in history, but the setting outlaws tolls on the Imperial
+roads (budgets.md), so none is priced. Calibration: the day (E0415) fits by the building wage; the month (E0416, 1,000-2,500)
+fits the 57-86-day rounds by the building wage only; the guide's house (E0417) fits; club dues (E0418, 10-50) hold
+Nagano and Nara, Okusawa and Owari above.
+
 ## Arrows
 
 **Q1. A good arrow; a hundred; retrieving them.** An ordinary war arrow with a forged iron head: **5-12 sen**; a fine

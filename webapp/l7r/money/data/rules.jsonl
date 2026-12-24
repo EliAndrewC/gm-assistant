@@ -133,3 +133,6 @@
 {"rule": "silk mounting costs at least paper", "row": "scroll-mount-silk", "at_least": [["scroll-mount-paper", 1]], "why": "0562"}
 {"rule": "a famous painter's picture costs at least a lesser one's", "row": "painting-famous", "at_least": [["painting-lesser", 1]], "why": "0561"}
 {"rule": "kickball's highest license costs at least its entry", "row": "license-kemari-top", "at_least": [["license-kemari-entry", 1]], "why": "0549"}
+{"rule": "a pilgrim's day at inns costs at least the cheap night", "row": "pilgrim-day-road", "at_least": [["pilgrim-night-cheap", 1]], "why": "0531"}
+{"rule": "the Ise round costs at least the Fuji trip", "row": "pilgrimage-ise-edo", "at_least": [["pilgrimage-fuji-edo", 1]], "why": "0532: 57-86 days against 13"}
+{"rule": "a club's grant is at least a year's due", "row": "pilgrimage-club-grant", "at_least": [["pilgrimage-club-due-year", 1]], "why": "0542"}
