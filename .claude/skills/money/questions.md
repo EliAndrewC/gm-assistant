@@ -336,6 +336,17 @@ Adjusted 2026-10-19: city seats priced against the laborer's day, because calibr
 running 1.98x high (n=5, typical miss 3.2x; diagram 0266) - the first answers priced the theater as a samurai luxury.
 **Rules**: box >= pit >= standing.
 
+**Gambling and the pleasure trade** (diagram 0529, 0530, 0546, 0547, 2026-12-24; Edo's bands span its two wages). A
+commoner's throw at dice was 1-26 sen (Edo 100-200 mon, Kyoto's rigged games 10-50); a house's cut on record once in
+Japan, **2%** at cards (China 5-10%), with a lender's 3-4% beside it. **The pleasure trade is outlawed in Rokugan** (by
+Imperial decree, honored more in breach than observance), so the licensed quarters' figures are **comparative history**,
+off the price sheets: an evening at the middle ranks 135-510 sen by the lists (no bill survives); a post-town woman
+21-65; a buy-out 40-500 ryo in Edo, 25-27 in a post town; a family's advance 1,750-5,875 sen for each year of a
+daughter's term, the term stretched by debts. What an outlawed house adds for the risk is the setting's to choose.
+Calibration: the stake (E0424) fits; the cut (E0425, 5-10%) is China's, Japan's 2%; the evening (E0426) sits on its
+floor; the buy-out (E0427) holds the post town, below the Yoshiwara; the indenture (E0428, 1,500-6,000 for ten years) is
+low by about tenfold, a year's advance being 140-470 days.
+
 ## Construction
 
 **Shrines** (the shrine builder, feature 216; Shizu's memorial hermitage for Shoda, 2026-10-18). The builder prices at
