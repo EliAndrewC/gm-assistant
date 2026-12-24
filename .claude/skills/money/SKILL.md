@@ -127,14 +127,13 @@ cross-check on a derivation that rests on Japanese or Chinese evidence; never as
 
 - **The pound-to-koku rate** for the English comparative rows: since diagram#48 (0456, 2026-12-23) a pound converts by
   the laborer's day - London's 36 pence = 12.5 sen, **1 GBP = 83 sen** (`complete-servant` rows); southern England's 32
-  pence, 94 sen (the Austen rows). The Austen sheet's flat 145 is retired. Still owed (GM 2026-12-22: European money
-  gets the same rigor as Asian): era files (basket, day, coin) for London 1820s and Florence 1340s/1350s, converting
-  like `era --era kyoto-1745`; an era not named in `era-weights.json` weighs 1 in Rokugan's prices, so a European era
-  needs weight 0 or it moves every Rokugani price - the GM's call, and the gate must run. The London basket to set
-  beside Kyoto is the 158 1/2 shillings (916 g, Bassino and Ma's partner to `bassino-ma-a`), not Allen's 180.  The
-  medieval rows convert at 88-200 sen a florin (Florence's day across the 1348 plague; Marseille has no wage or basket).
-  Era weight: 0.25 recommended (the GM left it to the skill, 2026-12-23: "low, not zero"); a London era has no rice
-  price, so at any weight it moves no Rokugani price until one is found.
+  pence, 94 sen (the Austen rows). The Austen sheet's flat 145 is retired. **Era files are in** (2026-12-24):
+  `london-1820`, `florence-1340` (1336-45) and `florence-1350` (1350-59) convert like any era (`era 1 shilling
+  --era london-1820`), read by a whole basket matched to `bassino-ma-a` (the era file's `matched`; diagram 0457: never
+  good for good across bread and rice). London's is the 916 g list, not Allen's 180 shillings; Florence's is Allen's
+  list of 2001 carried to basket A by London's 916/1,041, this project's estimate. A pound buys 184 sen of goods and
+  matters like 83 (the wage the ledger's English rows use); a florin 221 and 197 sen before the plague, 166 and 86
+  after. Weight 0.25 each ("low, not zero", GM 2026-12-23); with no rice they move no Rokugani price at any weight.
 - **How such questions are decided**: a fact the research can settle is settled by it (a conversion follows the
   evidence, and a span the evidence leaves open becomes a band); two supportable answers become a knob with a stated
   default; only what is the setting's to choose (how much Europe resembles Rokugan, a canon rate) goes to the GM, with

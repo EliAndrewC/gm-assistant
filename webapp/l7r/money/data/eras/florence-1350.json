@@ -1,0 +1,40 @@
+{
+  "place": "Florence",
+  "years": "1350-1359",
+  "confidence": "Allen's reconstruction of a Florentine year (669 soldi, mean of 1350-1359), on several goods estimated from others' prices and with no linen or fuel named; carried to basket A by London's ratio of the two lists (916 to 1,041), this project's estimate. The day is 8.7-10.5 soldi (a second historian has 9.2), taken at 9.7. After the plague of 1348, when pay rose faster than prices.",
+  "note": "Comparative only: Florence prices nothing in Rokugan and has no rice, so it moves no Rokugani price.",
+  "coins": {
+    "denaro": {
+      "silver_g": 0.052333,
+      "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html",
+      "note": "12 denari a soldo"
+    },
+    "soldo": {
+      "silver_g": 0.628,
+      "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html",
+      "note": "0.628 g of silver, one of three reckonings (0.61-0.644 g); the readings are ratios, so the choice cancels"
+    },
+    "lira": {
+      "silver_g": 12.56,
+      "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html",
+      "note": "20 soldi a lira, money of account"
+    },
+    "florin": {
+      "silver_g": 42.1388,
+      "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html",
+      "note": "About 67 soldi: 64.2 in 1350, 70 in 1355; 3.33-3.54 g of gold. Later: 66.6 in 1365, 76.8 in 1400"
+    }
+  },
+  "goods": {},
+  "matched": {
+    "basket": "bassino-ma-a",
+    "silver_g": 369.684,
+    "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html",
+    "note": "Allen's 669 soldi (9.9 florins), times London's 916/1,041 to reach basket A's list: about 589 soldi"
+  },
+  "wage": {
+    "silver_g_per_day": 6.0916,
+    "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html",
+    "note": "8.7-10.5 soldi a building laborer's day, taken at 9.7"
+  }
+}

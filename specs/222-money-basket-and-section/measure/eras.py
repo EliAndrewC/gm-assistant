@@ -573,6 +573,108 @@ ERAS['beijing-1900'] = {
     'wage': wage(0.2281 * DOLLAR_G, CHINA, 'Unskilled construction, 22.8 cents a day with food (Meng and Gamble)'),
 }
 
+# Europe (diagram#48, GM 2026-12-22: European money gets the same rigor as Asian). No rice, so these
+# eras price nothing good by good beside rice and move no Rokugani price at any weight; each is read
+# by a whole basket matched to `bassino-ma-a` (diagram 0457), not good for good across bread and rice.
+LONDON = Q + '0456-what-did-a-years-goods-a-days-labor-and-a-roof-cost-in-london-and-southern-england-in-the-1820s.html'
+LCOINS = Q + '0468-what-were-the-coins-and-the-rents-of-london-and-southern-england-in-the-1820s.html'
+MATCH = Q + '0457-when-can-a-european-basket-of-goods-be-set-beside-an-asian-one.html'
+FLORENCE = Q + '0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html'
+POUND_G = 116.0  # the market's silver a pound, 1820-1830 (0468): Allen's grams count silver so
+LONDON_A = 916.0  # Bassino & Ma's European amounts at Allen's London prices, 1820-29 (0457)
+LONDON_2001 = 1041.0  # Allen's list of 2001 at the same prices (0456)
+# Florence's basket is Allen's list of 2001 in its southern form; no Japanese partner exists for it
+# (0457), so it is carried to basket A by London's own ratio of the two lists: this project's
+# estimate, no historian's.
+TO_A = LONDON_A / LONDON_2001
+SOLDO_G = 0.628  # one of three reckonings (0508); every reading here is a ratio, so it cancels
+
+
+def pcoins(pound_g: float) -> dict[str, dict]:
+    def c(g: float, note: str) -> dict:
+        return {'silver_g': round(g, 6), 'source': LCOINS, 'note': note}
+    return {
+        'farthing': c(pound_g / 960, 'A quarter of a penny'),
+        'penny': c(pound_g / 240, '12 pence a shilling'),
+        'shilling': c(pound_g / 20, "20 shillings a pound; the coin itself held 5.23 g of fine silver (1816), but sums are reckoned at the market's silver, as Allen's prices are"),
+        'pound': c(pound_g, "At the market's 113-118 g of silver, 116 on average, 1820-1830; the gold sovereign of 1817 held 7.32 g of fine gold"),
+        'guinea': c(pound_g * 21 / 20, '21 shillings, a sum of account by the 1820s'),
+    }
+
+
+def fcoins(florin_soldi: float, florin_note: str) -> dict[str, dict]:
+    def c(g: float, note: str) -> dict:
+        return {'silver_g': round(g, 6), 'source': FLORENCE, 'note': note}
+    return {
+        'denaro': c(SOLDO_G / 12, '12 denari a soldo'),
+        'soldo': c(SOLDO_G, '0.628 g of silver, one of three reckonings (0.61-0.644 g); the readings are ratios, so the choice cancels'),
+        'lira': c(SOLDO_G * 20, '20 soldi a lira, money of account'),
+        'florin': c(SOLDO_G * florin_soldi, florin_note),
+    }
+
+
+ERAS['london-1820'] = {
+    'place': 'London',
+    'years': '1820-1829',
+    'confidence': (
+        "Allen's London prices, a historian's reconstruction (bread from retail records, most else from what "
+        "large institutions paid), at the market's silver. The basket is the list that matches Kyoto's basket A: "
+        "Bassino & Ma's European amounts at Allen's London prices, this project's arithmetic, which gives their "
+        "printed 1750s figure to within 0.2 g. The day is Greenwich Hospital's flat rate for a building laborer, "
+        "1819-1852 (southern England's was 32 pence). No rent for a London room of the 1820s was found."
+    ),
+    'note': 'Comparative only: London prices nothing in Rokugan and has no rice, so it moves no Rokugani price.',
+    'coins': pcoins(POUND_G),
+    'goods': {},
+    'matched': {
+        'basket': 'bassino-ma-a',
+        'silver_g': LONDON_A,
+        'source': MATCH,
+        'note': "158 1/2 shillings for one man a year, no rent; not Allen's better-known 180 shillings (1,041 g), whose list adds beer, cheese, eggs, soap, candles and fuel",
+    },
+    'wage': wage(36 * POUND_G / 240, LONDON, "36 pence (3 shillings), a London building laborer's day, Greenwich Hospital 1819-1852; a craftsman had 60"),
+}
+ERAS['florence-1340'] = {
+    'place': 'Florence',
+    'years': '1336-1345',
+    'confidence': (
+        "Allen's reconstruction of a Florentine year (472 soldi, mean of 1336-1345), on several goods estimated "
+        "from others' prices and with no linen or fuel named; carried to basket A by London's ratio of the two "
+        "lists (916 to 1,041), this project's estimate. Two historians disagree on the day: about 4 soldi, or 2.7 "
+        "for 1340-1346; at 2.7 every wage reading here is half again as large. A decade before the plague of 1348."
+    ),
+    'note': 'Comparative only: Florence prices nothing in Rokugan and has no rice, so it moves no Rokugani price.',
+    'coins': fcoins((62.3 + 64) / 2, 'About 63 soldi: 62.3 in 1339, 64 in 1341; 3.33-3.54 g of gold. Convert by the rate of the sum\'s own year where known: 46.5 soldi in 1300, 65 in 1320'),
+    'goods': {},
+    'matched': {
+        'basket': 'bassino-ma-a',
+        'silver_g': round(472 * TO_A * SOLDO_G, 3),
+        'source': FLORENCE,
+        'note': "Allen's 472 soldi (7.4 florins), times London's 916/1,041 to reach basket A's list: about 415 soldi",
+    },
+    'wage': wage(4 * SOLDO_G, FLORENCE, "About 4 soldi a building laborer's day (a second historian has 2.7 for 1340-1346)"),
+}
+ERAS['florence-1350'] = {
+    'place': 'Florence',
+    'years': '1350-1359',
+    'confidence': (
+        "Allen's reconstruction of a Florentine year (669 soldi, mean of 1350-1359), on several goods estimated "
+        "from others' prices and with no linen or fuel named; carried to basket A by London's ratio of the two "
+        "lists (916 to 1,041), this project's estimate. The day is 8.7-10.5 soldi (a second historian has 9.2), "
+        "taken at 9.7. After the plague of 1348, when pay rose faster than prices."
+    ),
+    'note': 'Comparative only: Florence prices nothing in Rokugan and has no rice, so it moves no Rokugani price.',
+    'coins': fcoins((64.2 + 70) / 2, 'About 67 soldi: 64.2 in 1350, 70 in 1355; 3.33-3.54 g of gold. Later: 66.6 in 1365, 76.8 in 1400'),
+    'goods': {},
+    'matched': {
+        'basket': 'bassino-ma-a',
+        'silver_g': round(669 * TO_A * SOLDO_G, 3),
+        'source': FLORENCE,
+        'note': "Allen's 669 soldi (9.9 florins), times London's 916/1,041 to reach basket A's list: about 589 soldi",
+    },
+    'wage': wage(9.7 * SOLDO_G, FLORENCE, "8.7-10.5 soldi a building laborer's day, taken at 9.7"),
+}
+
 # Kept by hand, outside this script: Bassino & Ma's own Tokyo, at 25 g a yen.
 HAND = {'tokyo-1882'}
 

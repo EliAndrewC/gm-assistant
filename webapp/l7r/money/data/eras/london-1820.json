@@ -1,0 +1,45 @@
+{
+  "place": "London",
+  "years": "1820-1829",
+  "confidence": "Allen's London prices, a historian's reconstruction (bread from retail records, most else from what large institutions paid), at the market's silver. The basket is the list that matches Kyoto's basket A: Bassino & Ma's European amounts at Allen's London prices, this project's arithmetic, which gives their printed 1750s figure to within 0.2 g. The day is Greenwich Hospital's flat rate for a building laborer, 1819-1852 (southern England's was 32 pence). No rent for a London room of the 1820s was found.",
+  "note": "Comparative only: London prices nothing in Rokugan and has no rice, so it moves no Rokugani price.",
+  "coins": {
+    "farthing": {
+      "silver_g": 0.120833,
+      "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0468-what-were-the-coins-and-the-rents-of-london-and-southern-england-in-the-1820s.html",
+      "note": "A quarter of a penny"
+    },
+    "penny": {
+      "silver_g": 0.483333,
+      "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0468-what-were-the-coins-and-the-rents-of-london-and-southern-england-in-the-1820s.html",
+      "note": "12 pence a shilling"
+    },
+    "shilling": {
+      "silver_g": 5.8,
+      "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0468-what-were-the-coins-and-the-rents-of-london-and-southern-england-in-the-1820s.html",
+      "note": "20 shillings a pound; the coin itself held 5.23 g of fine silver (1816), but sums are reckoned at the market's silver, as Allen's prices are"
+    },
+    "pound": {
+      "silver_g": 116.0,
+      "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0468-what-were-the-coins-and-the-rents-of-london-and-southern-england-in-the-1820s.html",
+      "note": "At the market's 113-118 g of silver, 116 on average, 1820-1830; the gold sovereign of 1817 held 7.32 g of fine gold"
+    },
+    "guinea": {
+      "silver_g": 121.8,
+      "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0468-what-were-the-coins-and-the-rents-of-london-and-southern-england-in-the-1820s.html",
+      "note": "21 shillings, a sum of account by the 1820s"
+    }
+  },
+  "goods": {},
+  "matched": {
+    "basket": "bassino-ma-a",
+    "silver_g": 916.0,
+    "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0457-when-can-a-european-basket-of-goods-be-set-beside-an-asian-one.html",
+    "note": "158 1/2 shillings for one man a year, no rent; not Allen's better-known 180 shillings (1,041 g), whose list adds beer, cheese, eggs, soap, candles and fuel"
+  },
+  "wage": {
+    "silver_g_per_day": 17.4,
+    "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0456-what-did-a-years-goods-a-days-labor-and-a-roof-cost-in-london-and-southern-england-in-the-1820s.html",
+    "note": "36 pence (3 shillings), a London building laborer's day, Greenwich Hospital 1819-1852; a craftsman had 60"
+  }
+}

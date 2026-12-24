@@ -538,6 +538,98 @@
         }
       }
     },
+    "florence-1340": {
+      "place": "Florence",
+      "years": "1336-1345",
+      "confidence": "Allen's reconstruction of a Florentine year (472 soldi, mean of 1336-1345), on several goods estimated from others' prices and with no linen or fuel named; carried to basket A by London's ratio of the two lists (916 to 1,041), this project's estimate. Two historians disagree on the day: about 4 soldi, or 2.7 for 1340-1346; at 2.7 every wage reading here is half again as large. A decade before the plague of 1348.",
+      "basket_coverage": "its whole matched basket (Bassino & Ma alone, as published), as one sum",
+      "goods_left_out": [],
+      "wage_silver_g_per_day": 2.512,
+      "units": {
+        "denaro": {
+          "silver_g": 0.052333,
+          "goods_dollars": 0.132664,
+          "goods_dollars_high": 0.291368,
+          "wage_dollars": 2.599983,
+          "rokugan_sen": 0.29285,
+          "note": "12 denari a soldo",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html"
+        },
+        "soldo": {
+          "silver_g": 0.628,
+          "goods_dollars": 1.591982,
+          "goods_dollars_high": 3.496441,
+          "wage_dollars": 31.2,
+          "rokugan_sen": 3.514221,
+          "note": "0.628 g of silver, one of three reckonings (0.61-0.644 g); the readings are ratios, so the choice cancels",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html"
+        },
+        "lira": {
+          "silver_g": 12.56,
+          "goods_dollars": 31.839632,
+          "goods_dollars_high": 69.928814,
+          "wage_dollars": 624.0,
+          "rokugan_sen": 70.284417,
+          "note": "20 soldi a lira, money of account",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html"
+        },
+        "florin": {
+          "silver_g": 39.6582,
+          "goods_dollars": 100.533637,
+          "goods_dollars_high": 220.800231,
+          "wage_dollars": 1970.28,
+          "rokugan_sen": 221.923047,
+          "note": "About 63 soldi: 62.3 in 1339, 64 in 1341; 3.33-3.54 g of gold. Convert by the rate of the sum's own year where known: 46.5 soldi in 1300, 65 in 1320",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html"
+        }
+      }
+    },
+    "florence-1350": {
+      "place": "Florence",
+      "years": "1350-1359",
+      "confidence": "Allen's reconstruction of a Florentine year (669 soldi, mean of 1350-1359), on several goods estimated from others' prices and with no linen or fuel named; carried to basket A by London's ratio of the two lists (916 to 1,041), this project's estimate. The day is 8.7-10.5 soldi (a second historian has 9.2), taken at 9.7. After the plague of 1348, when pay rose faster than prices.",
+      "basket_coverage": "its whole matched basket (Bassino & Ma alone, as published), as one sum",
+      "goods_left_out": [],
+      "wage_silver_g_per_day": 6.0916,
+      "units": {
+        "denaro": {
+          "silver_g": 0.052333,
+          "goods_dollars": 0.093599,
+          "goods_dollars_high": 0.205569,
+          "wage_dollars": 1.072158,
+          "rokugan_sen": 0.206614,
+          "note": "12 denari a soldo",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html"
+        },
+        "soldo": {
+          "silver_g": 0.628,
+          "goods_dollars": 1.12319,
+          "goods_dollars_high": 2.466842,
+          "wage_dollars": 12.865979,
+          "rokugan_sen": 2.479387,
+          "note": "0.628 g of silver, one of three reckonings (0.61-0.644 g); the readings are ratios, so the choice cancels",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html"
+        },
+        "lira": {
+          "silver_g": 12.56,
+          "goods_dollars": 22.463802,
+          "goods_dollars_high": 49.336847,
+          "wage_dollars": 257.319588,
+          "rokugan_sen": 49.587736,
+          "note": "20 soldi a lira, money of account",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html"
+        },
+        "florin": {
+          "silver_g": 42.1388,
+          "goods_dollars": 75.366056,
+          "goods_dollars_high": 165.525123,
+          "wage_dollars": 863.307216,
+          "rokugan_sen": 166.366854,
+          "note": "About 67 soldi: 64.2 in 1350, 70 in 1355; 3.33-3.54 g of gold. Later: 66.6 in 1365, 76.8 in 1400",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0508-what-was-a-florin-worth-in-work-and-goods-in-tuscany-and-provence-in-the-1300s.html"
+        }
+      }
+    },
     "kyoto-1745": {
       "place": "Kyoto",
       "years": "1745-1754",
@@ -739,6 +831,61 @@
           "rokugan_sen": 51.532981,
           "note": "A sixteenth of a ryo (16 shu a ryo)",
           "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0287-how-much-silver-was-a-monme-a-ryo-and-a-bu-coinage-by-coinage.html"
+        }
+      }
+    },
+    "london-1820": {
+      "place": "London",
+      "years": "1820-1829",
+      "confidence": "Allen's London prices, a historian's reconstruction (bread from retail records, most else from what large institutions paid), at the market's silver. The basket is the list that matches Kyoto's basket A: Bassino & Ma's European amounts at Allen's London prices, this project's arithmetic, which gives their printed 1750s figure to within 0.2 g. The day is Greenwich Hospital's flat rate for a building laborer, 1819-1852 (southern England's was 32 pence). No rent for a London room of the 1820s was found.",
+      "basket_coverage": "its whole matched basket (Bassino & Ma alone, as published), as one sum",
+      "goods_left_out": [],
+      "wage_silver_g_per_day": 17.4,
+      "units": {
+        "farthing": {
+          "silver_g": 0.120833,
+          "goods_dollars": 0.08722,
+          "goods_dollars_high": 0.191559,
+          "wage_dollars": 0.866664,
+          "rokugan_sen": 0.192533,
+          "note": "A quarter of a penny",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0468-what-were-the-coins-and-the-rents-of-london-and-southern-england-in-the-1820s.html"
+        },
+        "penny": {
+          "silver_g": 0.483333,
+          "goods_dollars": 0.348879,
+          "goods_dollars_high": 0.766237,
+          "wage_dollars": 3.466664,
+          "rokugan_sen": 0.770134,
+          "note": "12 pence a shilling",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0468-what-were-the-coins-and-the-rents-of-london-and-southern-england-in-the-1820s.html"
+        },
+        "shilling": {
+          "silver_g": 5.8,
+          "goods_dollars": 4.186555,
+          "goods_dollars_high": 9.194856,
+          "wage_dollars": 41.6,
+          "rokugan_sen": 9.241614,
+          "note": "20 shillings a pound; the coin itself held 5.23 g of fine silver (1816), but sums are reckoned at the market's silver, as Allen's prices are",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0468-what-were-the-coins-and-the-rents-of-london-and-southern-england-in-the-1820s.html"
+        },
+        "pound": {
+          "silver_g": 116.0,
+          "goods_dollars": 83.7311,
+          "goods_dollars_high": 183.897119,
+          "wage_dollars": 832.0,
+          "rokugan_sen": 184.832275,
+          "note": "At the market's 113-118 g of silver, 116 on average, 1820-1830; the gold sovereign of 1817 held 7.32 g of fine gold",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0468-what-were-the-coins-and-the-rents-of-london-and-southern-england-in-the-1820s.html"
+        },
+        "guinea": {
+          "silver_g": 121.8,
+          "goods_dollars": 87.917655,
+          "goods_dollars_high": 193.091975,
+          "wage_dollars": 873.6,
+          "rokugan_sen": 194.073889,
+          "note": "21 shillings, a sum of account by the 1820s",
+          "source": "https://github.com/EliAndrewC/diagram/blob/main/research/questions/0468-what-were-the-coins-and-the-rents-of-london-and-southern-england-in-the-1820s.html"
         }
       }
     },

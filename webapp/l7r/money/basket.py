@@ -146,6 +146,19 @@ class Coin:
 
 
 @dataclass(frozen=True, slots=True)
+class Matched:
+    """A whole basket an era prices as one sum, matched to one of ours by calories, protein and
+    standard of living (diagram 0457): a European era that has no rice, and so no prices good by
+    good beside rice, is read by it. `basket` is our partner basket's id; `silver_g` the era's
+    cost of the matching list, one adult a year."""
+
+    basket: str
+    silver_g: float
+    source: str
+    note: str
+
+
+@dataclass(frozen=True, slots=True)
 class Era:
     id: str
     place: str
@@ -156,6 +169,7 @@ class Era:
     goods: Mapping[str, Price]
     wage_g_per_day: float
     wage_source: str
+    matched: Matched | None = None
 
     @property
     def title(self) -> str:
@@ -309,6 +323,14 @@ def load(data: Path = DATA) -> Model:
             },
             raw['wage']['silver_g_per_day'],
             raw['wage']['source'],
+            Matched(
+                raw['matched']['basket'],
+                raw['matched']['silver_g'],
+                raw['matched']['source'],
+                raw['matched'].get('note', ''),
+            )
+            if 'matched' in raw
+            else None,
         )
     weights_path = data / 'era-weights.json'
     weights = _read(weights_path)['weights'] if weights_path.exists() else {}
@@ -357,6 +379,10 @@ def problems(model: Model) -> list[str]:
                 out.append(f'era {era.id}: {good} has no source')
         if not era.coins:
             out.append(f'era {era.id}: no coins')
+        if era.matched and era.matched.basket not in model.baskets:
+            out.append(f'era {era.id}: matched basket {era.matched.basket!r} unknown')
+        elif era.matched and not era.matched.source:
+            out.append(f'era {era.id}: matched basket has no source')
     return out
 
 
@@ -498,9 +524,12 @@ class Conversion:
     rokugan_sen: float
     used: tuple[str, ...]
     left_out: tuple[str, ...]
+    matched: str = ''  # the partner basket's name, when the era is read by a matched basket
 
     @property
     def coverage(self) -> str:
+        if self.matched:
+            return f'its whole matched basket ({self.matched}), as one sum'
         if not self.left_out:
             return 'the whole basket'
         if self.used == ('Rice',):
@@ -535,6 +564,8 @@ def convert(
         raise SystemExit(f'{era.title} has no coin {unit!r}; have {", ".join(era.coins)}')
     rok = model.prices(weights)
     full = reading(model, basket, snapshot, koku_kg, mean=mean, weights=weights)
+    if era.matched:
+        return _convert_matched(model, era, amount, unit, rok, full, modern_day_wage)
     used, left = [], []
     shared: list[tuple[float, float]] = []  # (Rokugan spending, era price / Rokugani price)
     for good, q in basket.quantities.items():
@@ -566,6 +597,42 @@ def convert(
         in_rok * 1000 / full.koku_silver,
         tuple(used),
         tuple(left),
+    )
+
+
+def _convert_matched(
+    model: Model,
+    era: Era,
+    amount: float,
+    unit: str,
+    rok: Mapping[str, float],
+    full: Reading,
+    modern_day_wage: float,
+) -> Conversion:
+    """An era read by its matched basket: its price level against Rokugan's is the era's cost of
+    the list over Rokugan's cost of the partner basket, one ratio for both means (there are no
+    goods to average over). Diagram 0457: lists are set side by side only when built to the same
+    food energy and standard of living, never good for good across bread and rice."""
+    assert era.matched is not None
+    partner = model.baskets[era.matched.basket]
+    goods = [g for g, q in partner.quantities.items() if q > 0]
+    if missing := [g for g in goods if g not in rok]:
+        raise SystemExit(f'Rokugan prices none of {", ".join(missing)} in {partner.id!r}')
+    level = era.matched.silver_g / sum(partner.quantities[g] * rok[g] for g in goods)
+    silver = amount * era.coins[unit].silver_g
+    in_rok = silver / level
+    return Conversion(
+        era,
+        unit,
+        amount,
+        silver,
+        in_rok / full.koku_silver * full.per_koku,
+        in_rok / full.koku_silver * full.arithmetic,
+        silver / era.wage_g_per_day * modern_day_wage,
+        in_rok * 1000 / full.koku_silver,
+        tuple(model.goods[g].name for g in goods),
+        (),
+        partner.name,
     )
 
 

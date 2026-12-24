@@ -126,9 +126,10 @@ what is still open.
 
 ## Next candidates (not yet asked)
 
-- Era files for London 1820s (the 916 g basket, 36 pence, the 5.23 g shilling) and Florence 1340s/1350s (0508), at weight 0
-  in Rokugan's prices unless the GM rules otherwise, then convert the European rows through them (GM 2026-12-22). The flat
-  145 sen a pound is retired (now the laborer's day, 83 sen); the florin's 8 zeni waits on the GM, since Marseille has no era.
+- The European rows through the new eras (`london-1820`, `florence-1340`, `florence-1350`, built 2026-12-24): the
+  English rows convert by the laborer's day (83 sen a pound) and the medieval rows at 88-200 sen a florin, which the
+  eras' wage readings reproduce (83; 197 and 86); their goods readings are higher (184; 221 and 166). Whether a
+  comparative row shows both readings is the open part; the florin's 8 zeni waits on the GM, since Marseille has no era.
 - After diagram#47 is answered: give `carry` a reach (a good's keeping days, or the share of its price freight may
   take) so past it the answer is "not traded here; people use X instead" rather than a price (GM 2026-12-22).
 - The flagged recipes first (weapons, food, entertainment, household, other: `calibration`), then whatever the table

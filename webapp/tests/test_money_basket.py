@@ -537,3 +537,58 @@ def test_cli_mean_and_weights(capsys: pytest.CaptureFixture[str]) -> None:
     assert '(equal-weighted arithmetic mean over goods)' in out
     out = run(capsys, '--reference-only', 'baskets')
     assert '$961.66 for the whole basket (Bassino & Ma + salt, fuel and a room)' in out
+
+
+# --- European eras, read by a matched basket (diagram#48) ---------------------------------------
+
+
+def test_a_european_era_reads_by_its_matched_basket(model: bk.Model) -> None:
+    """London has no rice, so it is read by the whole list matched to basket A (diagram 0457):
+    its 916 g buys what Rokugan's basket A costs, and a day's wage is 36 pence."""
+    snap, day = model.snapshot(), load_wages()[-1].day
+    london = model.era('london-1820')
+    assert london.matched
+    assert london.matched.basket == 'bassino-ma-a'
+    a = model.basket('bassino-ma-a')
+    rok = model.prices()
+    cost_a = sum(q * rok[g] for g, q in a.quantities.items())
+    c = bk.convert(model, london, 1, 'pound', model.basket(), snap, KG, day)
+    whole = bk.reading(model, model.basket(), snap, KG)
+    assert c.rokugan_sen == pytest.approx(116 * cost_a / 916 * 1000 / whole.koku_silver)
+    assert c.wage_dollars == pytest.approx(240 / 36 * day)
+    assert c.coverage == 'its whole matched basket (Bassino & Ma alone, as published), as one sum'
+    assert c.left_out == ()
+    assert c.goods_dollars / c.goods_dollars_high == pytest.approx(
+        whole.per_koku / whole.arithmetic
+    )
+    shilling = bk.convert(model, london, 1, 'shilling', model.basket(), snap, KG, day)
+    assert shilling.rokugan_sen == pytest.approx(c.rokugan_sen / 20)
+
+
+def test_a_european_era_moves_no_rokugani_price(model: bk.Model) -> None:
+    """With no rice price an era is never in the cross-era mean, at any weight."""
+    europe = ('london-1820', 'florence-1340', 'florence-1350')
+    assert all('rice' not in model.era(e).goods for e in europe)
+    assert model.prices({e: 0.0 for e in europe}) == model.prices({e: 5.0 for e in europe})
+
+
+def test_the_florin_runs_from_seven_to_sixteen_days(model: bk.Model) -> None:
+    """Diagram 0508: about seven laborer's days in the 1350s, sixteen or more before 1348."""
+    for era_id, low, high in (('florence-1340', 15, 17), ('florence-1350', 6, 8)):
+        era = model.era(era_id)
+        assert low < era.coins['florin'].silver_g / era.wage_g_per_day < high, era_id
+
+
+def test_a_matched_basket_rokugan_cannot_price_is_loud(model: bk.Model) -> None:
+    full = bk.reading(model, model.basket(), model.snapshot(), KG)
+    with pytest.raises(SystemExit, match='Rokugan prices none of beans, soybeans'):
+        bk._convert_matched(model, model.era('london-1820'), 1, 'pound', {}, full, 100.0)
+
+
+def test_problems_catch_a_bad_matched_basket(data: Path) -> None:
+    path = data / 'eras' / 'london-1820.json'
+    raw = json.loads(path.read_text())
+    path.write_text(json.dumps({**raw, 'matched': {**raw['matched'], 'basket': 'nope'}}))
+    assert "era london-1820: matched basket 'nope' unknown" in bk.problems(bk.load(data))
+    path.write_text(json.dumps({**raw, 'matched': {**raw['matched'], 'source': ''}}))
+    assert 'era london-1820: matched basket has no source' in bk.problems(bk.load(data))
