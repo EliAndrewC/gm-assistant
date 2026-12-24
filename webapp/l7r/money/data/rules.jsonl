@@ -126,3 +126,6 @@
 {"rule": "a set meal costs at least a bowl of soba", "row": "meal-set-eating-house", "at_least": [["soba-bowl", 1]], "why": "0526, 0535"}
 {"rule": "a fine restaurant costs at least an ordinary one", "row": "restaurant-fine-head", "at_least": [["restaurant-ordinary-head", 1]], "why": "0527, 0536"}
 {"rule": "a banquet with geisha costs a guest at least a fine meal", "row": "banquet-geisha-guest", "at_least": [["restaurant-fine-head", 1]], "why": "0537: the fine meal plus the fee and tip"}
+{"rule": "a dear shop medicine costs at least a common packet", "row": "patent-medicine-dear", "at_least": [["patent-medicine-packet", 1]], "why": "0533"}
+{"rule": "a week's course costs at least a packet", "row": "medicine-course-week", "at_least": [["patent-medicine-packet", 1]], "why": "0545: 21 packets"}
+{"rule": "an academy's round of needles costs at least a domain's call", "row": "acupuncture-round-academy", "at_least": [["acupuncture-call", 1]], "why": "0544"}

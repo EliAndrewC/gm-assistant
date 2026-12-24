@@ -587,6 +587,17 @@ Japan's villages ran no dearer than its towns, so the GM set **the countryside a
 it was ~25%, which fits China's villages better). The setting's moneylending temples are Ebisu's and Fukurokujin's in Fox lands only. Calibration: every
 estimate fits (hair, bath, massage, pledge, loan); the doctor's fee SILENT.
 
+**Medicines and remedies** (diagram 0533, 0534, 0544, 0545, 0557, 2026-12-24; Edo's bands span its two wages). A packet
+of a common patent medicine, from a peddler or a town shop, 1-13 sen; a dear shop remedy 13-39. One village house's
+medicine from one peddler ran 13-45 sen a year (all of a household's medicine is SILENT). **Korean ginseng** was 9-16
+monme of silver a momme in 1707-1731, 41-222 sen, though only 3.4-13 times its weight in pure silver; Chinese ginseng
+32-202 (1735); musk 167-542 a momme, licorice and rhubarb a few sen. **Moxa** at a city shop 1-3 sen a sitting;
+**acupuncture** at a domain's set price 1-3 a call, a round at the shogunate's academy 34-104; a massage 2-6 (above). **A
+week of a physician's medicine**, unpriced in any source, works out at 28-146 sen (21 packets), 13-39 at relief rates.
+Calibration: the packet (E0419), moxa (E0421) and massage fit; ginseng (E0420, 300-1,500) runs high, the one year with a
+wage beside it giving about five days; acupuncture (E0422) is unsettled; a week's course (E0423, 10-40) runs low by the
+Mitsui wage.
+
 ## Boats and river trade
 
 Diagram 0395-0402 (2026-12-23; its SILENTs provisional until its archive search runs). Day counts are diagram's, mostly
