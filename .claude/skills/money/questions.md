@@ -408,6 +408,21 @@ boiler 25-188. **The tinker**: a Japanese household's mending is SILENT; China's
 third of a porter's day (3-4 sen comparative). Calibration: nails fit the low wage, locks and needles fit, the pot fits,
 mending SILENT.
 
+## Light and heat
+
+Diagram 0490, 0491, 0501, 0506, 0519, 0520, 0525, 0528 (2026-12-23; SILENTs provisional; Edo's bands span its two wages).
+**Lamp oil** ("water oil", rapeseed in the narrow sense) was 18-75 sen a sho in a town shop (Edo 420-620 mon in 1841-47,
+famine years dearer); fish oil by the cask two thirds to three quarters of that, 14-42; sesame oil dearer still and not
+called a lamp oil. **A sho lasted** some 300-700 hours in a dish lamp of one or two wicks (no period text counts them;
+an Edo guard post burned a sho a month), 125-150 in a fuller lamp of a great house; the light was dim. **Candles** were
+sold by weight: a small one 1 sen, a medium 1-7, a large (143 g) 4-13. An hour of candle cost 10-20 times an hour of one
+thin oil wick; lords, pleasure houses and guard posts burned them, and whether a poor household did is SILENT. **Lanterns**:
+a plain paper hand lantern 5-21 sen, a fine box lantern 32-285; a small andon 31-45, a large 56-70 (Sakai); a small stone
+garden lantern SILENT. **Heat and fire**: a small clay brazier 1-2 sen, a wooden box brazier 10-60 (offices and an embassy;
+no shop's price); steel, flint, tinder and kindling together 2-3. Calibration: the oil (E0400, E0401), candle (E0403) and
+lantern (E0404) estimates fit; E0402's 50-150 hours a sho ran low for an ordinary dish lamp. The basket's lamp-oil line
+(25-45 sen) sits inside the shop band.
+
 ## Pottery
 
 **Q. What does a teapot cost?** (GM 2026-11-24, after an omen about a teapot breaking at the Ubame kiln works.)

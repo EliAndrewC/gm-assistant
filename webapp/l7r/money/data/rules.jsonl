@@ -118,3 +118,8 @@
 {"rule": "a tea boiler costs at least the cheapest family pot", "row": "tea-boiler-cast", "at_least": [["pot-iron-family", 1]], "why": "0514: Edo's foundries priced boilers above pots of a width"}
 {"rule": "a small pledge pays at least a large pledge's monthly rate", "row": "pawn-interest-small", "at_least": [["pawn-interest-large", 1]], "why": "0498: the smaller the pledge, the dearer"}
 {"rule": "a month of baths costs at least one bath", "row": "bath-public-month", "at_least": [["bath-public", 1]], "why": "0496"}
+{"rule": "lamp oil costs at least fish oil", "row": "lamp-oil-sho", "at_least": [["lamp-oil-fish-sho", 1]], "why": "0506: fish oil two thirds to three quarters of lamp oil"}
+{"rule": "sesame oil costs at least fish oil", "row": "lamp-oil-sesame-sho", "at_least": [["lamp-oil-fish-sho", 1]], "why": "0506"}
+{"rule": "a large candle costs at least a medium one", "row": "candle-large", "at_least": [["candle-medium", 1]], "why": "0491: sold by weight"}
+{"rule": "a fine box lantern costs at least a plain one", "row": "lantern-box-fine", "at_least": [["lantern-hand-plain", 1]], "why": "0519"}
+{"rule": "a large andon costs at least a small one", "row": "andon-large", "at_least": [["andon-small", 1]], "why": "0525"}

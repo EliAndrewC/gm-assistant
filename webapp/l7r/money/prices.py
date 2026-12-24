@@ -122,7 +122,12 @@ SHEETS = (
         "A smith's work: knives, a sickle, arrows, swords and armor.",
         ('tool', 'tools', 'weapon', 'knife', 'armor'),
     ),
-    Sheet('fuel', 'Fuel', 'Charcoal, from a small bag to an ox-cart load.', ('fuel', 'charcoal')),
+    Sheet(
+        'fuel',
+        'Fuel and light',
+        'Charcoal, from a small bag to an ox-cart load; lamp oil, candles, and flint and tinder.',
+        ('fuel', 'charcoal'),
+    ),
     # Four sheets for the research of December 2026 (GM 2026-12-23), after the older sheets so
     # that no row already placed moves: first match wins.
     Sheet(
