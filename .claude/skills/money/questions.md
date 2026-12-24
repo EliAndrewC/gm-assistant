@@ -226,6 +226,15 @@ the door **3-25 sen**; a street diviner **1-3 sen**, a noted one **16-100**; a f
 client. A lord's child's first shrine visit ~50 sen. The midwife's fee is diagram#38's.
 **Rules**: dowry >= betrothal gift; great merchant's wedding >= rich farmer's; noted diviner >= street diviner.
 
+**Diviners, go-betweens and brokers** (diagram 0550-0552, 2026-12-24; Edo's bands span its two wages). A street reading in
+Edo 24-100 mon (hearsay and a play, 1850s), 1-13 sen; two noted diviners 1-2 shu a reading. A diviner choosing a
+building's days and direction got a gift of about 40 sen (Kyoto 1835, one case); for a wedding or a move SILENT.
+Geomancy in Japan is SILENT in money; a first-class Chinese master took 350-870 sen a visit to the hills (1885). A
+go-between's **tenth of the dowry** is custom and story, never seen paid; single matches 3-8 ryo, a bannerman's dried
+bonito. An Edo broker took two charges from the servant: **placing 3-4%** of the year's wage, and a **seal fee** for surety
+a twelfth to a seventh; masters paid small fixed sums (4-26 sen). Calibration: the reading (E0443) and the day for a
+building (E0444) fit; the dowry share (E0445) holds its middle; the broker's 5-15% (E0446) fits the seal fee, not placing.
+
 ## Rentals
 
 **Q7. A remote riverside warehouse, empty, off season, for a week**: **10-30 sen** (a storehouse worth 10-30 koku

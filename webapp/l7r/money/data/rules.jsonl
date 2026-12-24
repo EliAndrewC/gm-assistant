@@ -129,3 +129,4 @@
 {"rule": "a dear shop medicine costs at least a common packet", "row": "patent-medicine-dear", "at_least": [["patent-medicine-packet", 1]], "why": "0533"}
 {"rule": "a week's course costs at least a packet", "row": "medicine-course-week", "at_least": [["patent-medicine-packet", 1]], "why": "0545: 21 packets"}
 {"rule": "an academy's round of needles costs at least a domain's call", "row": "acupuncture-round-academy", "at_least": [["acupuncture-call", 1]], "why": "0544"}
+{"rule": "a broker's seal fee is at least the placing fee", "row": "broker-seal-fee", "at_least": [["broker-placing-fee", 1]], "why": "0552"}
