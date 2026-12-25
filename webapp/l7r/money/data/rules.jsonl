@@ -146,3 +146,5 @@
 {"rule": "a townsman's ransom is at least a poor family's", "row": "ransom-townsman-china", "at_least": [["ransom-poor-china", 1]], "why": "0575"}
 {"rule": "a merchant's ransom is at least a townsman's", "row": "ransom-merchant-china", "at_least": [["ransom-townsman-china", 1]], "why": "0575"}
 {"rule": "a pair's refit costs at least wrapping its hilts", "row": "sword-refit-pair-edo-1828", "at_least": [["hilt-wrap-pair", 1]], "why": "0564"}
+{"rule": "fertilizer near the cities costs at least the remote villages' low", "row": "fertilizer-rice-tan-year", "at_least": [["fertilizer-rice-tan-remote", 1]], "why": "0577"}
+{"rule": "a boatload of night soil costs at least a horse-load", "row": "night-soil-boatload-edo", "at_least": [["night-soil-horse-load-edo", 1]], "why": "0581"}
