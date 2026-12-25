@@ -734,6 +734,20 @@ soil (10-40) LOW (Osaka a little above, Edo 2-4 1/2x); seed rice (10-30) a littl
 The setting's caste notes have town night soil sold as fertilizer; the history fits both kinds of village by place
 (Kii's mountain villages bought none, Osaka's country a month or more of pay a tan). **Rules**: city fertilizer >= remote; a boatload >= a horse-load.
 
+## Animals
+
+Diagram 0582, 0586-0588 (2026-12-25; days at 12.5 sen, Edo's two wages spanned). **A plow ox** around Osaka **2,812-5,875
+sen** (1743-1846; 2 1/2-4 1/2 koku in rice; `ox-plow-osaka`), bulls dearer, five or six working years; its bought keep
+**~625 a year** (Kii); China 1,437-5,687, a buffalo 2,500-3,125 (comparative). Dearer than the canon's ordinary horse
+(about 2 koku), and an ox ate 0.36-2 koku of barley a year against a horse's 4-5. **Eggs** **4-20 sen a dozen** (1821,
+1854), Kokura 1865 40-50; a boiled egg in Edo's street 1-3; China 8-9 (comparative). **A laying hen** SILENT; fowls sold to
+foreigners **12-50**, China 7-31. **Dogs**: a guard or hunting dog SILENT; an ordinary dog bought as hawk's meat **250-375**
+(Aizu 1655); the shogunate paid villages **212-312** a year to board a stray; lapdogs asked of foreigners 23,750-31,250
+(not paid). **Hawks**: a fine wild hawk where caught **4,625-25,875** (Matsumae 1717); a trained bird SILENT; a falconer
+**~10 koku a year**, three laborer's years; who might hunt was ruled by rank (Kaga 1729 by income). Calibration: ox and
+eggs hold; the hen and the hunting dog SILENT; the trained hawk (5,000-50,000) has its lower half filled by wild birds,
+nothing reaching the upper half. **Rules**: an ox >= its year's bought keep; a lapdog asked >= an ordinary dog.
+
 ## Fish and fisheries
 
 Diagram 0411-0414, 0420 and 0429 (2026-12-23; its SILENTs provisional until its archive search runs), ryo at ~50

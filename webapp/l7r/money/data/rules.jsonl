@@ -148,3 +148,5 @@
 {"rule": "a pair's refit costs at least wrapping its hilts", "row": "sword-refit-pair-edo-1828", "at_least": [["hilt-wrap-pair", 1]], "why": "0564"}
 {"rule": "fertilizer near the cities costs at least the remote villages' low", "row": "fertilizer-rice-tan-year", "at_least": [["fertilizer-rice-tan-remote", 1]], "why": "0577"}
 {"rule": "a boatload of night soil costs at least a horse-load", "row": "night-soil-boatload-edo", "at_least": [["night-soil-horse-load-edo", 1]], "why": "0581"}
+{"rule": "a plow ox costs at least a year of its bought keep", "row": "ox-plow-osaka", "at_least": [["ox-keep-year-kii", 1]], "why": "0582"}
+{"rule": "a lapdog asked of foreigners costs at least an ordinary dog", "row": "dog-lapdog-asked-osaka", "at_least": [["dog-ordinary-aizu", 1]], "why": "0587"}
