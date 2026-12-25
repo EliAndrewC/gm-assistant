@@ -728,12 +728,11 @@ of a rice tan's costs on the Tokaido, 30-40% in Kaga's 1700s budgets. An oil cak
 used. **Night soil**: an Edo household's year **87-175** in the 1700s, ~437 by 1867; Osaka **50-62**, Kanazawa ~487 in rice
 for seven to ten; a lord's mansion 1,750-14,787; a boatload **450-887**, a horse-load 12-62. Farmers paid the building's
 manager or landlord, in advance, and carried it themselves. **Seed rice** for a tan **25-37** (in rice; no ordinary sale in
-coin found); cotton seed **19-25**. **An ox and driver** a day **~37** (Kii, in rice; no hire in coin found anywhere); a
+coin found); cotton seed **19-25**. **An ox and driver** a day **~37** by days, **60** at the canon's koku (Kii, 6 sho of rice; no plowing hire in coin found); a
 horse for the season ~262. Calibration: sardines on cotton (200-600) LOW against all bought fertilizer; a townsman's night
-soil (10-40) LOW (Osaka a little above, Edo 2-4 1/2x); seed rice (10-30) a little low; the ox (20-40) holds at the top.
-**For the GM**: the setting's budgets have paddies living on runoff, silt and the household's own manure, with no bought
-fertilizer; history has both (Kii bought none, Osaka's country a month or more of pay a tan). The Owaiya serve samurai and
-rich merchants; in Edo, Kyoto and Matsue farmers carried it. **Rules**: city fertilizer >= remote; a boatload >= a horse-load.
+soil (10-40) LOW (Osaka a little above, Edo 2-4 1/2x); seed rice (10-30) a little low; the ox (20-40) at the top by days, above it (60) at the canon's koku.
+The setting's caste notes have town night soil sold as fertilizer; the history fits both kinds of village by place
+(Kii's mountain villages bought none, Osaka's country a month or more of pay a tan). **Rules**: city fertilizer >= remote; a boatload >= a horse-load.
 
 ## Fish and fisheries
 
